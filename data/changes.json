@@ -1,89 +1,74 @@
 {
-  "week": "2026-W46",
+  "week": "2026-W47",
   "first_run": false,
-  "compared_with": "2026-W45",
+  "compared_with": "2026-W46",
   "changes": [
     {
       "competitor": "Alta",
       "type": "new_version",
       "store": "apple",
-      "detail": "2.2.9 → 2.2.10",
-      "released_at": "2026-11-05",
+      "detail": "2.2.10 → 2.2.11",
+      "released_at": "2026-11-11",
       "release_notes": "New features every week! Discover the explore page, Home Screen widget, event and trip planning, and so much more. Improved styling algorithm and more realistic avatars."
+    },
+    {
+      "competitor": "Alta",
+      "type": "news",
+      "detail": "Permission To Come Home: Dr. Jenny Wang on Asian Americans and Mental Health",
+      "date": "2026-11-13",
+      "source": "Asia Society",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2VmVEtqSG92NFMtMVFvbS1ULVQ4cDF5c0tCdndMdkVjRWFZN1Jzd2xTQUZja1dXY0MydVAwUjR1cS1YY002OG53U1pra2czUjdhZjJpYjVIeEdkNnNEeVNZYnhKSmdYMFNUM2IxZVpDYUpwNnJIWWRhSlM2TkFKb1p1RmlKek1NMkdZOG4teHM4bWN5djUzZTVsckZ1Mmh0dFpqOTZjb1FvbXM?oc=5",
+      "summary": "Permission To Come Home: Dr. Jenny Wang on Asian Americans and Mental Health &nbsp;&nbsp; Asia Society"
     },
     {
       "competitor": "Stitch Fix",
       "type": "new_version",
       "store": "apple",
-      "detail": "11.28.0 → 11.29.0",
-      "released_at": "2026-11-02",
+      "detail": "11.29.0 → 11.30.0",
+      "released_at": "2026-11-09",
       "release_notes": "Recent updates in the Stitch Fix app:\n\n• Bug fixes & improvements. Updates make your experience even more seamless.\n\nWhat do you think of the Stitch Fix app? If you like us, please write a review in the App Store! Problems or suggestions? Please email hello@stitchfix.com."
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "How Did Stitch Fix (NASDAQ:SFIX) Navigate Its Latest Fiscal Year?",
-      "date": "2026-11-03",
-      "source": "Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObEQ4dzdYV3R4aTlVOGhzZTdxQkJUQktxcm9IMWx5N0wwVUc3MWI5clRoU3hRQlA2S0FTMnJ3VDY3RGc2VXo2NTluOEJtTWtUVVhIcUxGdnNaODRyUjc4amJIbFBIZFpkRG5JeW9lUWhZZXBkQV82VEY5TWQxcjBHeVl3UGdmLXNhUDNFTTNweHl4c2ZzUERjQmQ4MnhVY1V0cHhPZXBzSXk?oc=5",
-      "summary": "How Did Stitch Fix (NASDAQ:SFIX) Navigate Its Latest Fiscal Year? &nbsp;&nbsp; Kalkine Media"
+      "detail": "Why Stitch Fix Fell Even As Sales Rose",
+      "date": "2026-11-14",
+      "source": "Yahoo Finance",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5dc247df4943bfc7894c98495e30&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwhy-stitch-fix-fell-even-200705793.html&c=8040455906405059554&mkt=en-us",
+      "summary": "Stitch Fix had fresh evidence to discuss by late September 2026, when it reported Q4 revenue of US$324.418 million and narrowed its quarterly loss to US$2.065 million, with net margin at 0.6% below ..."
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "Form 4 Stitch Fix: Matt Baer (Director, CEO) For: 16 September",
-      "date": "2026-11-02",
-      "source": "Investing.com Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQamZ2dWl2cGV3ZGFzMTQ3cldTb1NHbEFfMGdSVGZyb240QTVOYTRyYkRJUDEycHJvX3FSYmFkZGhtRDJsV3hfdjZTWHk3Yzd4NXk5MGdRQmx1RnN5a2FTM1RsZzdGQlVmYzd0SWt0RkVmeGMzU2p5Y0Z1S2JfWFpOUFRtd0F2eDgzQU9pb1F5Tjlkam5tTFBWeEd2Q0VhLW9UQ25VN29ITWUzRzdUVW9ZclZIVWQyNUZvMXc?oc=5",
-      "summary": "Form 4 Stitch Fix: Matt Baer (Director, CEO) For: 16 September &nbsp;&nbsp; Investing.com Nigeria"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "How Client Insights Shape Stitch Fix’s Private Brands",
-      "date": "2026-11-05",
-      "source": "官方发布",
-      "url": "https://newsroom.stitchfix.com/blog/how-client-insights-shape-stitch-fixs-private-brands/",
-      "summary": "The best clothing starts with understanding the people who will wear it. At Stitch Fix, we have a unique view into what our clients want and need from their wardrobes. Every day, thousands of clients share feedback through their Fixes and conversations with their Stylists, telling us what fits, what"
-    },
-    {
-      "competitor": "Essembl",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "1.0.1 → 1.0.2",
-      "released_at": "2026-11-05",
-      "release_notes": "Scan your clothes, share anything into Essembl, and see all your looks in one place.\n\n• Scan your clothes: tap the shutter for each piece, or hold to film and say the brand. Each one is cut out in seconds and lands in your wardrobe.\n• Share to Essembl: share a photo or a link from TikTok, Pinterest, Safari or any app. Add it to your closet, find it in shops or rate the look.\n• Your looks, in one place: every outfit check and glow-up, each photo cut out, in Wardrobe › Looks.\n• A new + button: add clothes, rate your look or get outfit ideas from anywhere.\n• Rate my look: the detailed rating is back, with style, colour, texture and fit.\n• Smarter outfits: better layering (a base, a layer, then a jacket when it’s needed) and more variety.\n• Rate the AI’s ideas: thumbs up or down on Studio ideas, and tell us what’s off.\n\nPlus lots of fixes and polish."
-    },
-    {
-      "competitor": "Essembl",
-      "type": "website_change",
-      "detail": "主标题: 「Your AI Fashion Advisor」→「200 clothes. Nothing to wear?」",
-      "url": "https://www.essembl.com/"
+      "detail": "Stitch Fix stock trades at 2.55 euros before December results",
+      "date": "2026-11-12",
+      "source": "Ad Hoc News",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5dc247df4943bfc7894c98495e30&url=https%3a%2f%2fwww.ad-hoc-news.de%2fboerse%2fnews%2fnebenwerte%2fstitch-fix-stock-trades-at-2-55-euros-before-december-results%2f70501434&c=696330662286425951&mkt=en-us",
+      "summary": "The next reported results are scheduled for December 3, 2026. Stitch Fix stock traded at 2.55 euros on Lang & Schwarz at 23:00 CET on Thursday, November 12, 2026. The online styling company remains a ..."
     },
     {
       "competitor": "Whering",
       "type": "new_version",
       "store": "apple",
-      "detail": "3.4.147 → 3.4.288",
-      "released_at": "2026-11-03",
+      "detail": "3.4.288 → 3.4.294",
+      "released_at": "2026-11-11",
       "release_notes": "What to wear? Already sorted.\nPlanner now suggests outfits based on your wardrobe and the weather, so getting dressed feels easier. You can also plan ahead for trips, weekends and events by changing your location."
+    },
+    {
+      "competitor": "Whering",
+      "type": "new_version",
+      "store": "google_play",
+      "detail": "3.4.147 → 3.4.294",
+      "released_at": "Nov 10, 2026",
+      "release_notes": ""
     },
     {
       "competitor": "Acloset",
       "type": "new_version",
       "store": "apple",
-      "detail": "6.42.1 → 6.44.0",
-      "released_at": "2026-11-06",
+      "detail": "6.44.0 → 6.44.2",
+      "released_at": "2026-11-13",
       "release_notes": "- Find better product photos with one tap, for store and Gmail imports\n- See your import progress live: items found and orders checked\n- Clear tips on what to do when an import finds no items\n- Bug fixes and improvements"
-    },
-    {
-      "competitor": "Acloset",
-      "type": "news",
-      "detail": "An AI that creates outfits from the clothes you own? What is Meta's \"Style Sketch\"?",
-      "date": "2026-11-02",
-      "source": "note",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6af12190402e4a7a8ca0d5b886a8a627&url=https%3a%2f%2fnote.com%2fjoyous_otter67%2fn%2fn6ae44c6fcafa%3fhl%3den&c=18215929139518276360&mkt=en-us",
-      "summary": "Hello, I'm Kuina!Today, I'd like to introduce \"Style Sketch,\" an AI fashion app from Meta that suggests outfits based on the clothes you already own.A creative comic showing what it's like to use ..."
     },
     {
       "competitor": "Acloset",
@@ -92,83 +77,48 @@
       "url": "https://acloset.app/"
     },
     {
-      "competitor": "Indyx",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "9.8.6 → 9.8.7",
-      "released_at": "2026-11-06",
-      "release_notes": "Your closet, built from your receipts\n\nThe email scanner is now available to everyone. Connect your email and Indyx digs through your receipts, finds your clothes, shoes, and accessories, and builds your closet for you.\n\nEvery item arrives with a clean product photo and the details already filled in. Want an even more polished look? Use Enhance to turn any item into a picture-perfect flat-lay.\n\nNo more snapping photos of every piece or typing in what you bought. Securely scan your inbox, then head to the Review tab to approve your items and they’re in your wardrobe!"
-    },
-    {
       "competitor": "Save Your Wardrobe",
-      "type": "website_change",
-      "detail": "页面内容有变动，关键字段未变（可能是文案微调或新增区块）",
-      "url": "https://saveyourwardrobe.com/"
+      "type": "new_version",
+      "store": "apple",
+      "detail": "3.0.7 → 3.1.0",
+      "released_at": "2026-11-12",
+      "release_notes": "A fresh new look with an updated Liquid Glass design, improved navigation and performance enhancements for a smoother, more seamless experience."
     },
     {
       "competitor": "Doji",
       "type": "new_version",
       "store": "apple",
-      "detail": "1.1.5 → 1.1.6",
-      "released_at": "2026-11-08",
-      "release_notes": "Introducing a brand new Doji - faster, personalized and way more fun:\n• Swipe Home to browse looks and items, and try them on in seconds.\n• Your try-ons appear right in the feed as soon as they’re ready.\n• Swipe left to shop your Wishlist and items tailored to your taste.\n• Swipe right to find your recent looks, your Closet and your profile."
-    },
-    {
-      "competitor": "Doji",
-      "type": "news",
-      "detail": "Virtual try-on tools and your privacy: What happens to the photos and face scans you share?",
-      "date": "2026-11-04",
-      "source": "Charlotte Observer on MSN",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6af1220fe6d54038aed1473d5b104bfa&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fvirtual-try-on-tools-and-your-privacy-what-happens-to-the-photos-and-face-scans-you-share%2far-AA2gLxdp&c=9611238524094644073&mkt=en-us",
-      "summary": "When you share photos and face scans with virtual try-on tools, what privacy protections are in place?"
-    },
-    {
-      "competitor": "Doji",
-      "type": "news",
-      "detail": "Which Virtual Try-On Tools Actually Work? A Shopper's Guide to What's Worth Using",
-      "date": "2026-11-04",
-      "source": "The Sacramento Bee",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6af1220fe6d54038aed1473d5b104bfa&url=https%3a%2f%2fwww.sacbee.com%2fentertainment%2fliving%2farticle317931025.html&c=14274916790216718349&mkt=en-us",
-      "summary": "ASOS pitches the feature as a way to “offer a more visual, personalized way to shop that’ll make finding your new wardrobe staples easier and more interactive.” Speed matters too. Nobody waits around ..."
-    },
-    {
-      "competitor": "Doji",
-      "type": "news",
-      "detail": "ChatGPT's new virtual try-on signals how AI chatbots are reshaping apparel shopping",
-      "date": "2026-11-02",
-      "source": "The Sacramento Bee on MSN",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6af1220fe6d54038aed1473d5b104bfa&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fchatgpts-new-virtual-try-on-signals-how-ai-chatbots-are-reshaping-apparel-shopping%2far-AA2gCAyK&c=5908219094333443807&mkt=en-us",
-      "summary": "ChatGPT's new virtual try-on feature changes the apparel shopping industry, using AI chatbots as fitting rooms."
-    },
-    {
-      "competitor": "Smart Closet",
-      "type": "news",
-      "detail": "North America Wardrobe Management App Market: AI-Powered",
-      "date": "2026-11-06",
-      "source": "openPR.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlM0aXZVSm9UUjZzUEUybEd0Mkp1MmFYWmI5VUFHRS0xOUtwSV94YW5PTWRueWowbGNMWlRVeDVBZXJNcEp6eW1vYWhhMGoxLXBOdTJiYU5vNzNNb2NLdl9pRktfVDRWcUUzSm1lcTJIb3dNa1NxR3BTSURPb2U2ZUlVcmREdFBLU2lSWUZJalN5U2I2dXc?oc=5",
-      "summary": "North America Wardrobe Management App Market: AI-Powered &nbsp;&nbsp; openPR.com"
+      "detail": "1.1.6 → 1.1.7",
+      "released_at": "2026-11-14",
+      "release_notes": "Bug fixes and performance improvements."
     },
     {
       "competitor": "Daydream",
-      "type": "website_change",
-      "detail": "页面内容有变动，关键字段未变（可能是文案微调或新增区块）",
-      "url": "https://www.daydream.ing/"
+      "type": "news",
+      "detail": "The Vogue Business AI Tracker",
+      "date": "2026-11-10",
+      "source": "Vogue",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZjdHNXA5d2R6TzFwTW9Ib3dIX0IyUWprZ1QzSWtnSmdZVms3aENwcTJkaHJxOEVDWUNkX3NZX2pDbkNUa1F1Ui1sZHlJUDgzR185TmhLVElfX3hzUFlBMnp2eHpPQkgzcU9rVkhaUExBY0doaHNn?oc=5",
+      "summary": "The Vogue Business AI Tracker &nbsp;&nbsp; Vogue"
     },
     {
       "competitor": "Phia",
-      "type": "website_change",
-      "detail": "定价信号: ['$ 82', '$25', '$ 170.00', '$ 150.00', '$ 155.00', '$ 265.00', '$ 142.50', '$ 120.00', '$ 160.00', '$ 144.00', '$ 175.00', '$ 165.00', '$ 200.00', 'Free'] → ['$ 82', '$25', '$245', '$20', '$337.99', '$199', '$224.25', '$1', '$232.99', '$249.99', '$169', '$289', '$31.96', '$89.95', '$143.20']",
-      "url": "https://www.phia.com/"
+      "type": "news",
+      "detail": "Phoebe Gates’s Phia drama is getting even stickier",
+      "date": "2026-11-12",
+      "source": "The Cut on MSN",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5ecd549b4c689e35aa875973b886&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fgeneral%2fphoebe-gates-s-phia-drama-is-getting-even-stickier%2far-AA2a2odL&c=3221479741880075177&mkt=en-us",
+      "summary": "The co-founder reportedly knew her AI shopping company was profiting on sales it shouldn’t have."
     },
     {
-      "competitor": "柚子衣橱",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "6.5 → 7.0",
-      "released_at": "2026-11-07",
-      "release_notes": "1. 搭配现在可以按类别调整，一次只更换其中一个类别。\n2. 统计新增「包含回收站」选项，可将回收站中的衣服计入统计。"
+      "competitor": "Phia",
+      "type": "news",
+      "detail": "Phoebe Gates’s Phia Drama Is Getting Even Stickier",
+      "date": "2026-11-12",
+      "source": "The Cut",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNVpCTHJXLTIwSklSakxfRG14U2I1Rlc5ZlNEQ1I1Z0RoMVhzMkZlX1FnMjVjbk90TXpJNUwyQ0l5S0hhWnc1OThXYU1yS0lQZzEyVkxyYmk2V2xqRVFZeFZTNk5iZXk0aWxTdEZ5VlgwNllIaU5rOW1POTdiZkIwOA?oc=5",
+      "summary": "Phoebe Gates’s Phia Drama Is Getting Even Stickier &nbsp;&nbsp; The Cut"
     }
   ],
-  "change_count": 21
+  "change_count": 14
 }
