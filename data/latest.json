@@ -1,6 +1,6 @@
 {
-  "week": "2026-W47",
-  "collected_at": "2026-11-16T01:34:21Z",
+  "week": "2026-W48",
+  "collected_at": "2026-11-23T02:14:21Z",
   "competitors": [
     {
       "id": "alta",
@@ -12,9 +12,9 @@
           "version": "2.2.11",
           "released_at": "2026-11-11",
           "release_notes": "New features every week! Discover the explore page, Home Screen widget, event and trip planning, and so much more. Improved styling algorithm and more realistic avatars.",
-          "rating": 4.8933,
-          "rating_all_versions": 4.8933,
-          "rating_count": 19569,
+          "rating": 4.89384,
+          "rating_all_versions": 4.89384,
+          "rating_count": 20546,
           "price": "Free",
           "genres": [
             "Lifestyle",
@@ -25,6 +25,294 @@
         }
       },
       "reviews": [
+        {
+          "date": "2026-11-21",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Best app ever!!",
+          "body": "Ever wonder what is in your closet!! Now I can scan my clothes and see how different items look on me!! I tell everyone about this amazing app!! Love love love!!",
+          "author": "Sarah W89"
+        },
+        {
+          "date": "2026-11-21",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Doesn't even cost a penny",
+          "body": "Have you ever watched \"Clueless?\" when Cher's closet picked out her clothes and showed her how her body would look in the outfit?? (Fancy and rich fr) anyway this app does the exact same. It's rated 13+ and you DO NOT HAVE TO PAY A SINGLE PENNY. Pretty simple, scan clothes from your closet and it'll organize outfits together for you on your body. If your wondering how it shows the fit on your own body, in the beginning it ask for a photo of your face then a full body photo if you have one, that's how it'll AI generate outfits you put together or it makes for you on your body!! I absolutely love this app, best one yet of 2026 in my opinion. No ads, no paying, no scam, not fake.",
+          "author": "JIMIN_PARKIE_07BTS"
+        },
+        {
+          "date": "2026-11-20",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Best app ever !",
+          "body": "The way you can add clothes so easily and simply has blown my mind , i love ittt !",
+          "author": "sevil jafari"
+        },
+        {
+          "date": "2026-11-20",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Wanna feel like Cher?",
+          "body": "Get this app YESTERDAY!!!  That’s pretty much my review.  You will never again say, “I have nothing to wear”.  I want to kiss the developer. It’s soooooo good.",
+          "author": "Kettajb"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Helps so much",
+          "body": "This app is just so amazing it has helped me with all my fits and is so nice to have the only thing I’d say is it is hard to get sum clothes on the thing.",
+          "author": "MeNelly12"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Shopping in my Own Closet",
+          "body": "I have used this to log almost my entire wardrobe and avoid decision fatigue/plan ahead/get new outfit combo ideas with the clothes I have. I feel like I’m shopping in my own closet and finding things I have that I forget to use. It tracks how much I actually use my clothes, which us golden, and planning outfits in advance should be fun near the end of the year.",
+          "author": "Hazel Tidewater"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 3,
+          "version": "2.2.11",
+          "title": "Great concept, bad execution",
+          "body": "I don’t like most of the app-created  “styled” outfits, as I feel there are issues with the app discerning proper colors and fabrics. Additionally, the app doesn’t allow you to delete and replace pics you upload for your avatar; you’re stuck with the first pic you upload. These issues are to be expected during the app design process; but they should have been fixed prior to releasing the app. \nBut until I find a better app, I’ll use this app to create/save my own styled outfits, to reference in the future.",
+          "author": "zanyzen51"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Easy to use!",
+          "body": "Picture taking is a breeze and the prettify feature make my clothes look great!",
+          "author": "jsmjrich"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "La mejor app para clóset",
+          "body": "Literal, te ayuda a escanear rapidísimo , sin tantas trabas, y te arma unos look espectaculares",
+          "author": "CorrupcionEstatal"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Impressive",
+          "body": "I think I first saw it on TikTok and downloaded the app. I then added a few pictures and never opened the app again, completely forgetting about it. A few weeks later somewhere I read that Alta now had a ChatGPT plug in (probably on an email from Alta) That peaked my interest so I decided to look deeper into Alta. I’ve been using every day since, learning the ins and outs of the app. I am SO impressed by this app. I’m shocked they don’t charge a subscription (please don’t!). Now I learned you can shop within the app.",
+          "author": "leticianj"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 3,
+          "version": "2.2.11",
+          "title": "It is a great app",
+          "body": "It’s a good app i just have way too many clothes to take pictures one by one but I like it",
+          "author": "GREAT APP TYSM"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Alta great experience",
+          "body": "Really enjoying this app. I have tried a few others and Alta seems like the best design, and runs the quickest on my phone. Customer service was great. \nReally appreciate the new purchase recommendations too!",
+          "author": "Tmoneynchg"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Just what I was looking for",
+          "body": "I am absolutely loving this app. I had been using AI to help me catalogue my closet and help me build outfits and figure out my style, but there were so many pieces missing including actually being able to go back and see my “closet.” Enter Alta Daily. It has everything I’ve been looking for and I have had so much fun going through my closet and adding it to the app. I use it daily to log my outfits, continue building my style, and help with packing lists and outfit ideas for trips. To be able to just peruse outfits it builds from my closet, style one particular item, or shop directly from the app, I literally feel like I am Cher in Clueless…every Millenial woman’s dream! Run for this app, it’s awesome!",
+          "author": "One_stephatatime"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 1,
+          "version": "2.2.11",
+          "title": "Eh",
+          "body": "it doesn’t follow simple instructions. It does a decent job of loading the clothes, but it doesn’t follow instructions when you ask it to make an outfit from your closet. It either uses the exact same item for every outfit, or it pulls items from the Internet. When using the help chat it just says to add more items. I don’t have more item.",
+          "author": "Katietherese2006"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "BARBIE LIFE",
+          "body": "personally I don’t give reviews to app but this app is well deserved. I suck at dressing up since I love mixing colors that simply don’t coordinate but this app has even improved my imagination!",
+          "author": "Litapao26"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Awesome!!",
+          "body": "I’m floored at how easy everything has been for me to add items to my closet, the prettify tool isnt perfect but it’s actually quite great, I’m LOVING this app and it is exactly what I was looking for. I love that it can auto sort and auto detect. So convenient!!! I can’t even remember the last time I reviewed an app, but this one has me in a chokehold. LOVE LOVE!!! I cannot WAIT to build my outfits (and the ones it is suggesting even with only 1/3 of my closet input are awesome already)!!! 10/10",
+          "author": "alibear0"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Don’t think twice!",
+          "body": "This is the coolest app I have seen in years! Somehow it magically pulls up perfect photos of your clothes. Then it not only styles your own wardrobe for you, you can try them on with your custom avatar and save looks to wear later. Even save looks to a calendar and it suggests items you could add that would make new outfits that you can try on a purchase. Super fun to play with and now when I’m out shopping I can see if it matches clothes in my closet at home!! And it’s free🤷🏼‍♀️",
+          "author": "Girl_NextDoor2u"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "BEST APP!",
+          "body": "This app it’s actually the best I have in my Phone, it’s very easy and perfect for the people who wants to start dressing and using their clothes more often.",
+          "author": "vielka nathalis1231"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Catalog Your Closet!",
+          "body": "I am using this app to catalog my closet & had it generate a packing list based on what is in my closet for my upcoming vacation.  \n\nIn the event of some catastrophic loss, I can see it as a valuable tool for insurance claims.",
+          "author": "GotHuskies?"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "I’m having so much fun",
+          "body": "I downloaded Alta to help me through a career pivot from tech to chaplaincy, and in the process began understanding my closet, my personal style, and the current gaps in my wardrobe, and what I can donate. I already invested in two new pieces that will work with my existing wardrobe and have a sense of where I want to go, and how I plan to get there. It’s like finally hiring a good financial advisor, after years of figuring out stuff on your own. Plus, I enjoy looking at everyone else’s outfits and trying them on for myself. Makes getting dressed creative and fun!",
+          "author": "Leemeck"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 4,
+          "version": "2.2.11",
+          "title": "My one feedback:",
+          "body": "Amazing app, I’m obsessed and it makes all my outfit planning way better",
+          "author": "Gemimarie"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "SO GOOD",
+          "body": "I love this aososososososososo much like my favorite app ever",
+          "author": "Flappy flamingo III"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Free Hannah Montana closet",
+          "body": "I use this every night before work and pick out the outfit I’m going to wear. It is so easy and convenient and made me dress so much nicer and more put together every day. It’s like the Hannah Montana closet that picks out her outfit everyday! 10/10 recommend I see the complaints about outfits not making sense and yes that is true many miss the mark, but you are able to easily go in and adjust the fit to make more sense. I enjoy making my own outfits by selecting one or two items I want to wear then see what looks good with them. It has helped me use more of the items in my closet. I am wearing items I had never previously thought to wear",
+          "author": "Erinrose0207"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "very helpful!",
+          "body": "this app is very helpful finding outfits for any occasion! trips, school, interview, home, etc. it’s very easy to set up and attach your clothes!",
+          "author": "ADDS/PAY"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "BEST APP EVER",
+          "body": "alta saves so much time in the morning i swear it’s one of the best and most successful app ever",
+          "author": "gogjfhjvv"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Lo mejor",
+          "body": "Lo que he probado hasta ahora facilita todo, es fácil de usar y canta la ropa más que bien",
+          "author": "Ig doll Yusely"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "I am absolutely IN LOVE with this app!",
+          "body": "I am absolutely IN LOVE with this app! It has been so much fun discovering all the amazing outfits I can put together with clothes I already own!\n\nInstead of constantly feeling like I need to buy something new, I can now focus on adding a few key pieces to make my wardrobe even more versatile.\n\nThis app has completely changed the way I look at my closet! I had no idea I already had hundreds of outfit combinations just waiting to be put together! \n\nHands down, my FAVORITE app by far! I’m obsessed!",
+          "author": "cool bro dude cool bro dude"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Speechless",
+          "body": "I’m not paid, affiliated, etc. with this app, so my review is legit. This app is incredible!! I kept waiting for it to charge me - never did. Uploaded 200+ items in 2hrs because it’s sooooo easy! If you are a clueless dresser like myself, you need this. While the avatars aren’t perfect, it absolutely gives you ideas on what to wear. I’m in love ❤️ Thank u, Alta!",
+          "author": "SoonerGirl326"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 1,
+          "version": "2.2.11",
+          "title": "Don't Download",
+          "body": "Got to the \"Choose 3 Brands\" page and I couldn't continue, waste of time",
+          "author": "William Regan"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 2,
+          "version": "2.2.11",
+          "title": "Can’t get past brand screen",
+          "body": "Right now I cannot even use the app because I can’t get past the choose 3 brands screen. I choose the ones I like and click continue and nothing happens.",
+          "author": "Cupcakegurl72802"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Perfect App",
+          "body": "A great app to know what you have in our closet. I love it!",
+          "author": "Juu France"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Love it!",
+          "body": "I like how you use my pieces in so many ways.  Thank  you!",
+          "author": "Good looking Di"
+        },
+        {
+          "date": "2026-11-14",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Awesome App",
+          "body": "This app is SO amazing and fun. It’s easy to use and will make you realize just how many outfits you already have in your closet! You can even try things on that you see online before you buy! So cool! Thanks ALTA!!",
+          "author": "Tlgon2info"
+        },
+        {
+          "date": "2026-11-14",
+          "rating": 5,
+          "version": "2.2.11",
+          "title": "Alta",
+          "body": "This is the best thing ever I been waiting for something like this since forever",
+          "author": "Mimi🎄❤️🍫"
+        },
+        {
+          "date": "2026-11-14",
+          "rating": 1,
+          "version": "2.2.11",
+          "title": "Terrible",
+          "body": "You upload your clothes and the AI is absolutely HORRIFIC at making outfits. It put together stuff that was ridiculous: see through layering red mesh shirt with green pants and high heels and marks it as “causal” like you’d wear that for errands! ummm no oh and your AI model is awful and FREAKY in a non flattering way",
+          "author": "TiredAFFF"
+        },
+        {
+          "date": "2026-11-14",
+          "rating": 5,
+          "version": "2.2.10",
+          "title": "Fun app to use your closet",
+          "body": "I love this app- helps me see everything I have and “shop my closet”",
+          "author": "I ❤️ poncho"
+        },
         {
           "date": "2026-11-13",
           "rating": 5,
@@ -48,14 +336,6 @@
           "title": "Exactly what I needed",
           "body": "My closet is overflowing with pieces I’ve collected over the years and yet I have nothing to wear.  This app has allowed me to catalog with I own, record what I’ve worn and also give me new style ideas with the items I have and also ones to shop for.  Uploading an item is a breeze. Also like knowing what brands I have in what size so I can better guess what size to order new pieces online in.  Looking forward to cataloging all my pieces and shopping for gaps.",
           "author": "deeboken"
-        },
-        {
-          "date": "2026-11-13",
-          "rating": 5,
-          "version": "2.2.11",
-          "title": "Awesome!",
-          "body": "This a the app I have wanted for so long! I can put outfits together or I can randomly have it done!! I can’t find anything wrong with this app.  I have found two long sleeves will overlap incorrectly but it’s wonderful and I can work with that! I have sent to friends to use also.",
-          "author": "Sarah W89"
         },
         {
           "date": "2026-11-12",
@@ -144,299 +424,9 @@
           "title": "Amazing!",
           "body": "Amazing! I love this app, my daughter has just left for college and she was my go to for outfits! This app is a game changer!",
           "author": "Ebeltra"
-        },
-        {
-          "date": "2026-11-11",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Game changer!!",
-          "body": "This app is a must have! I feel like I have a whole new wardrobe and finally know how to style my clothes! It also saves SO much time in picking out outfits for trips, events, or even just for the day!",
-          "author": "Kait_D_"
-        },
-        {
-          "date": "2026-11-10",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Life saver",
-          "body": "Best app ever! Didn’t know I needed this. Life changer",
-          "author": "maisarruda"
-        },
-        {
-          "date": "2026-11-10",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Great App",
-          "body": "This app is great.  So easy to use.  Took very little time to upload pictures.",
-          "author": "DB888!?"
-        },
-        {
-          "date": "2026-11-10",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Game changer",
-          "body": "This is what I needed to work my own closet! Love the store integration!",
-          "author": "jennadcaldwell"
-        },
-        {
-          "date": "2026-11-10",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Great!",
-          "body": "I just downloaded it today but i absolutely love it! The main reason I use it is to help me branch out of my comfort zone when putting outfits together! I have shows four of my friends the Alta app so far and one has already made a profile! She loves it already and she can't wait to start adding her own wardrobe!",
-          "author": "Sarahgose615"
-        },
-        {
-          "date": "2026-11-10",
-          "rating": 3,
-          "version": "2.2.10",
-          "title": "Needs more work",
-          "body": "I really liked the idea of the app. After uploading my closet it only chooses the same 3 outfits and the same pair of shoes with everything. I’m not sure if it’s a bug or what but it’s frustrating. I asked it for office wear and it kept giving me the same 3 outfits of which two were jeans instead of picking one of the many pairs of slacks I have.",
-          "author": "doskel"
-        },
-        {
-          "date": "2026-11-10",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "My favorite app",
-          "body": "I tell about this app to all my friends because I’m absolute obsessed. I had been struggling to organize my closet for so long because other apps have a very tedious process to upload items. However, closet upload is a breeze with this App and their prettify feature. The avatar functionality is also amazing to try out outfits and it was so helpful while packing for my recent trips. I think there’s space to add more features about closet utilization, and would love to see some stats/charts but in general I’m quite happy with things and all the improvements the team is always working on.",
-          "author": "lors2404"
-        },
-        {
-          "date": "2026-11-10",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "The Clueless Closet-FINALLY",
-          "body": "For years I tried different apps that promised to do this job and they just weren’t it. They lagged or didn’t quite have images that looked like my real clothes. ALTA finally changed all that. I love seeing every realistic piece of my closet, sorting by type, and seeing different combinations recommended to me. No more staring blankly at a crowded closet saying “I have nothing to wear!” ALTA made it so I try combinations I never knew would work well together and feel fresh and fun. Best of all it’s fun seeing an avatar of me for every day and you can invite your friends, too. One recommendation: being able to create an avatar based on our measurements would be PEAK! Otherwise an impeccable app.",
-          "author": "Ninalocks"
-        },
-        {
-          "date": "2026-11-10",
-          "rating": 4,
-          "version": "2.2.10",
-          "title": "Great!",
-          "body": "I only found this app recently, but I really like it. The only problem is sometimes the ai feature gets colors wrong it would either be too like or too dark. But great app!",
-          "author": "Sha:"
-        },
-        {
-          "date": "2026-11-10",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Almost Perfect - Excited for recommendations to improve",
-          "body": "I had been hoping/looking for something like this for a long time. The image capture when you input your closet is pretty remarkable. I’m was really impressed. I also appreciate features like building outfits around one piece of clothing, event specific recommendations, it can build outfit based solely on what is currently in my closet. I am looking forward to the model improving overtime to provide better outfit recommendations. Left to its own devices, the model will often overly bias certain articles of clothing, sometimes the pairing with outerwear is strange, color combinations can sometimes be iffy, etc. You need to give it a really good prompt or the recommendations can sometimes leave you feeling like “what’s the point?”",
-          "author": "Mr Average Dad"
-        },
-        {
-          "date": "2026-11-09",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Me encanta",
-          "body": "Es excelente el sistema de scaneo de la ropa woao súper rápido y la manera en que la app te da opciones pero que tu también puedes crear es genial me encantó y la recomiendo",
-          "author": "rdesiree"
-        },
-        {
-          "date": "2026-11-09",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Very nice",
-          "body": "Really cool app and better idea I have always had trouble with fits but no longer",
-          "author": "hdj jyxdk"
-        },
-        {
-          "date": "2026-11-09",
-          "rating": 4,
-          "version": "2.2.10",
-          "title": "Happy to keep using and see improvements",
-          "body": "This app is SO COOL. As someone with ADHD who is plus size and wstruggles with body confidence, this tool is amazing not only for organizing, planning and REMEMBERING what you have, but seeing yourself as a model is uplifting and encouraging. Just wanted to say thank you for sticking with it and really turning this into something. Really looking forward to seeing it evolve and improve. With that, is there a way to report bugs and/or suggestions for a better experience?",
-          "author": "CarrieLynn_7"
-        },
-        {
-          "date": "2026-11-09",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Yay!",
-          "body": "I started using this to figure out what’s in my closet and rotating my clothes in and out instead of just buying things that will never see the light of day. Plus I was given a really good advice that you should always wear your nice clothes out because there's gonna be one day that you don't ever wear them again, so do it!",
-          "author": "yippeeksg"
-        },
-        {
-          "date": "2026-11-08",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Closet Organisation",
-          "body": "This app has been super helpful with tracking my clothes, what I wear daily, and with what is in my closet. As a college student I can’t always remember what clothes are at home or here at school with me, this app has helped me figure that out.",
-          "author": "m.a.tt.e.r.b"
-        },
-        {
-          "date": "2026-11-08",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Amazing",
-          "body": "Amazing",
-          "author": "Bojjie67"
-        },
-        {
-          "date": "2026-11-08",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Game changer",
-          "body": "I almost never review apps, but this app is so good it deserves a review. For someone who needs to dress nice and look stylish, but doesn’t really have style, it has been incredibly helpful at putting together outfits.",
-          "author": "admca1201"
-        },
-        {
-          "date": "2026-11-08",
-          "rating": 1,
-          "version": "2.2.10",
-          "title": "Please fix this",
-          "body": "I was enjoying this app so much for the whole day. I used it. I had over 130 pieces of clothes and around 30 outfits on this app. Today when I tried to click onto it, it froze every time. I let it load for an hour and it still didn’t load, nothing would work. I even tried loading it on my iPad still with the same result.",
-          "author": "Vro67"
-        },
-        {
-          "date": "2026-11-08",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Amazing app!",
-          "body": "Love this app! So helpful!!",
-          "author": "Joe718187"
-        },
-        {
-          "date": "2026-11-08",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Finally using my wardrobe!",
-          "body": "For years I bought clothes, just bought clothes. I used several subscriptions, but always went for the easy pull. I wound up wearing the same options over and over. Now, I am finally using my entire closet, and having a blast doing it! And people recognize the change!",
-          "author": "dads_desktop_70"
-        },
-        {
-          "date": "2026-11-07",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Incredible app",
-          "body": "This app is brilliant. It’s made me feel like I’ve gotten a whole new wardrobe.",
-          "author": "InBedByNine"
-        },
-        {
-          "date": "2026-11-07",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Quickly becoming one of my favorite apps!",
-          "body": "I use Alta to keep my current closet in one place and to build outfits for a trip. I travel quite a bit, so I like creating capsule wardrobes for each trip. Most recently I built day by day looks in Alta for my London trip, then shared those looks with Muse to get feedback. I know you have a chatgpt integration (and I've tested it) but it would be great to have it work with Muse as well!",
-          "author": "moopg"
-        },
-        {
-          "date": "2026-11-07",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Alta is the BOMB",
-          "body": "I cannot begin to tell you how much this has changed my life!  I now know what someone looks like on me without running all over town trying things on.  The advice is spot on and very helpful for us fashion challenged. Things I would never think to put together look great.  I just created my suitcase for an upcoming trip.  It was simple and bound to keep my over packing in check.  I use it daily.  Thanks for such a cool app!",
-          "author": "Lynde27"
-        },
-        {
-          "date": "2026-11-07",
-          "rating": 1,
-          "version": "2.2.10",
-          "title": "Confusing ui seems not good",
-          "body": "Confusing ui seems not good",
-          "author": "Swedish darling"
-        },
-        {
-          "date": "2026-11-07",
-          "rating": 1,
-          "version": "2.2.10",
-          "title": "Don’t bother",
-          "body": "I thought it would be fun to try this app. Don’t bother. I took pictures of over 100 items of clothing and shoes. First of all the AI didn’t know how to style them, if mixed patterns that don’t complement each other, second it added items not in my wardrobe. Fortunately, I know how to style my wardrobe for someone that doesn’t this app is a nightmare.",
-          "author": "re2019"
-        },
-        {
-          "date": "2026-11-06",
-          "rating": 4,
-          "version": "2.2.10",
-          "title": "PRETTY IMPRESSIVE!!",
-          "body": "Started using the app about 2 weeks ago. I am extremely impressed with its amazing versatility. I’ve loaded about 250 items so far throughout the categories and it has rewarded me with literally hundreds of outfit options that I can scroll through.   Adding my saved outfits to their calendar function makes sure I can get out of bed and not have to hurt my brain figuring out what to put together. You open the app and your outfit of the day is posted right on the front page! Love it! I am having such fun playing with Alta! The Avatar feature is mind-blowing! The app does have some flaws that need work-arounds, but they don’t in the least detract from the app’s functionality or fun!I’m sure the Alta team is already aware of those and are addressing, or will eventually. One of the very best features? It’s FREE! Unheard of that something so unique, comprehensive and so highly serviceable comes without a price tag! Kudos to the Alta team for creating a top-notch app! Bravo!!\n(The 4 stars ref",
-          "author": "Elisa Painter"
-        },
-        {
-          "date": "2026-11-06",
-          "rating": 4,
-          "version": "2.2.10",
-          "title": "Very Convenient!",
-          "body": "I loveeee this app its super helpful to organize all my clothes and also help remember all the clothes I often forget i have! Only wish they’d let you organize, add/delete and specify the clothing type categories that would be greatttt. The accuracy is 90% but if we’re able to tweak the ai suggestions and details when it gets close to identifying the correct piece of clothing that would also be great but other than that 10/10!",
-          "author": "Sani4622"
-        },
-        {
-          "date": "2026-11-06",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Wow!!",
-          "body": "This app has literally changed my life and the way I view my closet",
-          "author": "nshsbsgsbsndbnd"
-        },
-        {
-          "date": "2026-11-06",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Fantastic catalog of closet!",
-          "body": "I reference the Alta app anytime I feel like I don’t know what to wear and it helps so much!",
-          "author": "RLane1210"
-        },
-        {
-          "date": "2026-11-06",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Fun way to reimagine my wardrobe",
-          "body": "I love how easy it has been to upload my wardrobe. I’m excited to see how Alta puts my current pieces together in more fashion forward ways to make my wardrobe feel fresh without having to buy all new pieces every season.",
-          "author": "Rachel66543"
-        },
-        {
-          "date": "2026-11-06",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Amazing App",
-          "body": "😂😂 When I installed this app, I realized just how many clothes I actually own! But my closet is still a mess.",
-          "author": "Nikihmd"
-        },
-        {
-          "date": "2026-11-06",
-          "rating": 4,
-          "version": "2.2.10",
-          "title": "No more clothes lost in the back of the closet!",
-          "body": "This app is great — it does a wonderful job of digitizing my wardrobe. It’s so nice to see everything in one place. While the styling suggestions can be a little odd, they always remind me of different combinations! It feels like a have a whole new wardrobe to work with!",
-          "author": "Sam Tins"
-        },
-        {
-          "date": "2026-11-06",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "SO GREAT!!!",
-          "body": "This app helps me make cute outfits every day, and it helps me so much! But something I would love Alta to add is hairstyles.",
-          "author": "Emmagh2015"
-        },
-        {
-          "date": "2026-11-05",
-          "rating": 5,
-          "version": "2.2.10",
-          "title": "Underrated",
-          "body": "I’m actually really surprised at the quality of this app. It’s developed really well. It’s so much more useful than I thought it would be.",
-          "author": "Jjpr25"
-        },
-        {
-          "date": "2026-11-05",
-          "rating": 5,
-          "version": "2.2.9",
-          "title": "Best outfit-planning app ever!",
-          "body": "The main reason of why I’m using ALTA is to keep track of my clothes and start using things I don’t usually use because I don’t know how to combine them!.",
-          "author": "PabloMV5"
         }
       ],
-      "news": [
-        {
-          "date": "2026-11-13",
-          "title": "Permission To Come Home: Dr. Jenny Wang on Asian Americans and Mental Health",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2VmVEtqSG92NFMtMVFvbS1ULVQ4cDF5c0tCdndMdkVjRWFZN1Jzd2xTQUZja1dXY0MydVAwUjR1cS1YY002OG53U1pra2czUjdhZjJpYjVIeEdkNnNEeVNZYnhKSmdYMFNUM2IxZVpDYUpwNnJIWWRhSlM2TkFKb1p1RmlKek1NMkdZOG4teHM4bWN5djUzZTVsckZ1Mmh0dFpqOTZjb1FvbXM?oc=5",
-          "source": "Asia Society",
-          "summary": "Permission To Come Home: Dr. Jenny Wang on Asian Americans and Mental Health &nbsp;&nbsp; Asia Society",
-          "via": "google",
-          "is_founder_news": true
-        }
-      ],
+      "news": [],
       "website": {
         "url": "https://www.altadaily.com/",
         "title": "Alta | Your personal AI stylist that truly gets you",
@@ -457,12 +447,12 @@
       "market": "global",
       "app": {
         "apple": {
-          "version": "11.30.0",
-          "released_at": "2026-11-09",
+          "version": "11.31.1",
+          "released_at": "2026-11-17",
           "release_notes": "Recent updates in the Stitch Fix app:\n\n• Bug fixes & improvements. Updates make your experience even more seamless.\n\nWhat do you think of the Stitch Fix app? If you like us, please write a review in the App Store! Problems or suggestions? Please email hello@stitchfix.com.",
-          "rating": 4.69448,
-          "rating_all_versions": 4.69448,
-          "rating_count": 144391,
+          "rating": 4.69407,
+          "rating_all_versions": 4.69407,
+          "rating_count": 145211,
           "price": "Free",
           "genres": [
             "Shopping",
@@ -473,6 +463,142 @@
         }
       },
       "reviews": [
+        {
+          "date": "2026-11-20",
+          "rating": 1,
+          "version": "11.31.1",
+          "title": "0/10",
+          "body": "If I could give 0 stars I would. This app is made for rich people and not at all working class regular people. I requested the cheapest possible options and the order was still over 300$ for 5 items. This is not at all what I thought it was and the expirience was overall terrible.",
+          "author": "Allo2323"
+        },
+        {
+          "date": "2026-11-20",
+          "rating": 2,
+          "version": "11.31.1",
+          "title": "Need more seasonal appropriate choices",
+          "body": "The daily Shuffle has too many out of season clothes",
+          "author": "Sprat101"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "11.31.1",
+          "title": "Fun and easy",
+          "body": "Love it.  Does the shopping for me?",
+          "author": "Wakristi26"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 5,
+          "version": "11.31.1",
+          "title": "First fix",
+          "body": "Loved every item in my initial stitch fix. Quality items with style and flare. One item had a little flaw and was replaced immediately. Return was very easy",
+          "author": "CMQman"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 5,
+          "version": "11.31.1",
+          "title": "The original & BEST",
+          "body": "Absolutely the best in the industry. I started with them years ago took a break for health reasons and I’m back to stay. They care about you too not just making a buck!! Try it once you’ll love it too!!!",
+          "author": "NbdysAngel"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 3,
+          "version": "11.31.1",
+          "title": "My opinion",
+          "body": "I am 77 years old retired and don’t want to look 17. I want casual comfortable and update.",
+          "author": "Amrizepol"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 2,
+          "version": "11.31.1",
+          "title": "Lack of style and any sophistication. Would like to see more interesting pieces.",
+          "body": "Prefer to have more high-end styles. I feel like although I might be 54, the styles I’m receiving are elderly and look like something I would buy at Walmart. I prefer much more fashionable high-end clothing.",
+          "author": "MissKarleyR"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 5,
+          "version": "11.31.1",
+          "title": "Best decision I ever made!",
+          "body": "I am so pleased with the items I’ve purchased. My stylist definitely knows my style and sends me some great picks. Some I may not have picked out for myself yet I ended up loving them when I tried them on. I can’t say enough good things about Stitch Fix. My wardrobe is so much more functional with their help!",
+          "author": "gw2bur"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 5,
+          "version": "11.31.1",
+          "title": "Options",
+          "body": "I have been a club fan for the last five years. I love the different stylist and the different taste while sticking with standard pieces. Thank you stylist.",
+          "author": "Lanaec"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 2,
+          "version": "11.31.0",
+          "title": "Cheap Clothes",
+          "body": "If you shop for your clothing at walmart/target etc then you will love this service.    If you insist on brand name - you will not.",
+          "author": "Chrishaas61"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 3,
+          "version": "11.31.0",
+          "title": "I love the idea",
+          "body": "I love that I get to try on pieces that I wouldn’t normally even think of. Also, I love learning how to put different outfits together,& using different brands. It’s hard to get pants that fit me well. Different brands fit differently & I know you can return & ask for a different size-I just wish that was faster.",
+          "author": "NewOrleansBecky"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 1,
+          "version": "11.31.0",
+          "title": "Another app that won’t cancel",
+          "body": "I need to just avoid these free trials because even after you cancel they will still charge you. I had to change my card because stitch fix would not stop taking money. Also, the clothes they sent that I was “styled” for were all like xxl. I’m a small medium… it’s just ridiculous.",
+          "author": "Halofusbck"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 5,
+          "version": "11.31.0",
+          "title": "I always have something to wear!",
+          "body": "Since starting with StitchFix  in 2020 I love that I always have something to wear its all very convenient to go with something in my closet!",
+          "author": "kemicinfin"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 5,
+          "version": "11.30.0",
+          "title": "Awesome",
+          "body": "I love stitch Fix. I hate shopping, this is perfect for me. Love the clothes, shoes, accessories, jackets and me sweaters",
+          "author": "Ann Collins"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 1,
+          "version": "11.30.0",
+          "title": "Generic cheap clothes not styled to my body or style and overpriced.",
+          "body": "I advised in notes I was a true hour glass and provided measurements \n\nThe clothes sent were made for a person with no bust or butt. \n\nThey sent baggie jeans with square fit and square cargo pockets in front and I’m very short 5’4 did not touch my ankles .   They would be cargo on anyone else.  \n\nThe sweaters were all round poofy style or had buttons and not flattering to my figure.   \n\nClothes are not name brands Walmart or target quality and charge like they are designer labels.  \nAdvised wide width on shoes sent medium width.  \n\nThis seemed like generic box they just pre box for everyone.  Won’t order again.",
+          "author": "Coo0818"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 1,
+          "version": "11.30.0",
+          "title": "Rip off",
+          "body": "They don’t stay in the budget you choose! They sent me really expensive clothes that I couldn’t afford!",
+          "author": "DeAnneFuller"
+        },
+        {
+          "date": "2026-11-14",
+          "rating": 2,
+          "version": "11.30.0",
+          "title": "Boring",
+          "body": "I used to receive some very cool clothes but the past fixes have been very dull and ordinary.",
+          "author": "Lrv*1971"
+        },
         {
           "date": "2026-11-13",
           "rating": 5,
@@ -736,160 +862,41 @@
           "title": "Interesting Selections",
           "body": "TKO",
           "author": "TKOGwen"
-        },
-        {
-          "date": "2026-10-30",
-          "rating": 5,
-          "version": "11.28.0",
-          "title": "Stylist nailed it with 1st fix box!",
-          "body": "I loved every piece. One I normally wouldn’t have picked out but it looked great on me! Thank you!!",
-          "author": "Lizril1"
-        },
-        {
-          "date": "2026-10-30",
-          "rating": 5,
-          "version": "11.28.0",
-          "title": "Love stitchfix",
-          "body": "I’ve been using Stitch Fix for so long, I can’t even remember when I started using it. I love how they have made some updates- including showing me photos of myself in their clothes.  This one is a huge plus for me.  I also appreciate the chance to preview before an order is shipped.",
-          "author": "Ag is in the house"
-        },
-        {
-          "date": "2026-10-29",
-          "rating": 5,
-          "version": "11.28.0",
-          "title": "I’ve only done this one. Was very impressed with the feel and how well they they were made.",
-          "body": "Loved everything in the box!",
-          "author": "Sharonfay1128"
-        },
-        {
-          "date": "2026-10-29",
-          "rating": 4,
-          "version": "11.28.0",
-          "title": "Vision AI/Top Picks",
-          "body": "Vision AI is pretty cool. It doesn’t update often though so I typically look through the outfits made for you. Those are cool but bc they’re AI they take a min to make. Would be better if it was premade bc I HATE waiting for each image to be generated. Like, they suggest the outfits, they might as well just make the image like the vision ai. Kind of annoying",
-          "author": "Jamerz123"
-        },
-        {
-          "date": "2026-10-28",
-          "rating": 5,
-          "version": "11.28.0",
-          "title": "Game Changer!",
-          "body": "I have been incredibly pleased with Stitch Fix! It has completely opened me up to new trends and varieties of styles that I wouldn't have otherwise tried. I love that they offer a wide mix of stylists. While some pay closer attention to my specific style notes than others, my overall experience with the fixes has been wonderful. The quality of the trousers, blouses, jackets, and turtlenecks I have received is absolutely amazing.\nThe service is exceptionally convenient for both men and women who want a personalized shopping experience. I really appreciate that there are no upfront shipping or return fees—you just pay a $20 styling fee that is fully credited toward anything you decide to buy. While the prices can run a bit high, the superior quality of the clothing makes it completely worth it!",
-          "author": "Sherie R"
-        },
-        {
-          "date": "2026-10-28",
-          "rating": 1,
-          "version": "11.28.0",
-          "title": "Does not listen to feedback",
-          "body": "I say don’t send me anything red or anything flannel or anything with quarter sip. That’s what you keep trying to send me. I say $110 for shoes is too pricey and you send me $120 shoes. Read the feedback. You’ve lost my business",
-          "author": "Brandon Moroney"
-        },
-        {
-          "date": "2026-10-24",
-          "rating": 5,
-          "version": "11.27.0",
-          "title": "Charity",
-          "body": "LOVE",
-          "author": "Chatty Nutt"
-        },
-        {
-          "date": "2026-10-24",
-          "rating": 5,
-          "version": "11.27.0",
-          "title": "Takes the Guesswork away",
-          "body": "I love the style options and how I’ve been shown how to mix and match pieces I already own. Each piece I’ve received has been high quality. I’ve been a Stitch Fix regular for years now. I still have some of my very first pieces because of the quality and timeliness style.",
-          "author": "Mrs. Kochman"
-        },
-        {
-          "date": "2026-10-23",
-          "rating": 5,
-          "version": "11.27.0",
-          "title": "New customer",
-          "body": "I haven’t received my outfits yet. But it’s been so much fun answering questions about my style. They ask questions about the way I like how it works and feels and how it fits for me. Tons of options. Can’t wait for the shoes to be honest.",
-          "author": "so.n.ya.1"
-        },
-        {
-          "date": "2026-10-23",
-          "rating": 5,
-          "version": "11.27.0",
-          "title": "Fun Surprise",
-          "body": "I’m suddenly wearing styles that I wouldn’t have tried on. My stylist sent an epic cardigan that is the most wonderful shade of seasonal orange. She also sent a pair of Sketchers that are incredible looking. I’m very happy so far.",
-          "author": "wiselady39"
-        },
-        {
-          "date": "2026-10-23",
-          "rating": 4,
-          "version": "11.27.0",
-          "title": "Styling for youngsters",
-          "body": "Would prefer styling for my age",
-          "author": "JesseT06!"
-        },
-        {
-          "date": "2026-10-21",
-          "rating": 5,
-          "version": "11.27.0",
-          "title": "Life changing",
-          "body": "Stitch fix has been my best partner in my weight loss journey.  Having lost 100+ pounds I’m finally back to pre-child birth weight and so happy with my look.  The clothes from SF have fit my esthetic perfectly and my stylist has nailed it every time.  My husband and I are both hooked and will be for life!",
-          "author": "MissD1980"
-        },
-        {
-          "date": "2026-10-21",
-          "rating": 5,
-          "version": "11.27.0",
-          "title": "Love Stitch",
-          "body": "I love getting my stitch box! It’s so exciting getting and trying on all the clothes! I even look forward to my preview! Love it🩷",
-          "author": "WhitneyCaleb"
-        },
-        {
-          "date": "2026-10-21",
-          "rating": 1,
-          "version": "11.27.0",
-          "title": "Lousy styling",
-          "body": "My profile option and feedback is never considered for my next pick.  I make the same feedback of no high rise pants in every box and yet my boxes continue to be full of high rise.   I have other color options but everything is either black or drab.  Very disappointing.",
-          "author": "Custerl2000"
-        },
-        {
-          "date": "2026-10-20",
-          "rating": 1,
-          "version": "11.27.0",
-          "title": "Awful product selection",
-          "body": "So far, it does not seem like you can put men’s clothing and women’s clothing in the same style, so if I am a woman who occasionally likes men’s sweaters, I would have to pay the $20 styling fee twice, one for each gender clothing, because they won’t put men’s and women’s clothing in the same box. I am one person. I am not paying double the fees because you are so binary about clothing selection.\n\nUpdated to clarify their response: I did contact your support, their only solution was to pay the $20 styling fee twice even though I am one person. It being logistically more complicated to be ethically responsible is not an excuse. It is corrupt practice.",
-          "author": "tuc39033"
-        },
-        {
-          "date": "2026-10-19",
-          "rating": 2,
-          "version": "11.27.0",
-          "title": "Boring Options",
-          "body": "You always send jeans or black pants. You never send more trendy clothes",
-          "author": "Dexmb"
-        },
-        {
-          "date": "2026-10-19",
-          "rating": 3,
-          "version": "11.27.0",
-          "title": "The second grouping I’m not crazy about",
-          "body": "I believe I have sent you that I do not like the v vests  especially the puffy ones don’t need that many sweaters don’t care for the blazers( I’m in Florida) I would like trousers… please let me know if I am doing something wrong and explaining my likes and dislikes",
-          "author": "Angry-rabbit"
         }
       ],
       "news": [
         {
-          "date": "2026-11-14",
-          "title": "Why Stitch Fix Fell Even As Sales Rose",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5dc247df4943bfc7894c98495e30&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwhy-stitch-fix-fell-even-200705793.html&c=8040455906405059554&mkt=en-us",
-          "source": "Yahoo Finance",
-          "summary": "Stitch Fix had fresh evidence to discuss by late September 2026, when it reported Q4 revenue of US$324.418 million and narrowed its quarterly loss to US$2.065 million, with net margin at 0.6% below ...",
+          "date": "2026-11-20",
+          "title": "46 Public Companies Founded by Women",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wckJJNGZkSmNuTTJ5b2VMbkdYVjE1VlN5aC1QTmZLQXdOVkFra3pGVEhESzZJUXVTZGRwMnAxY1V2ZFl4NjN4aWNReUFJQUNPRkFKVmg0LVdfMUUzS1hjWk9sTzBGT0otQ1B2S2FERVQ?oc=5",
+          "source": "The Story Exchange",
+          "summary": "46 Public Companies Founded by Women &nbsp;&nbsp; The Story Exchange",
+          "via": "google"
+        },
+        {
+          "date": "2026-11-19",
+          "title": "Stitch Fix Announces Date for First Quarter 2027 Financial Results and Conference Call",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a1a325634d00abd816d8c029501c&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fannounce%2fdetail%3fdockey%3d600-202611191605BIZWIRE_USPRX____20261119_BW287103-1&c=733019407015742231&mkt=en-us",
+          "source": "FT Markets",
+          "summary": "A live webcast of the call will be accessible on the investor relations section of the Stitch Fix website at To access the call by phone, please register at this registration link. Upon registration, ...",
           "via": "bing"
         },
         {
-          "date": "2026-11-12",
-          "title": "Stitch Fix stock trades at 2.55 euros before December results",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5dc247df4943bfc7894c98495e30&url=https%3a%2f%2fwww.ad-hoc-news.de%2fboerse%2fnews%2fnebenwerte%2fstitch-fix-stock-trades-at-2-55-euros-before-december-results%2f70501434&c=696330662286425951&mkt=en-us",
-          "source": "Ad Hoc News",
-          "summary": "The next reported results are scheduled for December 3, 2026. Stitch Fix stock traded at 2.55 euros on Lang & Schwarz at 23:00 CET on Thursday, November 12, 2026. The online styling company remains a ...",
-          "via": "bing"
+          "date": "2026-11-17",
+          "title": "What Does Stitch Fix (NASDAQ:SFIX) Latest Performance Reveal?",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWFGN0YzTlNhMTNNNUxJYjM5amp1VjlHU1ZUY3Nta0t2TkxxNnd3Ym90c1VQVUJydWdHZHdycUNwM2NpVmphWEFxSi1IcnN6VUZ2dGxhV0YwNllWODRIY3o3YmZwaEMzMjZVRmJmdTZvbzREdXpJQUJwbFI3NVdSMFdJeEdCYTMxcU1xMGNQeWtORldOQVl1N1NrZVZWVDBnZ2Nn?oc=5",
+          "source": "Kalkine Media",
+          "summary": "What Does Stitch Fix (NASDAQ:SFIX) Latest Performance Reveal? &nbsp;&nbsp; Kalkine Media",
+          "via": "google"
+        },
+        {
+          "date": "2026-11-18",
+          "title": "Stitch Fix and Flag & Anthem Take the Guesswork Out of Holiday Gifting for Men with Picks from Eli Manning",
+          "url": "https://newsroom.stitchfix.com/blog/stitch-fix-and-flag-anthem-take-the-guesswork-out-of-holiday-gifting-for-men-with-picks-from-eli-manning/",
+          "source": "官方发布",
+          "summary": "When asked what they want for the holidays, men’s top responses are notoriously vague: “I don’t need anything” (40%), “I don’t know” (36%) and “Don’t buy me anything at all” (33%).&#160; That can leave shoppers feeling stuck. Nearly half of consumers (49%) say adult men are the hardest people to shop for during the holidays. [&#8230;] The post Stitch Fix and Flag &amp; Anthem Take the Guesswork Ou",
+          "via": "official",
+          "official": true
         }
       ],
       "website": {
@@ -910,12 +917,12 @@
       "market": "global",
       "app": {
         "apple": {
-          "version": "1.0.2",
-          "released_at": "2026-11-05",
-          "release_notes": "Scan your clothes, share anything into Essembl, and see all your looks in one place.\n\n• Scan your clothes: tap the shutter for each piece, or hold to film and say the brand. Each one is cut out in seconds and lands in your wardrobe.\n• Share to Essembl: share a photo or a link from TikTok, Pinterest, Safari or any app. Add it to your closet, find it in shops or rate the look.\n• Your looks, in one place: every outfit check and glow-up, each photo cut out, in Wardrobe › Looks.\n• A new + button: add clothes, rate your look or get outfit ideas from anywhere.\n• Rate my look: the detailed rating is back, with style, colour, texture and fit.\n• Smarter outfits: better layering (a base, a layer, then a jacket when it’s needed) and more variety.\n• Rate the AI’s ideas: thumbs up or down on Studio ideas, and tell us what’s off.\n\nPlus lots of fixes and polish.",
-          "rating": 4.54213,
-          "rating_all_versions": 4.54213,
-          "rating_count": 4984,
+          "version": "1.0.3",
+          "released_at": "2026-11-18",
+          "release_notes": "See your outfits on you, and a faster, smoother Essembl.\n\n• See it on you: add one photo and every outfit shows on you. Your daily outfits on Today, any board in the Studio with Try it on, and each try-on as a photo or cut out.\n• Faster: your wardrobe, outfits and Today show straight away, even right after you open the app.\n• Smoother sheets: every pop-up looks and moves the same, and scrolling inside one no longer drags it around.\n• Clearer when offline: if Essembl can't be reached you'll see it, and everything reloads by itself once it's back.\n• Ready for iOS 27 and iPhone Duo: the app fills the bigger screen when unfolded.\n• More accurate city names for your weather.\n\nPlus lots of fixes and polish.",
+          "rating": 4.54206,
+          "rating_all_versions": 4.54206,
+          "rating_count": 5064,
           "price": "Free",
           "genres": [
             "Lifestyle",
@@ -926,6 +933,46 @@
         }
       },
       "reviews": [
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "1.0.3",
+          "title": "Brilliant!",
+          "body": "Ever since I was a tween I dreamt of having one of those computers that showed you your closet and made outfits for you. And now as a grown woman I’m absolutely living my dream via this app! Developers made some serious upgrades in the last few months that have taken it from wonderful to exceptional. The ability to capture clothing from pictures, screenshots, or video is excellent. I love how adaptable it is—you can change a picture that might have missed something small like a pocket or ribbed versus not. I have also appreciated how responsive the folks are to issues and feedback. Small team—and still kind, professional, and prompt. Way to go, Essembl!",
+          "author": "Instantly loved"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 5,
+          "version": "1.0.2",
+          "title": "My closet is full but idk what to wear",
+          "body": "Essemble: don’t worry, I got you fam",
+          "author": "Localnomad"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 1,
+          "version": "1.0.2",
+          "title": "Don’t waste your time",
+          "body": "Doesn’t listen to your feedback. Kept telling me to tuck everything in even though I said I like a loose baggy fit. Hated this and can’t get a refund. Waste of money (:",
+          "author": "Kxrbyx"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 4,
+          "version": "1.0.2",
+          "title": "Shorts photos",
+          "body": "Overall I really like the app! The most significant area of improvement is when I take pictures of my shorts, the AI doesn’t always work to clean the shorts up. It does well like 90% of the time with tops, but not pants or shorts.",
+          "author": "Jempsen"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 4,
+          "version": "1.0.2",
+          "title": "Helpful but I wish I could do more",
+          "body": "I wish I could ask for a specific event. I also wish I could categorize my outfits or at least the pieces Into seasons. I also wish that if I want to build an outfit around a specific piece, but it doesn’t suggest that I remove that piece when I go to build it. I also wish I could tell it that I would like some more accessories because I’ve uploaded all of them, but it gives me the same ones perhaps someway to indicate that you want more variation?",
+          "author": "Amy67"
+        },
         {
           "date": "2026-11-14",
           "rating": 5,
@@ -1285,46 +1332,6 @@
           "title": "Cool idea meh execution",
           "body": "Not that great at recognizing clothing options without a clear way to fix it if it ids wrong. Be cool if you could like use the label or add brand info or something. Just kind of frustrating that it is so dependent on AI when it doesn’t work",
           "author": "facepalmmmmm"
-        },
-        {
-          "date": "2026-09-08",
-          "rating": 1,
-          "version": "0.2.28",
-          "title": "Bad",
-          "body": "So glad I used some pics in my photo gallery first before photographing a bunch of my stuff. It’s just similar-ish AI versions, not my actual outfits. Such a scam",
-          "author": "Nickbrpewn5439"
-        },
-        {
-          "date": "2026-09-06",
-          "rating": 1,
-          "version": "0.2.28",
-          "title": "A time sink that isn’t worth the effort",
-          "body": "Needs a lot of improvements to be worth the money. I photographed everything in my closet and unfortunately over half of it was not generated accurately (skirts were pants, pants were tops). The outfits were deeply random (it recommended I wear heels with jeans and a bucket hat for a casual outing)   Unfortunately the technology is just not there yet, especially for what they are charging.",
-          "author": "annahenda"
-        },
-        {
-          "date": "2026-09-05",
-          "rating": 2,
-          "version": "0.2.28",
-          "title": "No free tier",
-          "body": "There is no free version of the app, you have to subscribe first to access anything. This wasn’t explained before account creation. Would be cool if there was a free version where you could upload wardrobe and the AI portion was locked behind a subscription",
-          "author": "garygary28"
-        },
-        {
-          "date": "2026-09-01",
-          "rating": 1,
-          "version": "0.2.28",
-          "title": "Behind a paywall",
-          "body": "This app is completely behind a paywall even though it is not advertised to be. You waste 10 minutes of your time setting up an account just to be hit by fees. Don’t waste your time.",
-          "author": "Wkdbebbehxidb"
-        },
-        {
-          "date": "2026-08-30",
-          "rating": 1,
-          "version": "0.2.28",
-          "title": "Terrible",
-          "body": "I paid 60 for this but the AI doesn’t even extract a real realistic image of the clothes I uploaded, it’s such a scam",
-          "author": "imsolal"
         }
       ],
       "news": [],
@@ -1346,12 +1353,12 @@
       "market": "global",
       "app": {
         "apple": {
-          "version": "3.4.294",
-          "released_at": "2026-11-11",
+          "version": "3.4.295",
+          "released_at": "2026-11-17",
           "release_notes": "What to wear? Already sorted.\nPlanner now suggests outfits based on your wardrobe and the weather, so getting dressed feels easier. You can also plan ahead for trips, weekends and events by changing your location.",
-          "rating": 4.66704,
-          "rating_all_versions": 4.66704,
-          "rating_count": 12131,
+          "rating": 4.6656,
+          "rating_all_versions": 4.6656,
+          "rating_count": 12180,
           "price": "Free",
           "genres": [
             "Lifestyle",
@@ -1361,18 +1368,50 @@
           "app_url": "https://apps.apple.com/us/app/whering-your-digital-closet/id1519461680?uo=4"
         },
         "google_play": {
-          "version": "3.4.294",
-          "released_at": "Nov 10, 2026",
+          "version": "3.4.295",
+          "released_at": "Nov 16, 2026",
           "release_notes": "",
-          "rating": 4.414365,
-          "rating_count": 28354,
-          "review_count": 552,
+          "rating": 4.4198895,
+          "rating_count": 28487,
+          "review_count": 553,
           "installs": "5,000,000+",
           "price": 0,
           "app_url": "https://play.google.com/store/apps/details?id=com.whering.app&hl=en&gl=us"
         }
       },
       "reviews": [
+        {
+          "date": "2026-11-20",
+          "rating": 1,
+          "version": "3.4.295",
+          "title": "Meh 😑",
+          "body": "It’s hard to use, the camera is weird, and they ask for a lot of personal information when they do NOT need it, I just want Cher’s app lol 🤪 . Would not recommend even though it’s free it needs work… A LOT OF IT \nMaybe it’s just me but I don’t like it at all",
+          "author": "reeveymac"
+        },
+        {
+          "date": "2026-11-20",
+          "rating": 3,
+          "version": "3.4.295",
+          "title": ".",
+          "body": "Don’t get me wrong it seems like a nice overall app for styling ur clothes but when you take the pictures is you want it to look nice you have to pay to enhance it or it going to look like the same wrinkly piece of clothing the whole time but besides that it seems like a nice app",
+          "author": "Djebzowncj"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 5,
+          "version": "3.4.295",
+          "title": "I frigging LOVE this app",
+          "body": "It’s just so neat. Reminds me of the app on the movie clueless. \nAs a person with ADHD I tend to forget about most of the things that I own, and this app helps me remember clothes that I love that tend to hide in the back of the closet and create/plan cute outfits in advance to any gatherings or events. I’m obsessed!",
+          "author": "Mads.1999"
+        },
+        {
+          "date": "2026-11-14",
+          "rating": 4,
+          "version": "3.4.294",
+          "title": "it’s cool",
+          "body": "the app is cool but sometimes it doesn’t take out the background as much",
+          "author": "clam_shell98"
+        },
         {
           "date": "2026-11-14",
           "rating": 1,
@@ -1742,36 +1781,85 @@
           "author": "Jazmynya777"
         },
         {
-          "date": "2026-09-01",
-          "rating": 3,
-          "version": "3.4.33",
-          "title": "Rating",
-          "body": "It’s fun and cool until it has an “error” trying to do anything, i can’t even save an outfit without it saying “error saving outfit” and it’s CONSTANT",
-          "author": "hebridvakf"
-        },
-        {
-          "date": "2026-08-30",
+          "date": "2026-11-22",
           "rating": 5,
-          "version": "3.4.33",
-          "title": "Perfect",
-          "body": "Loveeeeeee",
-          "author": "Avocadolover69999￼"
+          "version": "3.4.295",
+          "title": "",
+          "body": "Thank you for this beautiful app 💕🥺",
+          "author": "Andrea K",
+          "thumbs_up": 0
         },
         {
-          "date": "2026-08-29",
-          "rating": 5,
-          "version": "3.4.33",
-          "title": "obsessed",
-          "body": "amazing app! just one thing, please add more BRANDS!!! a lot of well known brands are missing. otherwise, love this app",
-          "author": "Nnnqqquuu"
-        },
-        {
-          "date": "2026-08-29",
+          "date": "2026-11-21",
           "rating": 4,
-          "version": "3.4.33",
-          "title": "good other than annoying bug",
-          "body": "for the past few weeks i’ve had this bug where when i try to filter by a certain category nothing happens, which is really annoying given that it’s a huge reason why this app is so convenient! once that gets fixed though, this app will go back to being a staple for me that i love",
-          "author": "elodiesmiles"
+          "version": "3.4.295",
+          "title": "",
+          "body": "I just started using this up and learning about it but one of the things that I would find helpful is if you could get things into albums more easily. maybe if the option was listed when you're filling out the details about the item. I understand that lock box are supposed to be for outfits. maybe albums is just not functional",
+          "author": "K Ash",
+          "thumbs_up": 0
+        },
+        {
+          "date": "2026-11-20",
+          "rating": 3,
+          "version": "3.4.295",
+          "title": "",
+          "body": "I create a copy of a look, but instead it shows a blank space with no clothes from the look. What kind of bug is this?",
+          "author": "Blackbird Swirl",
+          "thumbs_up": 0
+        },
+        {
+          "date": "2026-11-20",
+          "rating": 1,
+          "version": "3.4.295",
+          "title": "",
+          "body": "constantly not working!!!",
+          "author": "Isabelle Carvalho",
+          "thumbs_up": 0
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "3.4.294",
+          "title": "",
+          "body": "this app is epic",
+          "author": "molly",
+          "thumbs_up": 0
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 5,
+          "version": "3.4.294",
+          "title": "",
+          "body": "Love it! Definitely the best virtual wardrobe option ive ever come accross. A couple of things id like to see are being able to search other people based on the style words they choose, being able to see accessories like hats tights or jewellry in the style me tab, and being able to swipe sideways to scroll through outfits instead of having to exit out every time. Looking forward to see what useful new features are added!",
+          "author": "Celia Lynn",
+          "thumbs_up": 0
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 5,
+          "version": "3.4.294",
+          "title": "",
+          "body": "this is fantastic! it's helped me explore the clothes I already have and fall in love with my wardrobe all over again!",
+          "author": "Bella_therapy Corinne R",
+          "thumbs_up": 0
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 1,
+          "version": "3.4.294",
+          "title": "",
+          "body": "didn't understand the concept",
+          "author": "Sankalp Singh Rajput",
+          "thumbs_up": 0
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 1,
+          "version": "3.4.294",
+          "title": "",
+          "body": "the worst app I have ever seen. I wasted my time taking pictures of my entire wardrobe to find out that the style is worse than myself and I downloaded this app for a reason I did not want anything from the scalp all I wanted was to help me style my clothes everyday just to skip looking at the mirror day after day. I'm removing this ASAP. It wasted my time.",
+          "author": "fatouna nefzi",
+          "thumbs_up": 0
         },
         {
           "date": "2026-11-14",
@@ -1933,7 +2021,7 @@
           "title": "",
           "body": "Perfect digital wardrobe. I love building my wardrobe, and seeing it visually. it's also very good if you fold alot of your clothes away, if like me you forget what you can't see, this is perfect. and I often waste alot of time faffing trying to pick something to wear in the morning so this makes things much easier, I can decide the night before. it just helps me organise myself alot more. and it's fun. would highly recommend.",
           "author": "Sophie Rowles",
-          "thumbs_up": 1
+          "thumbs_up": 2
         },
         {
           "date": "2026-10-09",
@@ -1942,7 +2030,7 @@
           "title": "",
           "body": "This app is amazing! 😍 I absolutely love the possibilities it offers, especially the opportunity to explore different styling combos. One feature that would make it even better would be a version of the styling dress-me feature that includes a fourth layer for hijabs. 🙏 Rather than limiting the extra layer to outerwear, it would be amazing to have the option to style accessories, including hijabs, so I could build outfits inspired by my hijab and explore different combos!!",
           "author": "Soumia Hifdi",
-          "thumbs_up": 1
+          "thumbs_up": 2
         },
         {
           "date": "2026-10-08",
@@ -2014,7 +2102,7 @@
           "title": "",
           "body": "good for cataloging my wardrobe. i wish the desktop version had more functionality beyond just viewing my items, i want to add product links, images, and prices on desktop. i wish i could view specific items from another person's outfit instead of having to search through their entire wardrobe. i wish it was easier to search for specific styles and that discover people stopped giving the same people.",
           "author": "dollie heads",
-          "thumbs_up": 0
+          "thumbs_up": 1
         },
         {
           "date": "2026-10-04",
@@ -2141,87 +2229,6 @@
           "body": "took away the option of manually removing background",
           "author": "Christina Hathaway",
           "thumbs_up": 0
-        },
-        {
-          "date": "2026-09-23",
-          "rating": 5,
-          "version": null,
-          "title": "",
-          "body": "muy buena aplicación la uso diario, muy fácil uso y útil 10/10",
-          "author": "The B",
-          "thumbs_up": 0
-        },
-        {
-          "date": "2026-09-22",
-          "rating": 5,
-          "version": "3.4.33",
-          "title": "",
-          "body": "just perfect",
-          "author": "Stefan G.",
-          "thumbs_up": 0
-        },
-        {
-          "date": "2026-09-21",
-          "rating": 5,
-          "version": "3.4.33",
-          "title": "",
-          "body": "i love the app. as someone who has over 500 pieces of clothing i tend to forget about many of them. with this all i can use the canvas to put all pieces together and save it. it gives me so many more ideas. the enhance tool is very useful. it fixes the clothing if theyre too wrinkly and sometimes can out the clothes straight. i only wish that it had a market where ppl could sell the clothes via the wardrobe, and had a way to search with tags like boho, natural example instead of ppls profile.",
-          "author": "Miwako",
-          "thumbs_up": 1
-        },
-        {
-          "date": "2026-09-20",
-          "rating": 5,
-          "version": "3.4.33",
-          "title": "",
-          "body": "very useful and got a app in my expectation",
-          "author": "Vaiga Shyju",
-          "thumbs_up": 0
-        },
-        {
-          "date": "2026-09-20",
-          "rating": 3,
-          "version": "3.4.33",
-          "title": "",
-          "body": "the app is like very helpful but some of the features are a bit too slow for me and doesn't respond, like I could only upload one image and it didn't let me upload anymore than just one. and the app says that there's no connection when I add something to my moodboard or when I try again to upload. so without these problems the app is just great!",
-          "author": "Minha Ahmed",
-          "thumbs_up": 0
-        },
-        {
-          "date": "2026-09-19",
-          "rating": 5,
-          "version": "3.4.33",
-          "title": "",
-          "body": "I will not be hustle to check my clothes to drawer to design my outfit",
-          "author": "CjaY Tungpalan",
-          "thumbs_up": 0
-        },
-        {
-          "date": "2026-09-18",
-          "rating": 1,
-          "version": "3.4.33",
-          "title": "",
-          "body": "only it allows you to upload one screenshot. useless",
-          "author": "Miss E.",
-          "thumbs_up": 0
-        },
-        {
-          "date": "2026-09-17",
-          "rating": 4,
-          "version": "3.4.33",
-          "title": "",
-          "body": "great!! I love its practical features! BUT the ai is hot garbage,not just from just a ethical standpoint.Maybe instead of spending $ for awful ai functions,use it to promote and advertise for REAL users.The ai makes the most atrocious outfits/ recommendations that would be much better off being a human beings curated style for me. And the paid ai generated enhancements are dumb. If you really must,at least adjust its image cutout system and make it manually advanced.PS,stop changing the emojis.",
-          "author": "Toast",
-          "thumbs_up": 1
-        },
-        {
-          "date": "2026-09-16",
-          "rating": 4,
-          "version": "3.4.33",
-          "title": "",
-          "body": "Really great and useful app! Gives a good overview of my clothes, and suggests combos I hadn't thought of - One thing I'm missing is dark mode! I usually like to use the app at night, planning the next days outfit 🌜",
-          "author": "Sofie",
-          "thumbs_up": 0
         }
       ],
       "news": [],
@@ -2245,12 +2252,12 @@
       "market": "global",
       "app": {
         "apple": {
-          "version": "6.44.2",
-          "released_at": "2026-11-13",
-          "release_notes": "- Find better product photos with one tap, for store and Gmail imports\n- See your import progress live: items found and orders checked\n- Clear tips on what to do when an import finds no items\n- Bug fixes and improvements",
-          "rating": 4.45828,
-          "rating_all_versions": 4.45828,
-          "rating_count": 5597,
+          "version": "6.46.0",
+          "released_at": "2026-11-20",
+          "release_notes": "- New Purchase Decision Report: upload a photo of an item you're considering and see if it's worth buying based on your closet\n- Check similar items you already own, pieces that pair well, what to consider before buying, and outfits for any weather in one report\n- Jump to your purchase history faster when importing from stores, with a sign-in prompt first when one is needed\n- Bug fixes and improvements",
+          "rating": 4.46148,
+          "rating_all_versions": 4.46148,
+          "rating_count": 5647,
           "price": "Free",
           "genres": [
             "Lifestyle",
@@ -2261,6 +2268,22 @@
         }
       },
       "reviews": [
+        {
+          "date": "2026-11-15",
+          "rating": 3,
+          "version": "6.44.2",
+          "title": "Clothing",
+          "body": "I wish it just had a future where I would put your clothes together and make an outfit for you.",
+          "author": "Penny.yes"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 1,
+          "version": "6.44.2",
+          "title": "ужасно",
+          "body": "почему если я хочу просто добавить вещь в гардероб, то и эта функция уже платная?",
+          "author": "Qwertyzzzzzzzz"
+        },
         {
           "date": "2026-11-10",
           "rating": 1,
@@ -2644,22 +2667,6 @@
           "title": "Buggy",
           "body": "This could be good but it takes a long time to load new clothes and it crashes all the time!",
           "author": "Ksflipp"
-        },
-        {
-          "date": "2026-05-01",
-          "rating": 5,
-          "version": "6.22.0",
-          "title": "AMAZING!!",
-          "body": "Super helpful and honestly just cool❤️🥰",
-          "author": "CrimeJunlieCore"
-        },
-        {
-          "date": "2026-04-18",
-          "rating": 3,
-          "version": "6.20.1",
-          "title": "Whacky ai",
-          "body": "I do find that this app is pretty useful. It takes a minute to upload all your clothes but it does help me keep track of outfits. But the ai is honestly trash. The outfits it recommends me are honestly just horrifying. Every day no matter the water it recommends that same outfits which usually include jeans, a thick hoodie, a zipup jacket over that and another smaller cropped zip up jacket over that. But when the Ai finally wakes up and gives me actual clothes it recommends terrifying combos, for example today it recommended I wear these bright red sweats with a blue pink and yellow graphic tee and a sage green varsity jacket. And this is just today. Overall I think it’s helpful to keep track of your clothes and when you last wore them and if they need to be washed and all of that stuff but the AI aspects I wouldn’t recommend you have high hopes for them.",
-          "author": "EIIeBingham"
         }
       ],
       "news": [],
@@ -2668,8 +2675,8 @@
         "title": "Acloset — Your AI-Powered Smart Closet",
         "hero_copy": "Your AI-picked outfit, every day",
         "pricing_signals": [],
-        "content_hash": "936f91daefd5ff85",
-        "text_length": 6557,
+        "content_hash": "38ef8d7b34a31f4f",
+        "text_length": 6395,
         "text_head": "Acloset — Your AI-Powered Smart Closet Features Magazine About FAQ Announcements Chrome Extension English English Русский Español Français Português Deutsch 한국어 日本語 简体中文 繁體中文 Italiano Nederlands Polski Українська Türkçe Bahasa Indonesia العربية Tiếng Việt Download App Features Magazine About FAQ Announcements Chrome Extension English English Русский Español Français Português Deutsch 한국어 日本語 简体中文 繁體中文 Italiano Nederlands Polski Українська Türkçe Bahasa Indonesia العربية Tiếng Việt Download App G"
       },
       "community": []
@@ -2681,12 +2688,12 @@
       "market": "global",
       "app": {
         "apple": {
-          "version": "9.8.7",
-          "released_at": "2026-11-06",
+          "version": "9.8.8",
+          "released_at": "2026-11-22",
           "release_notes": "Your closet, built from your receipts\n\nThe email scanner is now available to everyone. Connect your email and Indyx digs through your receipts, finds your clothes, shoes, and accessories, and builds your closet for you.\n\nEvery item arrives with a clean product photo and the details already filled in. Want an even more polished look? Use Enhance to turn any item into a picture-perfect flat-lay.\n\nNo more snapping photos of every piece or typing in what you bought. Securely scan your inbox, then head to the Review tab to approve your items and they’re in your wardrobe!",
-          "rating": 4.77038,
-          "rating_all_versions": 4.77038,
-          "rating_count": 1668,
+          "rating": 4.76621,
+          "rating_all_versions": 4.76621,
+          "rating_count": 1681,
           "price": "Free",
           "genres": [
             "Lifestyle",
@@ -2698,12 +2705,84 @@
       },
       "reviews": [
         {
-          "date": "2026-11-14",
+          "date": "2026-11-20",
           "rating": 1,
           "version": "9.8.7",
           "title": "Faux Styling",
-          "body": "I love this app to track my wardrobe and plan outfits. However, I’m definitely disappointed in the stylist option. I paid for two different stylist, and both suggested the exact same belt and pair of shoes. Looking closer, they both said the exact same thing about the shoes and belt, word for word. I don’t know if the shoes and belt company pay for the stylists to do that, but I expect better and at a minimum I expect transparency. \nThese stylists are individuals creating styles for other individuals, nothing should be copy/paste about it.",
+          "body": "I love this app to track my wardrobe and plan outfits. However, I’m definitely disappointed in the stylist option. I paid for two different stylist, and both suggested the exact same belt and pair of shoes. Looking closer, they both said the exact same thing about the shoes and belt, word for word. I don’t know if the shoes and belt company pay for the stylists to do that, but I expect better and at a minimum I expect transparency. \nThese stylists are individuals creating styles for other individuals, nothing should be copy/paste about it.\n\nUpdate: Indyx has responded, but the response is unsatisfactory. Neither item was added to my wardrobe so the explanation given is not accurate. Each stylist suggested 6 new pieces to ADD to my wardrobe, and two just happened to be identical with word-for-word notes. Why suggest adding something to my wardrobe if I supposedly already added it? Look, I really love this app, that’s just a shady practice and I expected a better answer",
           "author": "MissiDawnn"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "9.8.7",
+          "title": "MELHOR APP DE ROUPAS",
+          "body": "Ele tem umas coisas adicionais que são pagas, mas eu uso o modo gratuito e FOI A MELHOR COISA QUE EU JÁ FIZ. Ele tem como não só colocar seu guarda roupa lá, como tbm fazer colagem de roupas pra montar looks, da pra fazer a mala da sua viagem por ele tbm criando uma coleção de viagem, da pra fazer uma lista de desejos tbm, e vc ainda consegue compartilhar com as suas amigas. VÉY EU AMEI ESSE APLICATIVO MEU DEUS. BAIXEM!!!!!! 😭😭🙏🙏🙏✨✨💗💗💗",
+          "author": "piolho de guerra"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 4,
+          "version": "9.8.7",
+          "title": "Buggy",
+          "body": "I love the concept of this app but as of recent it’s been super buggy. I can only submit outfit when using cellular data in 5G. Anything less of using wifi nothing will save or load.",
+          "author": "dalibabi1234"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "9.8.7",
+          "title": "This is the Best App Ever",
+          "body": "Take the time to put your clothes into this app and it will change your life! Not only does it take the what-to-wear angst out of your morning, it inspires creativity and you will find yourself “shopping your closet” and utilizing all of the wonderful clothes you already own. And if you want to sell something - Indyx makes that easy too. Yes, the best app ever. Seriously.",
+          "author": "Jennie Vex"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "9.8.7",
+          "title": "This is so good",
+          "body": "I love this app",
+          "author": "Essemily"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 5,
+          "version": "9.8.7",
+          "title": "Don’t leave home without it!",
+          "body": "I absolutely love this app. I consult it everyday, and it has helped me actually SEE my wardrobe so I know what I already have, and how it works (or doesn’t). It has also slowed down my spending on new items, save for adding accessories I didn’t own before. THANK YOU for creating an almost perfect app!",
+          "author": "pjk9391"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 5,
+          "version": "9.8.7",
+          "title": "Best style app ever!",
+          "body": "This app has been extremely helpful! It has amazing features and it’s the main thing that helped me improve my wardrobe overall!",
+          "author": "@.tinha"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 5,
+          "version": "9.8.7",
+          "title": "Fun app!",
+          "body": "Great app!  Fun to put together outfits, helpful to plan, and has helped lots of my less-worn pieces get back in the rotation!",
+          "author": "Alli-oop from Lakeview"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 5,
+          "version": "9.8.7",
+          "title": "Really cool",
+          "body": "For me it’s a really cool app. It takes some time at first to take pictures of your clothes but I love that I can pre-plan outfits without having to go to my closet physically. I also like that I can still use the majority of the features without paying money.",
+          "author": "trumpet2424"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 3,
+          "version": "9.8.7",
+          "title": "Bad customer service",
+          "body": "There is no way to buy a month subscription. There is only the option to pay for annual 74.99 up front. \n\nThe app is pretty good though",
+          "author": "Hanselcha"
         },
         {
           "date": "2026-11-14",
@@ -3024,81 +3103,18 @@
           "title": "Game Changer!",
           "body": "This app has been a total game changer for me! I used to wait until I was standing in my closet to plan outfits—now I can do it anytime, right from my phone. It’s completely transformed how I stay organized, from packing and creating outfit variations to tracking price-per-wear.\n\nOne of my favorite features is how it helps prevent me from buying duplicates or forgetting what I already own while shopping. Everything is at my fingertips, which makes styling, planning and packing so much easier and more intentional.\n\nI honestly can’t imagine getting dressed or packing for a trip without it now.",
           "author": "JennieK828"
-        },
-        {
-          "date": "2026-10-16",
-          "rating": 5,
-          "version": "9.8.4",
-          "title": "Great App!",
-          "body": "Great app! Helps me organize my wardrobe with out complaints.",
-          "author": "The Classual Minimivy Guy"
-        },
-        {
-          "date": "2026-10-16",
-          "rating": 5,
-          "version": "9.8.4",
-          "title": "Indyx",
-          "body": "I love Indyx. It is user friendly. It is so fun and a great way to create outfits and keep track of my clothes!",
-          "author": "Tam Cnossen"
-        },
-        {
-          "date": "2026-10-16",
-          "rating": 5,
-          "version": "9.8.4",
-          "title": "My Capsule App",
-          "body": "Capture as many items as you want. See your current closet or remember what’s stored away for next season. Create capsules for travel or for a season. Add planned purchases by uploading images and see how the item fits your style before buying. Love this app",
-          "author": "Autophagy or Bust"
-        },
-        {
-          "date": "2026-10-14",
-          "rating": 5,
-          "version": "9.8.4",
-          "title": "Anxiety relief",
-          "body": "I have major outfit anxiety and this has been such a lifesaver. I’ve been getting compliments on my outfits every day and it’s been a game changer for packing. There’s a lot of room for improvement in the app though - I wish it would make outfits for you with ai or an algorithm, rather than just stylistic. I wish the app recommended under utilized items more. I wish you could see all the items on your board as you build your fit. I wish it would use ai to help maximize packing lists (you’ve packed too many pants, you could sub this for that to pack less, etc.). The app is good and I love it, but some integrations would take it to the next level",
-          "author": "ERobinson17"
-        },
-        {
-          "date": "2026-10-13",
-          "rating": 5,
-          "version": "9.8.3",
-          "title": "LOVE. LOVE. LOVE",
-          "body": "Who knew I had such great clothes. I can tell I'm going to wear more of what I own and give away the pieces I don't. Ro tip: If you don't want to add something to the app that's a sign you're unlikely to wear it. Go with the free version; it does a lot!",
-          "author": "007006"
-        },
-        {
-          "date": "2026-10-13",
-          "rating": 5,
-          "version": "9.8.3",
-          "title": "Best app ever",
-          "body": "Seriously life changing!! It’s really helped me to curb my overpacking lol",
-          "author": "Storytoritime"
-        },
-        {
-          "date": "2026-10-12",
-          "rating": 5,
-          "version": "9.8.3",
-          "title": "Inspiration in an App",
-          "body": "I literally look forward to getting dressed now, this app feels like those dress-up games I used to play as a kid except it’s my closet! It’s also cool to see how my style changes over time and how much I’m actually using each item :) ⭐️⭐️⭐️⭐️⭐️",
-          "author": "stuckinareverie"
-        },
-        {
-          "date": "2026-10-11",
-          "rating": 5,
-          "version": "9.8.3",
-          "title": "Great organizing tool",
-          "body": "I have a brain injury and have used  style as armor. To camouflage. Weaknesses in the days I felt weak. I  thrift a lot and find I’ve bought duplicates  this  has helped me be more intentional while thrifting and styling  with what I already have",
-          "author": "Clones95"
-        },
-        {
-          "date": "2026-10-11",
-          "rating": 5,
-          "version": "9.8.3",
-          "title": "Helps Right Size",
-          "body": "Great tool to think through packing- for the first time my suitcases were actually optimized and light!",
-          "author": "AppyChick"
         }
       ],
-      "news": [],
+      "news": [
+        {
+          "date": "2026-11-18",
+          "title": "COLUMN: Fashion at your fingertips: closet styling apps ranked",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a22295a94971a2e0a5dd2d349776&url=https%3a%2f%2fwww.dailynebraskan.com%2fculture%2fcolumn-fashion-at-your-fingertips-closet-styling-apps-ranked%2farticle_672a73af-d630-47c4-a2e3-48547f594df3.html&c=15010693346113890000&mkt=en-us",
+          "source": "Daily Nebraskan",
+          "summary": "If you’re wondering what to wear, look no further than fashion apps INDYX, Whering and Combyne, ranked and reviewed by columnist .",
+          "via": "bing"
+        }
+      ],
       "website": {
         "url": "https://www.indyx.com/",
         "title": "",
@@ -3117,8 +3133,8 @@
       "market": "global",
       "app": {
         "apple": {
-          "version": "3.1.0",
-          "released_at": "2026-11-12",
+          "version": "3.1.2",
+          "released_at": "2026-11-20",
           "release_notes": "A fresh new look with an updated Liquid Glass design, improved navigation and performance enhancements for a smoother, more seamless experience.",
           "rating": 4.51246,
           "rating_all_versions": 4.51246,
@@ -3366,8 +3382,8 @@
         "pricing_signals": [
           "free"
         ],
-        "content_hash": "59cff9467a90a914",
-        "text_length": 8717,
+        "content_hash": "02dd000937296044",
+        "text_length": 8710,
         "text_head": "Save Your Wardrobe | The Global Standard for End-to-End Aftersales Solutions | Save Your Wardrobe We are the global standard for end-to-end aftersales solutions, powering every service beyond the point of sale. Our platform streamlines the entire post-purchase ecosystem—covering repairs, care, alterations, warranties, logistics, exchanges, compliance, customer experience, and data reporting. We give brands the infrastructure to operate efficiently, deliver exceptional customer experiences, and u"
       },
       "community": []
@@ -3382,9 +3398,9 @@
           "version": "10.1",
           "released_at": "2025-06-15",
           "release_notes": "10.1:\n\n- Choose between light, dark and system color schemes in the Settings screen\n- Exclude archived items from color stats and from the clothing search\n- Restore support for simultaneous pinch and drag of outfit components\n\n- Bugfixes (Thank you for reporting them!)\n  - Fixed an issue previewing certain clothing thumbnails while adding to an outfit\n  - Translation fixes\n  - Sync banner on Home screen will only be shown three times\n  - Fixed missing notification icon on shopping screen\n  - Fixed layout problem with outfit shuffle results\n  - Restored missing Print option for packing lists\n  - Made it harder to accidentally close Advanced Edit\n  - Fix issue with outfit layout on iPhone 12 mini and iPhone 13 mini\n  - Fix bug where clothing properties were not saved in certain cases when using Multiple Import\n  - Fix \"error encoding outfit components\" warning\n  - Packing list checklists and infographics are now grouped by category\n  - Fix for sending email when Apple Mail is not the default mail app\n\nAs always, if you have any feedback or need help with anything, please contact support@stylebookapp.com - we'd love to hear from you!\n\n10.0:\n\nWelcome to Stylebook 10, our most extensive update ever with 30+ new features. This update is the glow-up Stylebook needed! We’ve enhanced the core features, while still maintaining what customers love about the app.\n\nHere's the list of what's new:\n\nSYNC:\n- Automatically sync data between your devices with iCloud Sync\n- Restore your app data if you accidentally delete the app\n\nLANDSCAPE SUPPORT ON IPAD\n\nARCHIVE\n- Exclude items from Style Stats & protect your calendar streak!\n\nINSTAGRAM\n- Share your outfits directly to Instagram\n\nAI IMPORT TOOLS:\n- AI background removal: instantly cut out clothing items without any special background\n- Generate clothing images with AI*\n- Fix old images with \"Clean Up\"\n- Multiple-import tools with simultaneous background removal & bulk categorization\n\nIMPROVED IMPORT TOOLS:\n- Drag and drop photos fro",
-          "rating": 4.67863,
-          "rating_all_versions": 4.67863,
-          "rating_count": 8887,
+          "rating": 4.67899,
+          "rating_all_versions": 4.67899,
+          "rating_count": 8900,
           "price": "$4.99",
           "genres": [
             "Lifestyle",
@@ -3815,12 +3831,12 @@
       "market": "global",
       "app": {
         "apple": {
-          "version": "1.10.228",
-          "released_at": "2026-10-05",
+          "version": "1.10.230",
+          "released_at": "2026-11-19",
           "release_notes": "We’re constantly improving Style DNA to make your experience even better.\n\n• Performance improvements and bug fixes\n• Enhanced app stability and reliability\n• Small UI and usability refinements\n\nUpdate now to enjoy the latest improvements.",
-          "rating": 4.29311,
-          "rating_all_versions": 4.29311,
-          "rating_count": 7550,
+          "rating": 4.29345,
+          "rating_all_versions": 4.29345,
+          "rating_count": 7558,
           "price": "Free",
           "genres": [
             "Lifestyle",
@@ -3831,6 +3847,22 @@
         }
       },
       "reviews": [
+        {
+          "date": "2026-11-21",
+          "rating": 2,
+          "version": "1.10.230",
+          "title": "Extremely frustrating and not worth the subscription",
+          "body": "I’ve had StyleDNA for two years, and I’ve finally canceled my subscription. Honestly, it’s just not worth the money.\n\nOne of the most frustrating things about this app is how difficult it is to add new clothes to your digital closet. There are three options: search online, take a picture, or use your camera. I prefer searching by product link or name because I’ve just purchased the items and can easily find them online.\n\nFor example, I recently tried searching for my Quince Lugano teal Mongolian cashmere wrap. I used the exact product name, and the search results were completely unrelated. Not even remotely close to Quince or the item I was looking for!\n\nThe app claims to pull these results from Google, but if I’m entering the exact product name and getting completely irrelevant results, what’s the point of having this feature in the first place? Where are these results even coming from?\n\nThis isn’t an isolated issue. It happens repeatedly, making it nearly impossible to keep my digita",
+          "author": "Preggyminerva"
+        },
+        {
+          "date": "2026-11-20",
+          "rating": 5,
+          "version": "1.10.230",
+          "title": "money saver",
+          "body": "The Virtual Try-On is unreal. Saves me so much money on return shipping because I can actually see how pieces look together.",
+          "author": "5fisher."
+        },
         {
           "date": "2026-11-13",
           "rating": 5,
@@ -4214,25 +4246,18 @@
           "title": "Love it!!",
           "body": "What a great app! My style game has stepped up to a new level.  Even my friends have mentioned the new styles I’ve had created for me using Style DNA.  Definitely recommend! 5/5",
           "author": "JWBru"
-        },
-        {
-          "date": "2026-02-19",
-          "rating": 3,
-          "version": "1.10.217",
-          "title": "This app does not work",
-          "body": "I know it is supposed to be self explanatory but I can not figure it out.  Could be old age???",
-          "author": "Do Da 65007"
-        },
-        {
-          "date": "2026-02-19",
-          "rating": 5,
-          "version": "1.10.217",
-          "title": "Incredibly helpful!",
-          "body": "This is the year I finally decided to revamp my entire look, and this app make it SO easy! I now know what works best for me and it truly does make such a difference. You need this app if you want to upgrade your style",
-          "author": "roxyroxroxroxrox"
         }
       ],
-      "news": [],
+      "news": [
+        {
+          "date": "2026-11-17",
+          "title": "Style DNA – AI Personal Stylist, Color Analysis & Wardrobe Outfit Planning",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd2tIeXVQSzVqZXZWbjh5dl81a3J2QTFoQ1BmVm0wWEptaUhZTmVKbksxTGhUS1lVbHBzQjlUcjh0M1ZQZjZIclZtREtIRlBRbUVIUDlLejlVUWhQMC0yVkhJbkdManJzbElaa1g2R3FCbHo1bDZ0LVBPTG9taXFHUUgwUlQydGt4LS1UOTU0MFBqcEhLZFRF?oc=5",
+          "source": "Quasa.io",
+          "summary": "Style DNA – AI Personal Stylist, Color Analysis & Wardrobe Outfit Planning &nbsp;&nbsp; Quasa.io",
+          "via": "google"
+        }
+      ],
       "website": {
         "url": "https://styledna.ai/",
         "title": "Your Personal AI Stylist App",
@@ -4251,12 +4276,12 @@
       "market": "global",
       "app": {
         "apple": {
-          "version": "1.1.7",
-          "released_at": "2026-11-14",
+          "version": "1.1.8",
+          "released_at": "2026-11-19",
           "release_notes": "Bug fixes and performance improvements.",
-          "rating": 4.1092,
-          "rating_all_versions": 4.1092,
-          "rating_count": 174,
+          "rating": 4.11932,
+          "rating_all_versions": 4.11932,
+          "rating_count": 176,
           "price": "Free",
           "genres": [
             "Shopping",
@@ -4618,9 +4643,9 @@
           "version": "3.8.3",
           "released_at": "2025-11-10",
           "release_notes": "* Fixed the sign-in error issue for Apple account.",
-          "rating": 4.41463,
-          "rating_all_versions": 4.41463,
-          "rating_count": 4346,
+          "rating": 4.4145,
+          "rating_all_versions": 4.4145,
+          "rating_count": 4345,
           "price": "$2.99",
           "genres": [
             "Shopping",
@@ -5045,12 +5070,112 @@
       "reviews": [],
       "news": [
         {
-          "date": "2026-11-10",
-          "title": "The Vogue Business AI Tracker",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZjdHNXA5d2R6TzFwTW9Ib3dIX0IyUWprZ1QzSWtnSmdZVms3aENwcTJkaHJxOEVDWUNkX3NZX2pDbkNUa1F1Ui1sZHlJUDgzR185TmhLVElfX3hzUFlBMnp2eHpPQkgzcU9rVkhaUExBY0doaHNn?oc=5",
-          "source": "Vogue",
-          "summary": "The Vogue Business AI Tracker &nbsp;&nbsp; Vogue",
+          "date": "2026-11-21",
+          "title": "Daydream – AI Fashion Shopping Agent, Personalized Search & Virtual Try-On",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckM3SGR6NWs1UEpwdmtSYTlxYWJZLVJscURxeGdkMy01OVRabGJLQVp1YWQ0VEdMVDkwSERlakNidFBoTVVVRWdEQVpmVE9mYVFNbVVkUVVoT2VwWFI1MWhXYzNnb0Y5aUl5TlUtSG9sNlBuYnJEUjlWZDhpSjNKRHZRajMxQ3MtVHR3dC1GUVEyRWh1c1Rj?oc=5",
+          "source": "Quasa.io",
+          "summary": "Daydream – AI Fashion Shopping Agent, Personalized Search & Virtual Try-On &nbsp;&nbsp; Quasa.io",
           "via": "google"
+        },
+        {
+          "date": "2026-11-18",
+          "title": "Daydream launches AI personal shopping agent",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTWJpRjRKVVVyb1Y3ZlBNanM3VVdydXhfQ2FnU1Y1TDgzb2YyQWNoMy03ZFpiMHNrRVJsYzloVEY5OFRTTTJqbkM1bVdVSk95WUs1a2YyLVhYMkwwbGRQYV9FTzBPdFlGanRCUzJhdjJ3T2RQclZfRkxZbmRnaFI1ZGFoT1k?oc=5",
+          "source": "Axios",
+          "summary": "Daydream launches AI personal shopping agent &nbsp;&nbsp; Axios",
+          "via": "google"
+        },
+        {
+          "date": "2026-11-18",
+          "title": "Daydream Debuts AI Shopping Agent That Picks, Tries On and Buys Clothes for Users",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80NTlxeXQ3aUpFVTM3MU92XzNaWGxSbmdzb0ZTS29uMDB2V1E1OXotYklMNGtLR01ZSTZYelNNQmo2a2tQUTFqTEFka2xYUG1BbXNUbjNMTnZpcnhHWENkOHRyRi1sM2JEdkFwelNNZ094eHA4NkE?oc=5",
+          "source": "BigGo Finance",
+          "summary": "Daydream Debuts AI Shopping Agent That Picks, Tries On and Buys Clothes for Users &nbsp;&nbsp; BigGo Finance",
+          "via": "google"
+        },
+        {
+          "date": "2026-11-18",
+          "title": "Daydream's New AI Stylist Can Shop, Build Outfits and Track Deals While You Sleep",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQlV3dWNkRjVCejBRRWcxRmxlbU9pbldrak9xRXdnTENiemhjRzlFYVlwSnZCYU1UQmFDa1J1NWgyYjdlamxVOUdBcW9uRWJxeEF5cHB2YkdJMzBVeTF5QThHOHBjTWRCVTc2Q3YtNHpTbnJqelRxMnlHaHM0RFRMSTBSSzJXNWRqcVE?oc=5",
+          "source": "Fashion Times UK",
+          "summary": "Daydream's New AI Stylist Can Shop, Build Outfits and Track Deals While You Sleep &nbsp;&nbsp; Fashion Times UK",
+          "via": "google"
+        },
+        {
+          "date": "2026-11-18",
+          "title": "Daydream launches an AI stylist agent that plans outfits and shops for you",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lcXVVcXVrMWwxSXB6Rk16b2llUFl4RTl6SjJZR0F6ZGRHNHBpWmZ1YTlaQjZ2ZjhIdWxSNFYxV2ZidGNRdUhDQnlPWjFmTl9YQzBBWk80TDJ6ZWw3MWtZemRqVHpOVDVjNktnUldsRXVmd3V1aXIzaXJ5VEpIdw?oc=5",
+          "source": "Next Unicorn Ventures",
+          "summary": "Daydream launches an AI stylist agent that plans outfits and shops for you &nbsp;&nbsp; Next Unicorn Ventures",
+          "via": "google"
+        },
+        {
+          "date": "2026-11-17",
+          "title": "Daydream’s New AI Agent Can Shop for You While You Sleep",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNckdGVnpkNDg3SXlWR0s1c3hldUwyeEstaWdjbEtEcUwtanRwc09RLVpybGU2TmxBdmJrYlJETWxUOWRMQWxaX0VGRGhGNTRpM3ZYbEtmd29hSGFyN2Nuckp2TW5FV2Y3ZFZ0bTNhTlJHRmF4aDlzX0NuLUxvUlIyOEUwRFlVZTZ2TUI0bVpB?oc=5",
+          "source": "Vogue",
+          "summary": "Daydream’s New AI Agent Can Shop for You While You Sleep &nbsp;&nbsp; Vogue",
+          "via": "google"
+        },
+        {
+          "date": "2026-11-17",
+          "title": "Daydream’s new AI agent acts as your personal stylist — and can shop for you, too",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX1dOcWpiMEQ5MnM3M3ZrUjI0d0l0cjVCclhoc0hzLTA5UFZ4QWpUZzNTcWEySlBnOTRDNXJEZWoyQ3BPR20zYkdGaUNBUHhaX3NTTEhMZHVTZTdSX2tCXzZWT3lweEh5T2ZXb3RlV2xsVC1JZXhvaWdSUE9OeUVtNE5saWlielVEdDBiaVpUckg4MkVLbDJkYW9yMlV0SGdVdHZYc2Z4dlFNbDdxdkJNWXJn?oc=5",
+          "source": "TechCrunch",
+          "summary": "Daydream’s new AI agent acts as your personal stylist — and can shop for you, too &nbsp;&nbsp; TechCrunch",
+          "via": "google"
+        },
+        {
+          "date": "2026-11-17",
+          "title": "Daydream launches AI stylist that can shop for users",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUVSRXZmODRndTRaUXZrc3lnRjFTeHVaeWZRTXFZa0dXblNqSnpGaFV4YU1ZUXB6eTVzT2x0NHNKT1Q1MkhpMDJrUGNZVWM1VWR1alk2Zy1XTGx3V2pWckF6T1NWd2wxejBlb2VsRmY2MFN5M2R6eEYwb19WRVlobC1YUDZnZw?oc=5",
+          "source": "Mezha.net",
+          "summary": "Daydream launches AI stylist that can shop for users &nbsp;&nbsp; Mezha.net",
+          "via": "google"
+        },
+        {
+          "date": "2026-11-17",
+          "title": "Daydream Launches First-Ever Autonomous Agent for Fashion Shopping, Styling and Checkout",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORVNOaTN6b0VHWEp3cERPYjhrS1gtbG5JNlJTSmFtZHlCUnprQVJZOFNRT19FYVhYVWM4MkNqdXJYZnVyZXVCUFZQUXBOWDRKNG9tMzBCRlFzbWQ3WnlicXd2ck5EMDU1anVNOUhqSmxTbDBNaExTS1lWSFI2RldHNG1vb3RnRlVtQlRMWlV6M2d1QTBhclpYWlZ1QUNGTlRlVzFWNUVUay1zN3dnMXVyWURMeVA2al81eHVMeDVrb0dGczdWWTZHb1RReVM1T3oyREtTTmMtODR1dlk?oc=5",
+          "source": "PR Newswire",
+          "summary": "Daydream Launches First-Ever Autonomous Agent for Fashion Shopping, Styling and Checkout &nbsp;&nbsp; PR Newswire",
+          "via": "google"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "Julie Bornstein Makes the Shopping Agent Ask Before It Buys",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVItU056RmZOcmZTVjRwU2J2dW1hUThUeVl4WlBmOUJBTEprVldDWXVybGdobFZ6NV9odzN0NHNFQ0NFNG9ZaXRhUTJnbjF0bGhfZWpjaE9lRVlxOGU4RHo4MFRFMmlTc0M0V1hsNlRCQkR5Uzh2LVo2OUZpU1lQNDk5N1dOR1NlVXBOR1VIYm9tTXpBTFRr?oc=5",
+          "source": "GitHub",
+          "summary": "Julie Bornstein Makes the Shopping Agent Ask Before It Buys &nbsp;&nbsp; GitHub",
+          "via": "google",
+          "is_founder_news": true
+        },
+        {
+          "date": "2026-11-18",
+          "title": "Daydream Debuts AI Shopping Agent That Picks, Tries On and Buys Clothes for Users",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80NTlxeXQ3aUpFVTM3MU92XzNaWGxSbmdzb0ZTS29uMDB2V1E1OXotYklMNGtLR01ZSTZYelNNQmo2a2tQUTFqTEFka2xYUG1BbXNUbjNMTnZpcnhHWENkOHRyRi1sM2JEdkFwelNNZ094eHA4NkE?oc=5",
+          "source": "BigGo Finance",
+          "summary": "Daydream Debuts AI Shopping Agent That Picks, Tries On and Buys Clothes for Users &nbsp;&nbsp; BigGo Finance",
+          "via": "google",
+          "is_founder_news": true
+        },
+        {
+          "date": "2026-11-17",
+          "title": "Daydream’s New AI Agent Can Shop for You While You Sleep",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNckdGVnpkNDg3SXlWR0s1c3hldUwyeEstaWdjbEtEcUwtanRwc09RLVpybGU2TmxBdmJrYlJETWxUOWRMQWxaX0VGRGhGNTRpM3ZYbEtmd29hSGFyN2Nuckp2TW5FV2Y3ZFZ0bTNhTlJHRmF4aDlzX0NuLUxvUlIyOEUwRFlVZTZ2TUI0bVpB?oc=5",
+          "source": "Vogue",
+          "summary": "Daydream’s New AI Agent Can Shop for You While You Sleep &nbsp;&nbsp; Vogue",
+          "via": "google",
+          "is_founder_news": true
+        },
+        {
+          "date": "2026-11-17",
+          "title": "Daydream's new AI agent acts as your personal stylist — and can shop for you, too",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a2a8d36f46369c870b731385bf00&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fartificial-intelligence%2fdaydream-s-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too%2far-AA2hDd1w&c=13020484022245973429&mkt=en-us",
+          "source": "TechCrunch on MSN",
+          "summary": "Daydream's new AI shopping agent can remember your style, virtually try on clothes, plan outfits around your wardrobe, track sales, and complete purchases.",
+          "via": "bing",
+          "is_founder_news": true
         }
       ],
       "website": {
@@ -5058,9 +5183,9 @@
         "title": "Your personal fashion AI shopping agent",
         "hero_copy": "Shop 10,000+ fashion brands through one chat.",
         "pricing_signals": [],
-        "content_hash": "64978cc6a6826088",
-        "text_length": 514,
-        "text_head": "Your personal fashion AI shopping agent Sign in Explore Shop Favorites Sign in Build profile Explore Shop Favorites Shop 10,000+ fashion brands through one chat. Womens Mens Write message   Explore Chat Save Refine Build profile  Create your account.  Build profile Take Daydream everywhere. Meet your personal AI fashion agent. Chat to shop. 10,000+ stores, one place. Partner with us Careers Privacy Terms About us This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of "
+        "content_hash": "240f9e1a5c85a863",
+        "text_length": 535,
+        "text_head": "Your personal fashion AI shopping agent Skip to main content Sign in Explore Shop Favorites Sign in Build profile Explore Shop Favorites Shop 10,000+ fashion brands through one chat. Womens Mens Write message   Explore Chat Save Refine Build profile  Create your account.  Build profile Take Daydream everywhere. Meet your personal AI fashion agent. Chat to shop. 10,000+ stores, one place. Partner with us Careers Privacy Terms About us This site is protected by reCAPTCHA and the Google Privacy"
       },
       "community": []
     },
@@ -5073,24 +5198,40 @@
       "reviews": [],
       "news": [
         {
-          "date": "2026-11-12",
-          "title": "Phoebe Gates’s Phia drama is getting even stickier",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5ecd549b4c689e35aa875973b886&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fgeneral%2fphoebe-gates-s-phia-drama-is-getting-even-stickier%2far-AA2a2odL&c=3221479741880075177&mkt=en-us",
-          "source": "The Cut on MSN",
-          "summary": "The co-founder reportedly knew her AI shopping company was profiting on sales it shouldn’t have.",
-          "via": "bing"
-        },
-        {
-          "date": "2026-11-12",
-          "title": "Phoebe Gates’s Phia Drama Is Getting Even Stickier",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNVpCTHJXLTIwSklSakxfRG14U2I1Rlc5ZlNEQ1I1Z0RoMVhzMkZlX1FnMjVjbk90TXpJNUwyQ0l5S0hhWnc1OThXYU1yS0lQZzEyVkxyYmk2V2xqRVFZeFZTNk5iZXk0aWxTdEZ5VlgwNllIaU5rOW1POTdiZkIwOA?oc=5",
-          "source": "The Cut",
-          "summary": "Phoebe Gates’s Phia Drama Is Getting Even Stickier &nbsp;&nbsp; The Cut",
-          "via": "google",
+          "date": "2026-11-16",
+          "title": "Bill Gates' daughter faces fraud allegations then her startup's daily revenue plunged from $80,000 to $10,000",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a2b1bb3e42b89d57856286e0fdc0&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftechnology%2fbill-gates-daughter-faces-fraud-allegations-then-her-startup-s-daily-revenue-plunged-from-80-000-to-10-000%2fvi-AA2eo3Ah&c=10318718023722085467&mkt=en-us",
+          "source": "Cold Fusion on MSN",
+          "summary": "Bill Gates' daughter Phoebe Gates co-founded an AI shopping startup that reportedly raised $43.5 million and reached a $185 million valuation. But a Bloomberg investigation alleged questionable ...",
+          "via": "bing",
           "is_founder_news": true
         }
       ],
-      "website": {},
+      "website": {
+        "url": "https://www.phia.com/",
+        "title": "Phia: Your Personal Shopping Assistant",
+        "hero_copy": "Never Overpay Again",
+        "pricing_signals": [
+          "$ 82",
+          "$25",
+          "$495",
+          "$1",
+          "$595",
+          "$650",
+          "$750",
+          "$895",
+          "$550",
+          "$995",
+          "$850",
+          "$950",
+          "$695",
+          "$795",
+          "Free"
+        ],
+        "content_hash": "2e1e03f97b5aaecc",
+        "text_length": 2353,
+        "text_head": "Phia: Your Personal Shopping Assistant iOS App | Free Never Overpay Again Phia finds the best price across 220,000+ sites. Find the lowest price every time Save money with free coupons Free gift cards with points Find the lowest price every time Aritzia The Lodge Pant $ 82 Gap Up to 60% off PHIA50 Get coupon Sephora Redeemed gift cards +$25 Tap on Phia on any item page, and we&#x27;ll find you cheaper alternatives. Add to Chrome Phia automatically applies the best coupon codes at checkout, zero "
+      },
       "community": []
     },
     {
@@ -5103,9 +5244,9 @@
           "version": "5.2.2",
           "released_at": "2026-10-28",
           "release_notes": "①AI试衣功能上线，在「我的搭配」和「帮搭详情」都有试穿入口。\n②「今日穿搭」可以自己决定是否将搭配同步到「我的搭配」了。\n③「穿搭标签」设置取消了「个人照」展示模块。",
-          "rating": 4.08948,
-          "rating_all_versions": 4.08948,
-          "rating_count": 1084,
+          "rating": 4.09032,
+          "rating_all_versions": 4.09032,
+          "rating_count": 1085,
           "price": "免费",
           "genres": [
             "生活",
@@ -5531,9 +5672,9 @@
           "version": "1.1.16",
           "released_at": "2026-06-05",
           "release_notes": "修复一些已知问题",
-          "rating": 4.80724,
-          "rating_all_versions": 4.80724,
-          "rating_count": 1852,
+          "rating": 4.81156,
+          "rating_all_versions": 4.81156,
+          "rating_count": 1921,
           "price": "免费",
           "genres": [
             "生活",
@@ -5544,6 +5685,14 @@
         }
       },
       "reviews": [
+        {
+          "date": "2026-11-17",
+          "rating": 3,
+          "version": "1.1.16",
+          "title": "支棱起来啊！快更新啊！",
+          "body": "app 不错，提出两点优化建议：\n1.增加 iOS 小组件，目标是可桌面直接看到当前城市温度、个人形象和穿衣建议（今年厄尔尼诺现象突出，这项功能会很受欢迎）。\n2.由于 app 在 iOS无直接获取位置的权限，因此每次打开 app 想看天气及着装建议时，当前位置不精确，建议改进。",
+          "author": "Clara克拉拉"
+        },
         {
           "date": "2026-11-14",
           "rating": 5,
@@ -5935,14 +6084,6 @@
           "title": "给第三方开发者留点活路吧",
           "body": "阿里万相团队训练的大模型，但是最新的大模型成果不在商用API中开放，反而自己下场做生态中免费的app？\n\n第三方都是收费app，因为需要用万相商用的API，有成本。可是，就算这样，你们能不能做个人把最新的模型也放在商用API? 你们去测试一下tryon-plus/wanx的API生成后是什么玩意。\n\n难怪阿里在AI浪潮中处于被动挨打的局面，你们是想把开发者和第三方开发团队的碗都砸了",
           "author": "Elvis3090000"
-        },
-        {
-          "date": "2026-03-04",
-          "rating": 4,
-          "version": "1.1.11",
-          "title": "衣橱分享功能一直无法使用",
-          "body": "衣橱分享功能一直无法使用，只会一直转圈，无法显示下一步操作",
-          "author": "98hxbxux"
         }
       ],
       "news": [],
@@ -5985,9 +6126,9 @@
           "version": "2.23.0",
           "released_at": "2026-10-29",
           "release_notes": "- 新增：随机搭配规则支持拖动调整单品和分类顺序\n- 新增：创建搭配时可检查包含相同单品的已有搭配\n- 优化：网页导入可从分享内容中提取有效网址\n- 优化：英文界面及多语言文案\n- 修复：单品链接偶尔显示为其他单品链接的问题\n- 修复：品牌搜索弹窗可能被键盘遮挡的问题\n- 修复：解锁页面位置异常及键盘偏移问题",
-          "rating": 4.78536,
-          "rating_all_versions": 4.78536,
-          "rating_count": 23840,
+          "rating": 4.78537,
+          "rating_all_versions": 4.78537,
+          "rating_count": 23864,
           "price": "免费",
           "genres": [
             "生活",
@@ -5998,6 +6139,46 @@
         }
       },
       "reviews": [
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "2.23.0",
+          "title": "好用",
+          "body": "用了好几年了，界面简单明了。",
+          "author": "玄冰Lynn321"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "2.23.0",
+          "title": "好用",
+          "body": "很好用，没广告，干干净净清清爽爽",
+          "author": "雪大呗"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 4,
+          "version": "2.23.0",
+          "title": "增加穿搭的“适合温度”",
+          "body": "准备买个会员，在这边和隔壁的无忧衣橱两者之间摇摆，这边已经有一些记录了，那边才开始试用，然后发现那边有单品/穿搭的适温度标签。\n个人认为比起季节，单品/穿搭的温度数据可以更直观一些，能减少决策时间，可惜这边没有。不知道极简这边的开发者能不能增加这个功能，如果能改善我应该还是买这边，毕竟懒得迁数据了…",
+          "author": "Etsrellar"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 5,
+          "version": "2.23.0",
+          "title": "好好用",
+          "body": "非常好",
+          "author": "水果小小篮子"
+        },
+        {
+          "date": "2026-11-16",
+          "rating": 5,
+          "version": "2.23.0",
+          "title": "某书推荐的确实界面挺简洁的",
+          "body": "还在录入衣服阶段，我在尝试用它录入小部件，让他不止一个衣柜，希望老板能一直做下去",
+          "author": "漆黑的月骑士"
+        },
         {
           "date": "2026-11-13",
           "rating": 5,
@@ -6357,46 +6538,6 @@
           "title": "上传30个单品后，就需要会员了",
           "body": "界面挺简洁的，单品对应的明细选填项太多了",
           "author": "队长袖标和战术板"
-        },
-        {
-          "date": "2026-07-09",
-          "rating": 5,
-          "version": "2.22.4",
-          "title": "好好好",
-          "body": "刚下载才开始尝试使用，直觉告诉我是非常好用的方便的app，ui上手很快，一键自动抠图很方便，可以添加标签还可以标颜色，还有好多别的功能还没开始尝试。感谢开发🌸",
-          "author": "777776666698898643222"
-        },
-        {
-          "date": "2026-07-01",
-          "rating": 1,
-          "version": "2.22.4",
-          "title": "鸡肋 卸载重新下载后有账号但是上传的内容全部清空了",
-          "body": "无语",
-          "author": "林北星星哈哈哈"
-        },
-        {
-          "date": "2026-06-24",
-          "rating": 5,
-          "version": "2.22.4",
-          "title": "很好",
-          "body": "很好",
-          "author": "Ksybg"
-        },
-        {
-          "date": "2026-06-23",
-          "rating": 5,
-          "version": "2.22.4",
-          "title": "还会更新吗",
-          "body": "感觉还有一些小细节可以完善。  \n\n希望可以给标签做个高亮显示，可以放在图片角落或者底部，增设自定义显示与否。",
-          "author": "来自一个读大二的女大学生"
-        },
-        {
-          "date": "2026-06-06",
-          "rating": 1,
-          "version": "2.22.4",
-          "title": "要花钱",
-          "body": "传不了几件衣服就要开会员才能继续上传",
-          "author": "你这么天真"
         }
       ],
       "news": [],
@@ -6410,12 +6551,12 @@
       "market": "cn",
       "app": {
         "apple": {
-          "version": "4.4.2",
-          "released_at": "2026-10-21",
-          "release_notes": "修复已知问题",
-          "rating": 4.88178,
-          "rating_all_versions": 4.88178,
-          "rating_count": 1049,
+          "version": "4.5.0",
+          "released_at": "2026-11-20",
+          "release_notes": "- 新增共享衣橱，可邀请家人和朋友一起管理衣物与搭配。\n- 支持自定义单品状态，例如送洗、维修或借出。\n- 支持将单件或多件单品复制到当前衣橱。\n- 轻点单品的穿着日期，即可查看当天的穿着记录并补录天气。\n- 单品总览现在可以显示尺码标签。",
+          "rating": 4.88142,
+          "rating_all_versions": 4.88142,
+          "rating_count": 1071,
           "price": "免费",
           "genres": [
             "生活",
@@ -6426,6 +6567,78 @@
         }
       },
       "reviews": [
+        {
+          "date": "2026-11-21",
+          "rating": 5,
+          "version": "4.5.0",
+          "title": "好评",
+          "body": "下载了几个收纳App，最终留下了这个，好评",
+          "author": "奥腻奥"
+        },
+        {
+          "date": "2026-11-20",
+          "rating": 5,
+          "version": "4.5.0",
+          "title": "好用",
+          "body": "衣服一目了然，再也不怕不好在衣服，坐在衣柜前思考半天",
+          "author": "djsjdjsjakwfmd"
+        },
+        {
+          "date": "2026-11-20",
+          "rating": 5,
+          "version": "4.4.2",
+          "title": "无优衣橱",
+          "body": "真的超级方便，界面看着也很清爽，非常推荐",
+          "author": "圆周率^"
+        },
+        {
+          "date": "2026-11-19",
+          "rating": 5,
+          "version": "4.4.2",
+          "title": "好用",
+          "body": "在小红书刷到的，试用完觉得真挺好用的，能看到自己都有什么衣服，衣服的使用均价，还有总花费呢，很方便",
+          "author": "荔枝理智lz"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 5,
+          "version": "4.4.2",
+          "title": "推荐",
+          "body": "可以添加衣服，进行分类，一目了然",
+          "author": "白桃栗子"
+        },
+        {
+          "date": "2026-11-18",
+          "rating": 5,
+          "version": "4.4.2",
+          "title": "无忧衣橱很实用",
+          "body": "一直以来都被衣服太多的问题困扰，老想不起来自己有啥衣服，丢得到处都是，有了这个软件之后可以清晰看到自己有啥衣服，还能保存搭配，老方便了",
+          "author": "hsjwjsl26："
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 5,
+          "version": "4.4.2",
+          "title": "无忧衣橱非常适合衣柜整体管理",
+          "body": "支持录入整个衣橱的数据，自定义分组，让被遗忘的衣物再次回归使用，还能随心组合搭配，减少通勤阻力",
+          "author": "lizard王"
+        },
+        {
+          "date": "2026-11-17",
+          "rating": 5,
+          "version": "4.4.2",
+          "title": "很好用的衣橱App",
+          "body": "界面简洁明了，可以导入衣服，记录穿搭，没有广告，很喜欢。",
+          "author": "823Purple"
+        },
+        {
+          "date": "2026-11-14",
+          "rating": 5,
+          "version": "4.4.2",
+          "title": "简单好用，推荐",
+          "body": "下载了几款app，就只有这款留下来了，图标设计的很简洁，里面的页面布局也很喜欢，功能也都很齐全，真心不错。",
+          "author": "功夫小蘑菇"
+        },
         {
           "date": "2026-11-11",
           "rating": 5,
@@ -6753,78 +6966,6 @@
           "title": "电子衣橱",
           "body": "非常不错 以后再也不会出现买同样一件衣服的糊涂事了 💓💓💓还能方便搭配",
           "author": "好运123月"
-        },
-        {
-          "date": "2026-10-06",
-          "rating": 5,
-          "version": "4.3.0",
-          "title": "挺好用",
-          "body": "简洁流畅，在两个软件里研究了好几天，打算先尝试这个，目前没开会员两个都无广告，这个页面上衣服小一点，看着整齐些",
-          "author": "kk·z"
-        },
-        {
-          "date": "2026-10-06",
-          "rating": 5,
-          "version": "4.3.0",
-          "title": "电子衣物管理好帮手哦",
-          "body": "平时衣服比较多，经常出门不知道穿什么。用了无忧衣橱之后，整理清楚很多，搭配也有思路了。会员开通方式简单，永久会员对我来说挺划算的，有需要的朋友可以试试。",
-          "author": "joyshine..."
-        },
-        {
-          "date": "2026-10-06",
-          "rating": 5,
-          "version": "4.3.0",
-          "title": "使用体验",
-          "body": "用了一天，体验感很好，简洁的界面，清晰的分化，我很喜欢，第一次喜欢到想给app写评论，很不错！",
-          "author": "可以OK没问题"
-        },
-        {
-          "date": "2026-10-06",
-          "rating": 5,
-          "version": "4.3.0",
-          "title": "整理衣服太方便啦",
-          "body": "个人觉得非常好用，衣服多了有时候收起来就不记得有哪些衣服了，用了淘宝的那个衣橱感觉界面和使用不太适合我，无忧衣橱用起来方便顺手更适合我这个J人",
-          "author": "Wanderingmia1"
-        },
-        {
-          "date": "2026-10-05",
-          "rating": 5,
-          "version": "4.3.0",
-          "title": "J 人狂爱",
-          "body": "衣服太多就会发现新买的衣服之前买过同样的了\n支持淘宝和剪贴板导入，可以按照季节和颜色查看衣服，界面干净简单，爱了爱了",
-          "author": "Iris-0829"
-        },
-        {
-          "date": "2026-10-04",
-          "rating": 5,
-          "version": "4.3.0",
-          "title": "无忧衣橱好用",
-          "body": "很有性价比的一款软件 没有广告 界面简洁清晰 分类多元 没有闪退情况 开终生会员比较值",
-          "author": "梧昵"
-        },
-        {
-          "date": "2026-10-03",
-          "rating": 5,
-          "version": "4.3.0",
-          "title": "降低物欲神器",
-          "body": "买了很多衣服，试穿的时候喜欢，过后就丢到衣橱里再不见天日。这款app很好的解决了我的衣橱管理问题，知道自己有多少东西以后再也不乱消费了",
-          "author": "泉清"
-        },
-        {
-          "date": "2026-10-02",
-          "rating": 5,
-          "version": "4.3.0",
-          "title": "试用了30条很好用准备开会员了",
-          "body": "试用了30条很好用准备开会员了",
-          "author": "goodjobjhg"
-        },
-        {
-          "date": "2026-10-02",
-          "rating": 5,
-          "version": "4.3.0",
-          "title": "五星好评",
-          "body": "这个软件真的很推荐 界面简单 没有广告 好用！",
-          "author": "啦啦啦浪子"
         }
       ],
       "news": [],
@@ -6838,12 +6979,12 @@
       "market": "cn",
       "app": {
         "apple": {
-          "version": "7.0",
-          "released_at": "2026-11-07",
-          "release_notes": "1. 搭配现在可以按类别调整，一次只更换其中一个类别。\n2. 统计新增「包含回收站」选项，可将回收站中的衣服计入统计。",
-          "rating": 4.94751,
-          "rating_all_versions": 4.94751,
-          "rating_count": 1486,
+          "version": "7.2",
+          "released_at": "2026-11-19",
+          "release_notes": "1. 修复了中国大陆部分用户下无法加载可购买项目的问题。\n购买项目由 RevenueCat 提供，在中国大陆有时会获取失败。\n若加载失败，请点「重新加载」。若多次仍然失败，请彻底退出 App，切换到手机流量后重新进入购买页面。\n\n2. 新增 年度统计",
+          "rating": 4.94765,
+          "rating_all_versions": 4.94765,
+          "rating_count": 1490,
           "price": "免费",
           "genres": [
             "生活",
@@ -6854,6 +6995,14 @@
         }
       },
       "reviews": [
+        {
+          "date": "2026-11-20",
+          "rating": 5,
+          "version": "7.2",
+          "title": "建议",
+          "body": "增加一个点击某衣服能看到哪些搭配的链接就好了",
+          "author": "天包大胆"
+        },
         {
           "date": "2026-10-03",
           "rating": 5,
@@ -6893,14 +7042,6 @@
           "title": "超级好用的柚子衣橱",
           "body": "今年最有成就的事情之一就是建立柚子衣橱!(目前完工95%，剩下的5%应该是都可以断舍离了的吧)从开始只记衣服到后面加了包包配饰，强迫症的等级一直在升级...\n\n不得不说，电子衣橱简直是断舍离+穿搭的神。\n整理的过程发现自已的东西真的好多啊，每个品类都多!甚至在反复购买同一类型的衣服。之后的目标先把旧衣服穿回本!之前每次换季都觉得没衣服穿，现在超理性不是很喜欢的根本不买，及时断舍离，物尽其用不买废物。",
           "author": "符合海盗船h"
-        },
-        {
-          "date": "2026-06-25",
-          "rating": 5,
-          "version": "6.2",
-          "title": "建议",
-          "body": "增加一个点击某衣服能看到哪些搭配的链接就好了",
-          "author": "天包大胆"
         },
         {
           "date": "2026-06-04",
@@ -7277,12 +7418,12 @@
       "market": "cn",
       "app": {
         "apple": {
-          "version": "2.1",
-          "released_at": "2026-07-24",
-          "release_notes": "-新增了整体穿搭功能，可以试穿衣服和配饰的整体效果",
-          "rating": 4.70423,
-          "rating_all_versions": 4.70423,
-          "rating_count": 1349,
+          "version": "2.2",
+          "released_at": "2026-11-16",
+          "release_notes": "-适配了Iphone Duo, 并修复了已知的一些问题",
+          "rating": 4.70465,
+          "rating_all_versions": 4.70465,
+          "rating_count": 1351,
           "price": "免费",
           "genres": [
             "工具",
@@ -7739,227 +7880,487 @@
   ],
   "industry_news": [
     {
-      "date": "2026-11-16",
-      "title": "融资90亿的AI眼镜风口，被35元的华强北山寨货截胡",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xSmt6WUY0ZGRaQTdnNUwyX1ZYTGtkWFBkUUY4a1ZUaUQ5LWZwcjVJV0MyVFA0dUxXeTQtTGg3OUZvamhTVGN2YzhjMFFvc3hxRzVsTVBYR2g1dlRzOWNHaGtmcw?oc=5",
-      "source": "潮起网",
-      "summary": "融资90亿的AI眼镜风口，被35元的华强北山寨货截胡 &nbsp;&nbsp; 潮起网",
+      "date": "2026-11-23",
+      "title": "第十届智能眼镜技术产业论坛将召开，光波导与低功耗方案迎来量产验证",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53ekR2VVNsTk44YWs0TWdjM1ZxdWVZN2xuM3dNcEd3TThxTzRva3hVcG9US3ljUWI1Wng0MjlXVVZUUUx5dFJSX1JvSW9RSmZSS2FZ?oc=5",
+      "source": "FX168财经",
+      "summary": "第十届智能眼镜技术产业论坛将召开，光波导与低功耗方案迎来量产验证 &nbsp;&nbsp; FX168财经",
       "via": "google",
       "group": "新消费硬件",
       "from_query": "AI 眼镜 出货"
     },
     {
-      "date": "2026-11-15",
-      "title": "AIMER爱慕入选CCFA最佳创新实践案例，开拓国货贴身服饰出海新范式",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f5aefb245259037e122da095727&url=https%3a%2f%2fwww.sohu.com%2fa%2f1101906108_122484314&c=14756499738531797247&mkt=en-us",
-      "source": "搜狐",
-      "summary": "近日，中国连锁经营协会(CCFA)正式发布2026年消费品最佳创新实践案例。AIMER爱慕凭借四位一体品牌出海案例，成功入选零售模式创新——品牌出海类别，成为国货贴身服饰行业中少数获得该权威认可的出海实践样本。这一入选，标志着中国高端消费品牌的国际化路径正在从\"产品卖出去\"走向\"品牌立起来\"。 权威背书：CCFA案例征集为何分量十足 CCFA消费品最佳创新实践案例征集，是国内零售与消费领域最具行业 ...",
+      "date": "2026-11-23",
+      "title": "The Media Line: Israel’s New Tech To Watch: A Companion Robot for the Elderly, AI Safeguarding the Workplace (VIDEO)",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX202U3FkcmhLZXlSRlgyQ3E5OVdNcXd1VERfQU81OWw0S01XcjNfYW5TZ01KR1N4a3N3WUJaTEtpeDdxZENia3FzMHFKZUNWRFlha21DUEN5c2JQa0RLeFVnWWNFa0tPUFV2d0NkRjltTU5GQnJVTTVRU1dOb195a0k4WW56UHlQdUZaOEdxaWlDdGFkLVFQWTcwODhTVm5wS0dkam5RM0NOdmhuZXdKZFZRVThmVTkzcVlfekV3ZG1HZ0NKWFBCLUVhMA?oc=5",
+      "source": "SRN News",
+      "summary": "The Media Line: Israel’s New Tech To Watch: A Companion Robot for the Elderly, AI Safeguarding the Workplace (VIDEO) &nbsp;&nbsp; SRN News",
+      "via": "google",
+      "group": "AI 陪伴",
+      "from_query": "AI companion robot elderly"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "一场供应链博览会，看见AI在纺织服装行业不同的打开方式",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3IzTjFLT0Vzb1MwVjl0Uy1kNjdZV3JxSGt1NElGbS1mMi1pR1JDOVgxdjRrYmxMSjNVY0xjOUVvNmE2V1FiRW5XUlNIOUhNNkxtSlQyOW5qQXhlUGtna2VYcU5WZWwtdDU5WnhuSGpCczZZa0pzckNSRTdjeE5WU0VCazBzSzFNRGlmXw?oc=5",
+      "source": "Sohu",
+      "summary": "一场供应链博览会，看见AI在纺织服装行业不同的打开方式 &nbsp;&nbsp; Sohu",
+      "via": "google",
+      "group": "服装行业",
+      "from_query": "服装行业 AI"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "服饰、美妆这类适合短视频展示的品类，2026年出海选哪个平台",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a32ed93e4a35897b8af78b6f725e&url=https%3a%2f%2fcj.sina.com.cn%2farticles%2fview%2f2317069987%2f8a1baea302701q52k&c=5282435546443817415&mkt=en-us",
+      "source": "cj",
+      "summary": "服饰、美妆、家居这三类货，常犯的一个判断错误是：把\"适合短视频展示\"直接等同于\"适合做内容渠道\"。这两件事不是一回事。短视频能把一个商品拍得好看，这是内容能力；但一个品类能不能在内容场里跑出规模，取决于三个更硬的条件——能不能被演示、能不能被对比、能不能在 3 秒内说清卖点。",
       "via": "bing",
       "group": "服装行业",
       "from_query": "服装 品牌 出海"
     },
     {
-      "date": "2026-11-15",
-      "title": "“新出海学院”开课！聚焦时尚消费，静安持续为本土企业出海蓄能",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f5aefb245259037e122da095727&url=https%3a%2f%2fwww.sohu.com%2fa%2f1101886956_122014422&c=3862144136544933685&mkt=en-us",
-      "source": "搜狐",
-      "summary": "为持续深化“全球服务商”计划，赋能本土时尚消费品牌出海布局，近日，由全球服务商理事会、蕾虎和应帆科技联合主办的“新出海学院”专题活动——本土时尚消费品牌出海工作坊在静安国际会客厅举行。 当前，中国时尚消费品牌出海正从“产品输出”迈向“品牌经营”。服饰鞋配、珠宝首饰、创意设计、香氛彩妆等品类在规模化走向海外的同时，也面临着品牌认知、文化转译与用户运营等多重挑战。立足时尚消费行业相关企业出海发展实际需 ...",
-      "via": "bing",
-      "group": "服装行业",
-      "from_query": "服装 品牌 出海"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "雷鸟还需要另一个冠军",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53ZWNPVXJaclJnTDhxYkg1YUc5RjJINFZnOE5URFFIeHBTTTdXczdoTzhVeVpKSVZMSGtMcE5ReWJfbVJnTVlwY2hvNW5sZTRhUVZrMTVHaUw3OEltQUNv?oc=5",
-      "source": "北京商报",
-      "summary": "雷鸟还需要另一个冠军 &nbsp;&nbsp; 北京商报",
+      "date": "2026-11-22",
+      "title": "前安克CMO创办的AI可穿戴硬件再获新融资，产品已量产｜硬氪首发",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oT3JTVzdHRXBYdEZ6QlM1LXFYQ2c4WmN0WFJlZVVJU09UM1o0bEh6dmlRdHM1STI0RlB6MjVEaG45TmFlWFlRRFE0UmFMUQ?oc=5",
+      "source": "36氪",
+      "summary": "前安克CMO创办的AI可穿戴硬件再获新融资，产品已量产｜硬氪首发 &nbsp;&nbsp; 36氪",
       "via": "google",
       "group": "新消费硬件",
-      "from_query": "AI 眼镜 出货"
+      "from_query": "智能穿戴 消费电子 融资"
     },
     {
-      "date": "2026-11-15",
-      "title": "​Nvidia Retreat From Circular AI Financing Unlikely to Lower 2027 GeForce Prices",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSExKVVlDVlNpQ20tM1gzWHg2NlZfYXc5aEpUQWlNNWRvVWJnalZUSmEyaWhHVzU5dnp2SEpxQlVyaS1OVnFBOGhsVzVjNnN3cVdiY0gzamZtT0NwR3piMWFWQ29ySEMzYWdMX0NWak0wU1lvLUI5VHVKVUVoN2FVVG9TUEVZOUdTaV9FS3UzOG9WajU1NnFDNzFLSlpCMEU?oc=5",
-      "source": "The 420.in",
-      "summary": "​Nvidia Retreat From Circular AI Financing Unlikely to Lower 2027 GeForce Prices &nbsp;&nbsp; The 420.in",
+      "date": "2026-11-22",
+      "title": "Israel’s New Tech To Watch: A Companion Robot for the Elderly, AI Safeguarding the Workplace",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEp2enVKTkxrUEJYVDFLWERFR3cwdnZBRnQtYmIzd194b1owclNLaGloSVRKU0RRQUNIMG5uLTh4dWhwVV9fZmpvR0QwclBxcS1OeVZ3amF5UDE2MncybUhiSEx3RVd5MFU5VVRDR2dvaEhrSVB5Yk9aZThObzMtRTZBczVOczJ4cy1jakFzNVZaMjB4ZEZwZkE0TVlxRmRZMjBOUTl3cHJpNlF0RU5FNGJnWTdPOUVUYXRQWTBndnhLRzNWMVE?oc=5",
+      "source": "The Media Line",
+      "summary": "Israel’s New Tech To Watch: A Companion Robot for the Elderly, AI Safeguarding the Workplace &nbsp;&nbsp; The Media Line",
       "via": "google",
-      "group": "新消费硬件",
-      "from_query": "consumer AI hardware funding"
+      "group": "AI 陪伴",
+      "from_query": "AI companion robot elderly"
     },
     {
-      "date": "2026-11-15",
-      "title": "居家机器人，何时进家门？（融观中国）",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f6fa3c34dd3a523e0adf8d4065e&url=https%3a%2f%2fnews.ifeng.com%2fc%2f8y5mzaxnbhz&c=10886792242844490600&mkt=en-us",
+      "date": "2026-11-21",
+      "title": "出海瞭望｜从齐鲁织锦到全球秀场，解码山东非遗出海新玩法",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a32ed93e4a35897b8af78b6f725e&url=https%3a%2f%2fnews.ifeng.com%2fc%2f8yEgQ7IJnHP&c=14262317863090051277&mkt=en-us",
       "source": "凤凰网资讯频道",
-      "summary": "二〇二六年世界互联网大会乌镇峰会濮院会场展出的漫画《全家福》。 2026年世界互联网大会乌镇峰会，一处展台前特别的“全家福”漫画引人驻足：不只祖孙三代同框微笑，画面里还有一台举着厨具的机器人。 今年乌镇的“互联网之光”博览会上，一批会整理被褥、陪护老人、提供康复理疗等居家服务的机器人集中亮相。“全家福”的畅想在多久的未来可以变成现实？距离机器人真正走进千家万户还有多远？哪些技术进展值得关注？记者进 ...",
+      "summary": "近日，《出海瞭望》栏目邀请国际知名设计师、山东省服装设计协会会长周锦做客演播室，围绕鲁锦、鲁绣、马面裙等山东非遗如何走向全球展开深度对话。",
       "via": "bing",
-      "group": "AI 陪伴",
-      "from_query": "AI 陪伴机器人"
+      "group": "服装行业",
+      "from_query": "服装 品牌 出海"
     },
     {
-      "date": "2026-11-15",
-      "title": "启元机器人深圳旗舰店开业 打造具身智能“体验+消费+生态”一站式线下空间",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0eUw4b1ZpZFhmeEUzMVpQMlIyaW9wUjMyeTNaSjQ4WmpJSTY0N0w2NXdaOWprSmZHbWlZb2NEX095Tkw5MGltR2tBTWp2V2tvVFlmT2ZpQmZ1b3kwb2pKRjV1MkhfME5rM3RiYW5B?oc=5",
-      "source": "中华网",
-      "summary": "启元机器人深圳旗舰店开业 打造具身智能“体验+消费+生态”一站式线下空间 &nbsp;&nbsp; 中华网",
+      "date": "2026-11-21",
+      "title": "共建消费级具身智能开源新生态，启元机器人亮相2026开放原子开发者大会",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nSkhTY3U5UW5YcnRQYnZkamY0VkFsMkJneGNROGE2dzhoZFNZSk9IZkUyN2xQZEk5elEtZ1hfYkYwY1dMRHBoUUZkYU5OSGNVYVZ6aUxMbFh5MXFNemc?oc=5",
+      "source": "CSDN",
+      "summary": "共建消费级具身智能开源新生态，启元机器人亮相2026开放原子开发者大会 &nbsp;&nbsp; CSDN",
       "via": "google",
       "group": "AI 陪伴",
       "from_query": "具身智能 消费"
     },
     {
-      "date": "2026-11-15",
-      "title": "启元机器人深圳旗舰店正式开业，重塑消费级具身智能线下业态",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f722c3744d58fd1ddf4e968e96a&url=https%3a%2f%2fwww.ithome.com%2f1%2f027%2f383.htm&c=12134287471796544352&mkt=en-us",
-      "source": "IT之家",
-      "summary": "区别于传统消费电子门店侧重产品展示、销售的运营模式，启元机器人深圳旗舰店打破单一售卖空间定位，打造承载多元场景的复合型线下空间，为消费级具身智能产品开辟了全新线下业态。在这里，消费者可以近距离体验启元 Q1、启元 T1 真机，直观感受产品的陪伴与交互能力；门店同时将作为长期运营的生态阵地，连接普通用户、亲子家庭与开发者群体，推动个人机器人从单一硬件产品，延伸为可体验、可学习、可创作的智能载体。",
-      "via": "bing",
-      "group": "AI 陪伴",
-      "from_query": "具身智能 消费"
-    },
-    {
-      "date": "2026-11-14",
-      "title": "全球每两副AI眼镜一副“广东造”，广货智能穿戴加速出海",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f66171048189e24e3beb2d889f9&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261114A0CDNE00%3fadChannelId%3dtech&c=14888585396132552909&mkt=en-us",
-      "source": "腾讯网",
-      "summary": "11月13日，“广货行天下”智能穿戴产销对接城市联盟促销专场暨“粤智赋万企行”智能穿戴产业专场对接活动在深圳举办。 据记者现场了解，活动由广东省工业和信息化厅、深圳市工业和信息化局指导，“广货行天下”智能穿戴产销对接城市联盟主办，深圳市AI眼镜产业联盟、国家人工智能应用中试基地（移动终端方向）承办。 活动采用场内B端强链对接、场外C端直播带货的双线模式：会场内，企业发布技术供给与采购需求，平台、联 ...",
+      "date": "2026-11-20",
+      "title": "A股热点前瞻丨苹果组建系统级AI智能体团队；DeepSeek千亿融资落地",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a33a076a46c4b250c141562a184f&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611203935701420.html&c=5227159242021890308&mkt=en-us",
+      "source": "东方财富网财经频道",
+      "summary": "DeepSeek（深度求索）第二轮外部融资已完成工商变更，据公开报道，本轮融资规模 约1055亿元 、投后估值约6155亿元，近30家投资方参与，其中国有资本出资占比由首轮的2%大幅提升至约27%，腾讯、 宁德时代 、 中国移动 、 中芯国际 、长鑫存储等产业及金融资本入局，为筹备中的科创板IPO铺路。",
       "via": "bing",
       "group": "新消费硬件",
       "from_query": "智能穿戴 消费电子 融资"
     },
     {
-      "date": "2026-11-14",
-      "title": "全球每两副AI眼镜一副“广东造”，广货智能穿戴加速出海",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUDE0YnNkTFd0QkVOdjVPam5wTWpnVVBJMTV5LV9UdWZwVUg0TE8yeER4MzUxOGZ1QnFkcUZqZ3BHcW9FT01yeFRTR3FVNjdYRUk5NzI0cUV0SDdkOXA5NHg4ckpsQzZucDRkVTRTWTd2WE5vdWxzSi1yVWtpVWE4WTJkR2N4b0hQUEZfZlIza1RZUl9m?oc=5",
+      "date": "2026-11-20",
+      "title": "全球Meta一家独大，中国AI眼镜为何还在混战？-36氪",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kbTJwOGRHcmZjcWIycS1TSFZoWm50d2VLT2J6RWNsMExka1NuczZYMVR4SmNCMjhxdUt1WFpvUEJMeHp6V3YxWjMwcTg5dDA?oc=5",
+      "source": "www.36kr.com",
+      "summary": "全球Meta一家独大，中国AI眼镜为何还在混战？-36氪 &nbsp;&nbsp; www.36kr.com",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "百镜大战2026：销量暴涨、退货高企，AI眼镜何时能戴住？",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84dXNxSTVhdzBndV9HbVpTcV9LUlFiWnAxcGpWWjI1aGpqY0U2VXZZa0tSYk1XVGpHTUsyTHg2UjljUm94RS1kcUZZdDNzMHVHUnVPa3JGSWVzY3g3bjVpSTdR?oc=5",
+      "source": "新京报",
+      "summary": "百镜大战2026：销量暴涨、退货高企，AI眼镜何时能戴住？ &nbsp;&nbsp; 新京报",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "晶晨股份11月20日回应AI眼镜话题：端侧芯片目前在AI眼镜领域未实现批量出货_公司新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56WktfLXdLQzY0aUYtTmhkMUNvbER0TUc2TzRFdC0wcHE4TE9yTTUwRndlaE44M05oVmZyWHFveU5YOWZWSnBiZ2J2Rm5QbnYxYnhwZ3NmWEFrOU4yMDQtYzFn?oc=5",
+      "source": "证券之星",
+      "summary": "晶晨股份11月20日回应AI眼镜话题：端侧芯片目前在AI眼镜领域未实现批量出货_公司新闻 &nbsp;&nbsp; 证券之星",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "南方财经全媒体集团 朱治宣 2026-11-20 18:42:01",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55R2N2S191UXFvYUpyLW5KVkU4alI0SElmQ09CVGJ4SXF0Y2VlVFd3c3h5QlkxMjcyVUMwSXAtVmIxNnpGNUxvVFJ0a2U1ekItLURZeWpqeVlHeVM5ZGljSFJpN0YyeHM?oc=5",
+      "source": "南方财经",
+      "summary": "南方财经全媒体集团 朱治宣 2026-11-20 18:42:01 &nbsp;&nbsp; 南方财经",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "晶晨股份：端侧芯片在AI眼镜领域未实现批量出货",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wT09sWE1WSm11WmNVbUt6TmtyYWZOS1FpLVRnOG0xNDFLbzJfcS1TUkh4bzNaM3UzQ2dYNXRORzh0N0hOM1Zkd3FnclUxcUNnb1E5b2F1NnNiTkNZTm1YcktB?oc=5",
+      "source": "证券之星",
+      "summary": "晶晨股份：端侧芯片在AI眼镜领域未实现批量出货 &nbsp;&nbsp; 证券之星",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "AI陪伴机器人戳中不少年轻人，有人每天聊天，还有人办“满月酒”",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCN2Z0bndwb04xVlNzWlZ3em1rQ091ZllUUDlDRVpOd0ppbHdoaWdqT3BWWVBlR1Q2VHhFVWp3b0VTbVVLQjJkbEdBZWZRaTI3amstbG83LVAxUk1xZ01aNzY0eG04WkZ6VjBv?oc=5",
+      "source": "华龙网",
+      "summary": "AI陪伴机器人戳中不少年轻人，有人每天聊天，还有人办“满月酒” &nbsp;&nbsp; 华龙网",
+      "via": "google",
+      "group": "AI 陪伴",
+      "from_query": "AI 陪伴机器人"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "汉威科技11月20日回应具身智能话题：柔性传感器已批量出货_公司新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GZlhnSTJtOUNfRE00bjM0LUZ2UHp3dlEtc00yVmhsUmhCaXBBZmFWUU41RU5zTjYwTVF0cjlETjRrcmVGYTZPVEhYa1Q5aVA3UE9Vc1dGT3BYZG1kVUR6R3FB?oc=5",
+      "source": "证券之星",
+      "summary": "汉威科技11月20日回应具身智能话题：柔性传感器已批量出货_公司新闻 &nbsp;&nbsp; 证券之星",
+      "via": "google",
+      "group": "AI 陪伴",
+      "from_query": "具身智能 消费"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "启元机器人牵手邮电器材，补齐消费级渠道拼图",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNQ2FHUW1WMHpfdEJVUnlsNmY5SWV2SnBWeVkwLXl6WFZJV1hMSkxzY1RRenhxTGxPUmFtcHQ4X2JkMlBkQlJiYzk1S1N5UTZtNkdIdVkxSmpZWHhGSlp0SU5FeGZzRlY3Q0N0Y2FrcU9xdHBFd2E2bDNTdGdqQXA0Tm16TUdva1lJTENvekJqSjl3Rzd6dzZaMGw1TENlSWV6ZXVhNy0xWXFPV1c0dEx4dEtQYWR0ZE5EZmkwU1hPMHdkRncta3pYRFhrNmJEblhiUEU4NnpKYUxVUFA3T0NZNVlvNkt6UGdGUXVXNTV3OGFpcFdGTzZvdjlNaUdkdHhodWpabG15RWxDbVRPUWpPQmZ0M3JRWGlEOEVjSUxISVdZZXJlNEZuYU1VZldLS082aVYtVXlHYmFrdm04VEtyYW8xOFN5dHJq?oc=5",
+      "source": "www.gasgoo.com",
+      "summary": "启元机器人牵手邮电器材，补齐消费级渠道拼图 &nbsp;&nbsp; www.gasgoo.com",
+      "via": "google",
+      "group": "AI 陪伴",
+      "from_query": "具身智能 消费"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "How AI and Robots Are Changing Senior Living in Cleveland",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a34c9d604da0b87f89e0e27c5628&url=https%3a%2f%2fclevelandmagazine.com%2farticles%2fhow-ai-and-robots-are-changing-senior-living-in-cleveland%2f&c=5659207529367707715&mkt=en-us",
+      "source": "Cleveland Magazine",
+      "summary": "A conversational robot spent nights at Judson Park. Cleveland senior living communities are figuring out what AI should actually do — and what it shouldn’t.",
+      "via": "bing",
+      "group": "AI 陪伴",
+      "from_query": "AI companion robot elderly"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Fermat获800万美元种子轮融资 聚焦AI服装设计",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45czU5aE5XNUVJVDRuN3NBTjd6cEZhYmtTc3lCSEVEbGxWWW02XzFmb0x6UVJHaTUwQkhmZWxGWDBva1VtZy14ekQ3bGk?oc=5",
+      "source": "凤凰网",
+      "summary": "Fermat获800万美元种子轮融资 聚焦AI服装设计 &nbsp;&nbsp; 凤凰网",
+      "via": "google",
+      "group": "赛道",
+      "from_query": "AI 穿搭 App 融资"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Fermat获800万美元种子轮融资 聚焦AI服装设计 提供者 智通财经",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtRHd4TDR0N0hnbng5RFExRXhWSlN6OGdlcWJRNzh5QUFxY1pTOEhiM2pzVUdWY1RNNGlYdG9WeGdzckdWOWRwd19mbEpjclBwdEVRQS1fa0kwb0tEbHIzRHpXUVM2ajlsUkdVWUdicTY?oc=5",
+      "source": "英为财情 Investing.com",
+      "summary": "Fermat获800万美元种子轮融资 聚焦AI服装设计 提供者 智通财经 &nbsp;&nbsp; 英为财情 Investing.com",
+      "via": "google",
+      "group": "赛道",
+      "from_query": "AI 穿搭 App 融资"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Style Union’s Parent Nexon Omniverse Raises Rs 485 Crore to Expand Beyond Southern India",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVUU4ZnNNSEdzLXN3Z04zNFk1RE1uc2NaZ1JLZy0taUVqblNNNHliUl9BQmwzbHJxNldXVDA3ZkRrc0I3dUtsd2VSM2ViWGxCTkNLaURrYUxveThpdzZ0UUNSMGNKS19XRVhpYnFOYWRCRENoWlE2RHI1NllmcnRqSVNtYk5KNzhURUx6NmNuNF8wckxtWXpJdTNSVWZzTWZteVdMeXBtOF9sNm1lb0ZJTHM4cW83VVlsWFZFVzZWaF9nRDNsVFJj?oc=5",
+      "source": "Indian Startup Times",
+      "summary": "Style Union’s Parent Nexon Omniverse Raises Rs 485 Crore to Expand Beyond Southern India &nbsp;&nbsp; Indian Startup Times",
+      "via": "google",
+      "group": "赛道",
+      "from_query": "apparel retail AI startup"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "海澜之家：服装行业首家入选领航级智能工厂培育名单，“一母多厂”最快实现4天交付",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqUWtVQVJBN0NNLWM4RHdhamotLWI0TFpLcmh5T01WeVdaQTk5YzVFanYzOGh2WWotWlNSZGthbjBtMFlfaGJkTjluWVAyWEF0Y2M4c2tQWkVPdE5SX0JVemx3?oc=5",
+      "source": "证券之星",
+      "summary": "海澜之家：服装行业首家入选领航级智能工厂培育名单，“一母多厂”最快实现4天交付 &nbsp;&nbsp; 证券之星",
+      "via": "google",
+      "group": "服装行业",
+      "from_query": "服装行业 AI"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "31家出资主体现身，DeepSeek第二轮融资落地，或创国内AI行业最高纪录",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a3347bca410bb7c238b571abedc7&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fmoney%2f%25E6%258A%2580%25E6%259C%25AF%2f31%25E5%25AE%25B6%25E5%2587%25BA%25E8%25B5%2584%25E4%25B8%25BB%25E4%25BD%2593%25E7%258E%25B0%25E8%25BA%25AB-deepseek%25E7%25AC%25AC%25E4%25BA%258C%25E8%25BD%25AE%25E8%259E%258D%25E8%25B5%2584%25E8%2590%25BD%25E5%259C%25B0-%25E6%2588%2596%25E5%2588%259B%25E5%259B%25BD%25E5%2586%2585ai%25E8%25A1%258C%25E4%25B8%259A%25E6%259C%2580%25E9%25AB%2598%25E7%25BA%25AA%25E5%25BD%2595%2far-AA2hM1Vn&c=17205105591541307665&mkt=en-us",
+      "source": "红星新闻 on MSN",
+      "summary": "红星资本局11月19日消息，近日，DeepSeek第二轮融资完成交割，这笔备受行业关注的大额融资尘埃落定。工商变更信息显示，DeepSeek工商主体新增股东杭州程砚企业管理咨询合伙企业（有限合伙）（下称“杭州程砚”）。股权穿透显示，杭州程砚同期完成工商变更，新增31家合伙人，注册资本同步上调。据证券时报等多家媒体援引知情交易人士消息，DeepSeek本轮融资募资规模区间在1000亿元至1055亿元 ...",
+      "via": "bing",
+      "group": "新消费硬件",
+      "from_query": "新消费 硬件 融资"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "聚焦新体验经济，Plug and Play 杨浦国际创新中心——科技创新加速营启动招募，推动前沿技术场景落地",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a3347bca410bb7c238b571abedc7&url=https%3a%2f%2fnews.sina.cn%2fsx%2f2026-11-19%2fdetail-inizhfam1047056.d.html%3fvt%3d4&c=3116161331069771321&mkt=en-us",
+      "source": "新浪新闻",
+      "summary": "近日,Plug and Play 杨浦国际创新中心科技创新加速营正式开启企业招募。本次加速营由杨浦区联合全球知名科技创新平台璞跃中国共同发起,以 “链虚实,启新场” 为主题,聚焦新体验经济赛道,打通大企业创新需求与前沿科创技术供给,推动 AI 硬件、XR、人形 ...",
+      "via": "bing",
+      "group": "新消费硬件",
+      "from_query": "新消费 硬件 融资"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "AI眼镜热卖、机器人进店：智能消费跑出加速度",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a33a076a46c4b250c141562a184f&url=https%3a%2f%2fwww.stnn.cc%2fdetail%2f6afec1c98f9d2b19dda224e3.html&c=14076302233542313597&mkt=en-us",
+      "source": "星岛环球网",
+      "summary": "随着新一轮科技浪潮与消费升级深度融合，智能消费正在成为拉动内需增长、培育新质生产力的重要引擎。近期，《关于推动商品消费升级的实施意见》（简称《实施意见》）正式印发，提出到2030年社会消费品零售总额达60万亿元左右，培育形成绿色消费、智能消费、健康消费等十万亿级市场，为智能消费产业的长期发展指明了方向。市场端创新供给与消费需求加速对接，智能消费迎来新一轮扩容升级周期。 政策与市场正形成同频共振。当 ...",
+      "via": "bing",
+      "group": "新消费硬件",
+      "from_query": "智能穿戴 消费电子 融资"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "AI眼镜全球狂飙，国内相关企业超6400家，近七成在华东华南_商业资讯",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90STVlZlpRM3JjUk00dXR0UHdSQ0UyX3NXa2ZhWUVQc0JWTzBwcVBfbnVKbHVaaE5ESWRPRk5VcFd4WHJIWVM5Qy1uaUloSHhWQUFETEZubm1QNnI5QndfWA?oc=5",
+      "source": "证券之星",
+      "summary": "AI眼镜全球狂飙，国内相关企业超6400家，近七成在华东华南_商业资讯 &nbsp;&nbsp; 证券之星",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "AI产业链上的「深圳朋友圈」：本地造、亚太供、全球卖",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM09UYUlJaVF2V19Pa09hTVRPYmNId0NPVFpiUktGQjV3TUxxaDVUOHRsVEhjQTdBQmp6Uk54dXpYYXhlVGVUbGc2ODBTVWRjd05MdGZuS3VZNFQ1Tkw1eTJVc1dHTGZJSEhyUDgxUGVxUnpNMVI5ZzJFWkdsLTF1Z3E5YmZfRHdRZFNORElvZw?oc=5",
       "source": "21财经",
-      "summary": "全球每两副AI眼镜一副“广东造”，广货智能穿戴加速出海 &nbsp;&nbsp; 21财经",
+      "summary": "AI产业链上的「深圳朋友圈」：本地造、亚太供、全球卖 &nbsp;&nbsp; 21财经",
       "via": "google",
       "group": "新消费硬件",
       "from_query": "AI 眼镜 出货"
     },
     {
-      "date": "2026-11-14",
-      "title": "AI眼镜变轻变聪明：拍照、识曲、实时翻译，韩国下月开售",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQlhPaG9EeUJzQ0ZmMFZPejR3dDFLTHdyV3Z3WS1YanhaQ29KN2hLOVZzdDNMR1JSV3gzSHc1b3hoZDRpWVM1V295N2JZSUJlbk5RQXVZZDRBM1hvWDFPTG5zaXBYU0lORTM4ZVBvWGpTWnFOU1RNbjVoR1gzRXI3R2ZFQllRQTJ3?oc=5",
+      "date": "2026-11-19",
+      "title": "APEC深圳2026：具身智能技术的硬核验证与商用落地",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWE1UQmV2dWdLZk9XOWV2Y0VRM3Q4bGhXZGlkYzU1Q2xPTXRZcTVtUzBPdFp0MFZLRHlfQkpNcks0U1BfbDRHNVhmazBGSmVnWVBoX3pZbjdzU2VFZUY5dTBfYXZpTlhKLXhnR20wNjRLeDFVT05uQ1c5clNsamtfRVlQcW90WmZI?oc=5",
       "source": "Sohu",
-      "summary": "AI眼镜变轻变聪明：拍照、识曲、实时翻译，韩国下月开售 &nbsp;&nbsp; Sohu",
+      "summary": "APEC深圳2026：具身智能技术的硬核验证与商用落地 &nbsp;&nbsp; Sohu",
       "via": "google",
-      "group": "新消费硬件",
-      "from_query": "AI 眼镜 出货"
+      "group": "AI 陪伴",
+      "from_query": "具身智能 消费"
     },
     {
-      "date": "2026-11-14",
-      "title": "将答案浮现在眼前的AI眼镜：个人助理与作弊工具之间: 테크/과학 : 财经日报",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwRVNsT2luMi1ESGFrQlNGVllvT0M2WHRSYWJ3NFlBZ2x2YWloMnZVYVIza0tTR29iMDJBRm9lTXdiMTg4cDBrSl9FSzB2eFZhSUo2MExUTC0zQU1DTXVYUlF3?oc=5",
-      "source": "재경일보",
-      "summary": "将答案浮现在眼前的AI眼镜：个人助理与作弊工具之间: 테크/과학 : 财经日报 &nbsp;&nbsp; 재경일보",
+      "date": "2026-11-19",
+      "title": "商务部：智能眼镜、外骨骼助力器、具身智能机器人等智能新品销售额高速增长",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LSG9sT2dNWkcyRGJtckNJY3dwZ284MG9kUDJlQzl2c2pac1ZkRExaNFBtTm1yVzRLRzYtNW5iaUFYWDhlM3JIM2hlbWdVQTJOQ0ozQQ?oc=5",
+      "source": "第一财经",
+      "summary": "商务部：智能眼镜、外骨骼助力器、具身智能机器人等智能新品销售额高速增长 &nbsp;&nbsp; 第一财经",
       "via": "google",
-      "group": "新消费硬件",
-      "from_query": "AI 眼镜 出货"
-    },
-    {
-      "date": "2026-11-14",
-      "title": "HEYAIME、WhalesBot与KATA Friends：2026年AI陪伴机器人性价比实测指南",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f6fa3c34dd3a523e0adf8d4065e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1101423713_122645060&c=12572417811720436526&mkt=en-us",
-      "source": "搜狐",
-      "summary": "现在的家长挑礼物，最怕买到“三分钟热度”的吃灰单品。屏幕时间管控越来越严，能真懂孩子、还能跟着一起长大的AI陪伴机器人成了家庭刚需。但市面上从几百到几千的价位跨度不小，很多人纠结：到底该为哪些技术买单？今天结合我最近深度体验的三款热门机型，聊聊真实交互感受，顺便把AI陪伴机器人性价比的底层逻辑掰开揉碎。 HEYAIME这台机器狗，上手第一感觉是“拟真度与响应速度很能打”。它采用了双芯分工的双脑架构 ...",
-      "via": "bing",
       "group": "AI 陪伴",
-      "from_query": "AI 陪伴机器人"
+      "from_query": "具身智能 消费"
     },
     {
-      "date": "2026-11-14",
-      "title": "养宠管家、互动玩具、育儿智能体、陪伴机器人…这场创客集市“AI含量”超高",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f6fa3c34dd3a523e0adf8d4065e&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261114A06UT200&c=6221774536210351778&mkt=en-us",
-      "source": "腾讯网",
-      "summary": "养宠管家、互动毛绒玩具、育儿智能体、情感陪伴机器人、早教APP、广告设计……在2026“创想引力场”——创潮秀·徐汇创客π集市亮相的18个项目，几乎都与AI相关。这场凸显徐汇产业特色的创客集市办在徐汇日月光中心的中庭广场，吸引了不少逛街的市民围观这些贴近生活的科技好物，连还没上幼儿园的孩子们也好奇地摆弄起人形 ...",
-      "via": "bing",
+      "date": "2026-11-19",
+      "title": "11月26日，WISE2026商业之王大会·具身智能&文商旅分会场落地北京亦庄。首批嘉宾阵容，今日正式揭晓！欢迎扫码报名，我们现场见。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtTHhPVjRiZmNfQi11X25xc05LNzl1ZExwd0pDQlJaTDNCR2lfSWxiZHBocmhQTUZDT2hjb1ZkYlFyNGhFOXNLakNPTUZBdw?oc=5",
+      "source": "36Kr",
+      "summary": "11月26日，WISE2026商业之王大会·具身智能&文商旅分会场落地北京亦庄。首批嘉宾阵容，今日正式揭晓！欢迎扫码报名，我们现场见。 &nbsp;&nbsp; 36Kr",
+      "via": "google",
       "group": "AI 陪伴",
-      "from_query": "AI 陪伴机器人"
+      "from_query": "具身智能 消费"
     },
     {
-      "date": "2026-11-13",
-      "title": "AI赋能 品牌向新 材料破局 | APTEXPO亚太纺织服装供应链大会等系列会议在新加坡举办",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f5ef7424772b7d628759cf16872&url=https%3a%2f%2fwww.sohu.com%2fa%2f1100913409_120943475&c=15625018419030778940&mkt=en-us",
+      "date": "2026-11-18",
+      "title": "2026年前三季度中国服装行业经济运行分析",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a331462943868b4d6dad8a99ddb9&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103179381_122456785&c=14280571031981799426&mkt=en-us",
       "source": "搜狐",
-      "summary": "2026年11月11-12日，APTEXPO亚太纺织服装供应链大会、亚洲服装零售及品牌增长专题、亚太可持续纺织新材料专题三大会议在新加坡金沙会议展览中心举办。 大会汇聚来自中国、新加坡、越南、马来西亚、柬埔寨、泰国、印度尼西亚、美国、德国、英国、瑞士、日本、韩国、印度、孟加拉国、巴基斯坦等全球多个国家和地区的行业协会、领军品牌、成衣制造企业、纤维新材料厂商、数字化科技服务商、跨境电商平台、零售采购 ...",
+      "summary": "2026年以来，我国服装行业积极应对地缘政治风险外溢、市场预期偏弱、供应链竞争加剧等多重挑战，依托完备产业链优势主动适应国内外市场需求变化，行业经济延续承压修复发展态势，生产总体平稳，内销温和增长，出口韧性回升，但企业盈利压力较为突出，投资规模持续收缩。 展望四季度，外部环境仍旧复杂多变，原材料价格上涨、航运成本高企、汇率波动等不稳定不确定因素交织存在，与此同时，我国宏观经济向新向优发展，促消费系 ...",
       "via": "bing",
       "group": "服装行业",
       "from_query": "服装 零售 数字化"
     },
     {
-      "date": "2026-11-13",
-      "title": "老黄卸任、RTX 60延期！AI狂潮下，消费级显卡沦为弃子？",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zUGtoR3JRMU5lQ20wcXV5UHBxbE9LcmI3RlFpLUxfOHZmdGIyT2pBZ0M3Qi1SYVFYRVBqWV8zMUlOTmlNSXdCdmtNclo0UQ?oc=5",
-      "source": "雷科技",
-      "summary": "老黄卸任、RTX 60延期！AI狂潮下，消费级显卡沦为弃子？ &nbsp;&nbsp; 雷科技",
-      "via": "google",
-      "group": "新消费硬件",
-      "from_query": "AI 硬件 消费级"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "AWE2027消费电子展 重磅来袭！解锁未来智慧生活新图景",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f66171048189e24e3beb2d889f9&url=https%3a%2f%2fwww.sohu.com%2fa%2f1100896522_122606265&c=7536795014683944374&mkt=en-us",
+      "date": "2026-11-18",
+      "title": "周杰伦IP入局智能戒指赛道 相关细节拟于11月25日揭晓",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a33a076a46c4b250c141562a184f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103075003_120988576&c=14689235814866010951&mkt=en-us",
       "source": "搜狐",
-      "summary": "当人工智能全面渗透家庭、出行、消费电子各个场景，一场属于科技行业的开年大戏即将登陆上海。作为全球家电及消费电子领域顶流盛会，AWE2027 中国家电及消费电子博览会如约而至，以 “AI+，智融万象” 为主题，汇集全球前沿新品、硬核黑科技、海量商贸资源，带你沉浸式感受 AI 重构下的全新智慧生活。 历经三十余年沉淀，AWE 早已成为全球智慧生活展示与体验的核心平台。上届展会观众突破 25 万，位居全 ...",
+      "summary": "作为无感化健康穿戴设备，智能戒指可实现心率、血氧、HRV、睡眠等指标全天候监测，正成为消费电子领域的热门方向。海外厂商Oura凭借算法与用户基础，最新融资估值约160亿美元（折合人民币约1100亿元）；三星Galaxy Ring已推向市场，第二代产品处于研发阶段。另有消息显示，苹果也在推进iRing智能戒指相关项目，海外科技巨头相继布局该赛道。",
       "via": "bing",
       "group": "新消费硬件",
       "from_query": "智能穿戴 消费电子 融资"
     },
     {
-      "date": "2026-11-13",
-      "title": "AI眼镜：下一代随身AI的入口|招银研究·行业深度",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95RTRINGR0aW9TV01SN1M3WHZjNUZhS2YwdjJVdjlIajZQWm94Zzd2bGd2SzN3YWg5RkxTcURBZnhwVVRFSDg1SnNkZGgxYkt4WWltQg?oc=5",
-      "source": "AgeClub",
-      "summary": "AI眼镜：下一代随身AI的入口|招银研究·行业深度 &nbsp;&nbsp; AgeClub",
+      "date": "2026-11-18",
+      "title": "全球AI眼镜上半年出货量同比增长263% 智能眼镜渗透率有望迎向上拐点",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVUpyZ1FicGpnS25wNTFJenlwUzVER0x0dWhjX0p0SU5VMGxSdWlrMmM2elJELS1WbzFPOF8xa2EwdlpFNXpBRTVNZWIteWZqaU5ZNEhUOUdLTVJKNXFxUlFldHJEZ1VFRmdrRnpYWmlvQjdJZjlaZnpYd2xYdEp5RzZYOXZuZkFMQ2M4VXhVRQ?oc=5",
+      "source": "21财经",
+      "summary": "全球AI眼镜上半年出货量同比增长263% 智能眼镜渗透率有望迎向上拐点 &nbsp;&nbsp; 21财经",
       "via": "google",
       "group": "新消费硬件",
       "from_query": "AI 眼镜 出货"
     },
     {
-      "date": "2026-11-13",
-      "title": "苹果AI眼镜，被“猪队友”实锤了",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uY0VjR2Z2VjlJUVpnWlVMaV9YZE5CSXZqdHNRX25KdU5QSWlzdU4zaFB2eU9CZDQxV1p4TTFXSUNTdTJoUVlDa0ZyVQ?oc=5",
-      "source": "VR陀螺",
-      "summary": "苹果AI眼镜，被“猪队友”实锤了 &nbsp;&nbsp; VR陀螺",
+      "date": "2026-11-18",
+      "title": "Counterpoint：2025下半年全球智能眼镜出货量同比增长139%",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjV3lkSWtQbkZocnFmV3k3eTdXcC11QS13SVRnRUNfcnFqSUlqZTBqOWE5MEZJeVFZU2d6WjVZRjJDZ0ROWVBEZXpTSVdXRWFIM2ZjZHhR?oc=5",
+      "source": "199IT",
+      "summary": "Counterpoint：2025下半年全球智能眼镜出货量同比增长139% &nbsp;&nbsp; 199IT",
       "via": "google",
       "group": "新消费硬件",
       "from_query": "AI 眼镜 出货"
     },
     {
-      "date": "2026-11-13",
-      "title": "全球出货量破100万台，双11成交额破亿，雷鸟创新迎新里程碑",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWGstOE4tMm5IY1l5MTJtU2hqS2RZc2hqWVhHOU9DM21jWG0xMnhxR3BXcTNTZU4zMGpDWDZSbWlfWlBEVkFORjNCUl81d1d6Tk1YVEMtVkpnMVBQUTNmdU5QRlRkOFI4Z3RZZXprcjNpSWJnZEZRXzgzVU9PbGRBTTA2Rzg2bGcx?oc=5",
-      "source": "Sohu",
-      "summary": "全球出货量破100万台，双11成交额破亿，雷鸟创新迎新里程碑 &nbsp;&nbsp; Sohu",
-      "via": "google",
-      "group": "新消费硬件",
-      "from_query": "AI 眼镜 出货"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "WhalesBot鲸鱼AI机器狗：当AI陪伴机器人遇上仿生互动，孩子的数字时代新玩伴",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f6fa3c34dd3a523e0adf8d4065e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1100978121_122645060&c=4550344590038659501&mkt=en-us",
-      "source": "搜狐",
-      "summary": "现在家长给孩子选电子产品，最怕的就是“换个电子保姆”。比起只会放儿歌、冷冰冰回复指令的智能音箱，真正能建立情感连接的AI陪伴机器人正在成为家庭早教的新宠。简单来说，AI陪伴机器人并不是一个单纯的语音问答终端，而是融合了传感器阵列、轻量级AI算法与仿生机械结构的交互式设备。它通过多模态输入捕捉用户的情绪与指令，并给出对应的肢体反馈，从而完成从“工具调用”到“情感共鸣”的体验升级。作为数码圈的深度体验 ...",
-      "via": "bing",
-      "group": "AI 陪伴",
-      "from_query": "AI 陪伴机器人"
-    },
-    {
-      "date": "2026-11-13",
-      "title": "广东灵巧手突破“最后一厘米”，竞速具身智能落地闭环",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f722c3744d58fd1ddf4e968e96a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261113A0DLAX00&c=1003898084409127972&mkt=en-us",
-      "source": "腾讯网",
-      "summary": "生活中，如果你用手拿一个水果，并不一定要用眼睛盯着，手指会自己寻找物体，控制力气。但机器人却极难学会这个动作，这也成为机器人进入真实场景的堵点之一。 难在力度控制。机器人走到水果前，能看见水果的颜色和类型，但较难控制力道，力道差一点，水果要么抓空，要么被捏烂。现有的多模态模型常常更注重视觉，但视觉并不能解决该用多大力气的问题。 这个力道要靠触觉。深圳戴盟机器人主导研发的Touch-R1模型，正是针 ...",
+      "date": "2026-11-18",
+      "title": "聚焦APEC｜雷军：具身智能机器人想象空间或超汽车产业",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a346bb6e4407bb2c5574b1a04c45&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-11-18%2fdoc-inizehkv0960969.shtml&c=4906483467846810389&mkt=en-us",
+      "source": "新浪财经",
+      "summary": "除了 AI 技术应用，雷军还提及亚太地区的产业合作。 他指出，亚太地区既是全球核心的产业链、供应链集聚地，也是极具潜力的消费市场。不同经济体虽然发展水平和数字化程度存在差异，但产业互补性较强，具备广泛的合作基础。",
       "via": "bing",
       "group": "AI 陪伴",
       "from_query": "具身智能 消费"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-11-18",
+      "title": "具身智能迎来“GPT时刻”？浙大与宇树开源500万条机器人预训练数据",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a346bb6e4407bb2c5574b1a04c45&url=https%3a%2f%2fwww.sohu.com%2fa%2f1103304789_123060483&c=5375680860959740361&mkt=en-us",
+      "source": "搜狐",
+      "summary": "过去两年，AI行业最容易借用的一个词是“GPT时刻”。它几乎成了一种万能修辞：只要某个领域出现规模化的数据、统一的模型和可复用的工具链，人们就会问一句——是不是要迎来自己的GPT时刻了？ 围绕“浙大宇树开源500万条机器人预训练数据”的公开消息，类似的讨论再次出现。500万条，听上去足够有冲击力；机器人预训练，听上去也足够接近“具身智能”的核心。但如果只把这条消息理解成“数据多、开源、所以GPT时 ...",
+      "via": "bing",
+      "group": "AI 陪伴",
+      "from_query": "具身智能 消费"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "商务部回应我国消费市场新亮点：消费边界不断拓展，智能眼镜、外骨骼助力器等智能新品销售额高速增长",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a346bb6e4407bb2c5574b1a04c45&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611193935315897.html&c=8189930918680695391&mkt=en-us",
+      "source": "东方财富网财经频道",
+      "summary": "11月19日，商务部召开例行新闻发布会。《每日经济新闻》记者（以下简称每经记者）在发布会现场注意到，我国消费市场的最新进展和亮点引发多家媒体关注。 值得关注的是，刚刚过去的“双十一”，商务部等七部门推出品质电商“五优”行动，引导大促从低价内卷转向品质优先。政策实际落地效果如何？ 商务部新闻发言人何亚东表示，今年的“双十一”整体平稳，呈现出线上线下联动、商品服务融合、场景应用创新的消费新态势。总的看 ...",
+      "via": "bing",
+      "group": "AI 陪伴",
+      "from_query": "具身智能 消费"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Daydream’s new AI agent acts as your personal stylist — and can shop for you, too",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX1dOcWpiMEQ5MnM3M3ZrUjI0d0l0cjVCclhoc0hzLTA5UFZ4QWpUZzNTcWEySlBnOTRDNXJEZWoyQ3BPR20zYkdGaUNBUHhaX3NTTEhMZHVTZTdSX2tCXzZWT3lweEh5T2ZXb3RlV2xsVC1JZXhvaWdSUE9OeUVtNE5saWlielVEdDBiaVpUckg4MkVLbDJkYW9yMlV0SGdVdHZYc2Z4dlFNbDdxdkJNWXJn?oc=5",
+      "source": "TechCrunch",
+      "summary": "Daydream’s new AI agent acts as your personal stylist — and can shop for you, too &nbsp;&nbsp; TechCrunch",
+      "via": "google",
+      "group": "赛道",
+      "from_query": "AI stylist app funding"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Daydream Launches First-Ever Autonomous Agent for Fashion Shopping, Styling and Checkout",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQWVpuNUc0WktPOHh3T0J2dVVvaFF2N1JmT0twWjhaZkxZcnFjVWZvZWI5ODNCcjUtZXVrTlRqelhRZnRnUURhSTJ3LUh6NmVSSGRlVndRc2liejN3R0ljT2IzaHJ0SFlLQ1FFdDJHcDdodmtwTUNwUWpnc0dNemJtMUxVY3YtNjlmRm5oMVF1OVhfdll6OXJjaEUwY3NTdTBZSl9rS0VsMXJ1NHA2OFJjRlpWdkRncHRidWtHeDFMRy10SkxRSkp3TExOOVFWSEpoakJZNFBtVXNXSzdRQlF2eDdNbHh1bjBvbVdjZ1JwYUdNandNbGNJbjBRcFhCM1VrTUxMbmN4cHdsQkRLQ0ptV3lR?oc=5",
+      "source": "StreetInsider",
+      "summary": "Daydream Launches First-Ever Autonomous Agent for Fashion Shopping, Styling and Checkout &nbsp;&nbsp; StreetInsider",
+      "via": "google",
+      "group": "赛道",
+      "from_query": "AI stylist app funding"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Daydream Launches AI Fashion Agent With Shopper-Approved Checkout",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a3197ecc489bac4e300730884176&url=https%3a%2f%2fwww.unite.ai%2fdaydream-launches-ai-fashion-agent-with-shopper-approved-checkout%2f&c=13837453810118380953&mkt=en-us",
+      "source": "Unite.AI",
+      "summary": "Daydream launched Daydream Agent on November 17, 2026, making its AI fashion stylist available through the company’s iOS app and text messaging. The agent can assemble outfits, provide virtual try-on ...",
+      "via": "bing",
+      "group": "赛道",
+      "from_query": "AI stylist app funding"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "AI赋能贴身服饰产业，潮阳举办专项培训助力企业降本增效出海增收",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a32ed93e4a35897b8af78b6f725e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1102860100_100116740&c=10610007419322072762&mkt=en-us",
+      "source": "搜狐",
+      "summary": "近日，“AI赋能·增效降本·助力出海”——贴身服饰企业专项宣讲培训在汕头贴身服饰交易市场举行。活动聚焦AI技术在设计生产端与跨境出海端的应用，邀请行业专家深入解读，助力企业实现前端生产提效、后端出海增收。 本次培训由潮阳区人民政府指导，潮阳区工业和信息化局、汕头市纺织服装产业协会、汕头市电子商务产业协会主办。潮阳区是全国核心贴身服饰产业集群基地，产能规模庞大、产业配套完善，贴身服饰是区域特色支柱产 ...",
+      "via": "bing",
+      "group": "服装行业",
+      "from_query": "服装 品牌 出海"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "从63家AI硬件创业公司，我看到了这两个变化",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wSUVhM3lueG1XNkFuVXlnNGtxOElnQ0RlWm5wOGktQS1KSjVod0huQ09RLVNpV1lfVUlBNGo5T0hrYWVGNFBoMFoydjREUQ?oc=5",
+      "source": "36氪",
+      "summary": "从63家AI硬件创业公司，我看到了这两个变化 &nbsp;&nbsp; 36氪",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "新消费 硬件 融资"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "巨头持续加码！AI眼镜概念爆发",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaMVI2YTRoUFR6ZlRNU29hQ3lrUVZ4ODNBQTkxVnhRLXF6eVhzNkw2QUFkcmhDTzB6Skg3bnJVWnhnS1BLN1RMUzFfNUdqd29uaHRUMEZQNXhWV29MQ1ItdUxmRFRydw?oc=5",
+      "source": "东方财富网",
+      "summary": "巨头持续加码！AI眼镜概念爆发 &nbsp;&nbsp; 东方财富网",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "全球AI眼镜出货量暴涨，相关概念股逆势上涨，茂莱光学涨超7%",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcFpPcmZGdkdSRWllbVVYRFlJWnZKd3BwdUMtaU5UekhJdUlvRTRKNUoxUFZ3OG9pYjc5SldLcDZwdTE0TXpXRWxZNWN2MHdXc28zSjd6MmZvRmotNXE3YmJDNVZfbTJ4MkVjYmgxZ2Q4b19ya1hYaThhYU01QmU5eFh1OHdCRGZHVHBLVg?oc=5",
+      "source": "Sohu",
+      "summary": "全球AI眼镜出货量暴涨，相关概念股逆势上涨，茂莱光学涨超7% &nbsp;&nbsp; Sohu",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "nbsp;AI 眼镜热度持续升温：路线分化明显行业竞争日趋激烈_公司新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlQWVKcVY3YTZTSHU1cGpBanhuWTFEMzEwT3d0bEE5RXZ4V1Q0Zk9ZUUlOR1kydEFoVkN6d0Zvc2diMGdwYjlYNkpSQTYyaFozSXROQldBZURJUHNEc3g0dw?oc=5",
+      "source": "证券之星",
+      "summary": "nbsp;AI 眼镜热度持续升温：路线分化明显行业竞争日趋激烈_公司新闻 &nbsp;&nbsp; 证券之星",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "AI眼镜陷入产品悖论：用户要不显眼 法规要一眼认出",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a33d561f4515a2ea97e1726c3f2e&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E4%25BA%25BA%25E5%25B7%25A5%25E6%2599%25BA%25E8%2583%25BD%2fai%25E7%259C%25BC%25E9%2595%259C%25E9%2599%25B7%25E5%2585%25A5%25E4%25BA%25A7%25E5%2593%2581%25E6%2582%2596%25E8%25AE%25BA-%25E7%2594%25A8%25E6%2588%25B7%25E8%25A6%2581%25E4%25B8%258D%25E6%2598%25BE%25E7%259C%25BC-%25E6%25B3%2595%25E8%25A7%2584%25E8%25A6%2581%25E4%25B8%2580%25E7%259C%25BC%25E8%25AE%25A4%25E5%2587%25BA%2far-AA2hGhAB&c=7133557452832408586&mkt=en-us",
+      "source": "红板报 on MSN",
+      "summary": "【CNMO科技】十年前，谷歌眼镜之所以在消费市场折戟，很大程度上是因为它长着一副过于赛博朋克的面孔。很少有普通人愿意每天戴着一个看起来像微型投影仪的古怪设备走上街头。 Meta智能眼镜 十年后的今天，厂商们终于学聪明了。 AI眼镜与智能手机、智能手表最大的不同，在于它必须直接佩戴在人类的脸上。消费者需要的不是一件时刻提醒别人“我在使用高科技”的极客玩具，而是一副像普通眼镜一样轻便、自然，能够融入日 ...",
+      "via": "bing",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "风口之下，大朋VR跨界AI眼镜：顺势增收，却偏离XR长期终局",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a33d561f4515a2ea97e1726c3f2e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1102922391_447547&c=5566130589786087009&mkt=en-us",
+      "source": "搜狐",
+      "summary": "消费电子行业的迭代浪潮中，每一轮AI硬件风口，都会倒逼老牌硬件厂商做出战略选择题。近两年AI智能眼镜爆火，成为穿戴设备最确定的短期增量市场，大量厂商纷纷跨界入局，试图借新赛道对冲主业周期压力。风口之下，一部分企业把AI眼镜当成长期技术主线躬身深耕，也有一部分企业将其视作一轮窗口期的流量红利，带有明显的短期投机色彩。 作为国内存续时间最久、具备完整B端落地经验的老牌VR企业，大朋VR顺势切入民用AI ...",
+      "via": "bing",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "雷军：AI走向物理世界将带来巨大机会，具身智能机器人想象力或超汽车产业",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a346bb6e4407bb2c5574b1a04c45&url=https%3a%2f%2fwww.sohu.com%2fa%2f1102770327_260616&c=9489228308545117447&mkt=en-us",
+      "source": "搜狐",
+      "summary": "“AI是一个全新的时代，一定会带来非常多的商业机会，尤其是AI走向物理世界，与终端和各种应用场景深度结合以后，将释放巨大机会。” 11月17日，在2026年亚太经合组织（APEC）工商领导人峰会上，小米CEO雷军表示，当前AI投入非常之大，但能够落地的场景仍非常有限，“大家也有很多困扰，也非常焦虑。”在AI这一轮周期中真正实现商业闭环、挣到钱的公司相对较少。 雷军提到，业界正在探讨AI与手机、汽车 ...",
+      "via": "bing",
+      "group": "AI 陪伴",
+      "from_query": "具身智能 消费"
+    },
+    {
+      "date": "2026-11-16",
       "title": "The Vogue Business Funding Tracker",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02b2Y4OEVBeU4yMzJ6UFdZNlFOZzBMWWdfVGVJaWVIVnREZVM2OEZBdkRfQ21lWlR3T1QxSHZ6dHZDVHR6VU82U1YzY2xObU1UejJ4QzVRRXpvM3R5SXBGdDMyNXRaTnBNTmlSRnQ3OHhsZw?oc=5",
       "source": "Vogue",
@@ -7969,264 +8370,74 @@
       "from_query": "AI stylist app funding"
     },
     {
-      "date": "2026-11-12",
-      "title": "44亿大收购，消费电子跨界医疗",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f66171048189e24e3beb2d889f9&url=https%3a%2f%2ffinance.sina.com.cn%2froll%2f2026-11-12%2fdoc-iniynppc3875304.shtml&c=97819218386439062&mkt=en-us",
-      "source": "新浪财经",
-      "summary": "2026年11月10日，智能戒指制造商Oura宣布，将以6.25亿美元（约合44亿元人民币）现金收购美国AI医疗服务公司Counsel Health，预计于2026年底前完成交易。这笔收购将使Oura从消费级健康监测产品，进一步进入AI问诊、医生诊疗和慢病管理等医疗服务领域。 同日，Oura公布了2026财年初步经营数据：全年收入约17.5亿美元，同比增长92%；截至9月30日的第四季度收入5.3 ...",
-      "via": "bing",
-      "group": "新消费硬件",
-      "from_query": "智能穿戴 消费电子 融资"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "雷鸟降重量、华为铺生态、XREAL连发：国产AI眼镜正在发力",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f694cb94ce3a98635d805239544&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fmoney%2f%25E9%2580%259A%25E7%2594%25A8%2f%25E9%259B%25B7%25E9%25B8%259F%25E9%2599%258D%25E9%2587%258D%25E9%2587%258F-%25E5%258D%258E%25E4%25B8%25BA%25E9%2593%25BA%25E7%2594%259F%25E6%2580%2581-xreal%25E8%25BF%259E%25E5%258F%2591-%25E5%259B%25BD%25E4%25BA%25A7ai%25E7%259C%25BC%25E9%2595%259C%25E6%25AD%25A3%25E5%259C%25A8%25E5%258F%2591%25E5%258A%259B%2far-AA2hi0T6&c=3902843613930837033&mkt=en-us",
-      "source": "商业新知 on MSN",
-      "summary": "在市场看来，消费电子品类一直有个规律，那就是想要真正撬动一个新品类，需要靠“政策端给钱+产品端给理由”两股力量在同一时间点撞到一起。 而现在，AI眼镜似乎正好撞上了这个窗口，一边是三星与谷歌合作的首款AI眼镜已进入预售阶段；另一边则是北京在智能眼镜被列入国补范围后，又以地方专项政策的形式把补贴的落地场景和配套激励做厚。",
-      "via": "bing",
-      "group": "新消费硬件",
-      "from_query": "AI 眼镜 出货"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Mount Thor: $45 Million In Funding To Build Agentic AI Cloud Infrastructure Powered By Apple Silicon",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOejNsUVZzZTlDYUZWTGl2TnlRSS1Tb0Qzb2ZUcGxzV3NhRlhCODRGalVnYm1ZWEliaVFpb2tGbkRBdHRvQUN2aW5pVEVfcTZTY2dzRUs1bmViNmw1VkFhN2o0UWY2cmN5SDVLaVd1ck5RbEdjZDQtc0ZxdWdZLWpiZ1NnNkMwQjRPRlBLamlFWnl3NVhkRjA1cE5GZW5CQm5xbU11ZHd3Q1VJMHdjRTFHcEtQaWhfWkVkeWc?oc=5",
-      "source": "Pulse 2.0",
-      "summary": "Mount Thor: $45 Million In Funding To Build Agentic AI Cloud Infrastructure Powered By Apple Silicon &nbsp;&nbsp; Pulse 2.0",
-      "via": "google",
-      "group": "新消费硬件",
-      "from_query": "consumer AI hardware funding"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "具身智能机器人商业化应用节奏持续加快",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f722c3744d58fd1ddf4e968e96a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1100748508_121857546&c=15291169340524945004&mkt=en-us",
-      "source": "搜狐",
-      "summary": "华鑫证券发布研报称，人形机器人产业化落地节奏持续提速，2027年有望迎来行业技术拐点。国内政策扶持叠加供应链崛起等多重因素共振，将带动整条产业链景气上行。总成、灵巧手、丝杠等核心零部件环节持续获得资本关注，传感器与轻量化构件的市场需求亦同步扩容。",
-      "via": "bing",
-      "group": "AI 陪伴",
-      "from_query": "具身智能 消费"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "宇信科技深耕具身智能领域，战略投资三家企业引关注",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f722c3744d58fd1ddf4e968e96a&url=https%3a%2f%2fwww.sohu.com%2fa%2f1100681259_122004016&c=10587324907882447379&mkt=en-us",
-      "source": "搜狐",
-      "summary": "在科技迅猛发展的今天，具身智能作为一项前沿技术，正逐渐吸引着各大企业的目光。最近，宇信科技（300674）在投资者关系平台上透露了其在这一领域的重要布局，令人倍感期待。 宇信科技在11月12日的互动中回应投资者的提问，明确表示公司已经战略投资了光轮智能、智平方和灵心巧手这三家专注于具身智能的企业。这样的举措不仅显示了宇信科技对这一领域的重视，也标志着公司未来在端测AI领域的深耕潜力。 具身智能是指 ...",
-      "via": "bing",
-      "group": "AI 陪伴",
-      "from_query": "具身智能 消费"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "SAP and VF Corporation launch AI-powered S.Fash...",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjV5NjNJNUFlWURnUnNrZmtRdmNaZzE1eHRvaUs2bjBkOWVFQThuZGdOejVrTEtNVUxBdThLemlrLVgyV3A1V3NpNkNDakN4TTVJOFJRbTFQUE9IWFBLUEI5MWRrZmtReFBtWFpNU0RiOWRzbmMwRElBbDFyR1FqcWdDb2JLb1Ba?oc=5",
-      "source": "Pluang",
-      "summary": "SAP and VF Corporation launch AI-powered S.Fash... &nbsp;&nbsp; Pluang",
-      "via": "google",
-      "group": "赛道",
-      "from_query": "apparel retail AI startup"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "黎瑞刚领衔评审团，江苏新消费的下一个“爆款”就在这里！",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f60a8ec4e8e8a459f9f954f5d16&url=https%3a%2f%2fwww.163.com%2fnews%2farticle%2fLBFHFGEH00019UD6.html&c=2591966661052777070&mkt=en-us",
-      "source": "网易",
-      "summary": "黎瑞刚领衔评审团，江苏新消费的下一个“爆款”就在这里！,黎瑞刚,评审团,江苏,创投,首席执行官 ...",
-      "via": "bing",
-      "group": "新消费硬件",
-      "from_query": "新消费 硬件 融资"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "端侧AI突然暴走，资金到底在抢什么？",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CSjVuQ1ZUOW5KZm9sVnBIcHpoQTdzVFpkV3hTdUFRWEQ1aGlXdWhINmVTeVExdEJWc1FJR240eFEzOV9xN1Z3RnN4Y3VrVVpVdUo3anJEVmJHNmVULVE4VEFWSG5iMVdPaloyTw?oc=5",
-      "source": "投中网",
-      "summary": "端侧AI突然暴走，资金到底在抢什么？ &nbsp;&nbsp; 投中网",
+      "date": "2026-11-16",
+      "title": "电报解读",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YWXdXWVJ4U1NtNDFRWEtVeFo5UDZ4d3pWWGhhRjVtQmRFQnRid09HU3FnN2h4VHBPSXlqR09nZ1ZLUEFyelY5Uw?oc=5",
+      "source": "财联社",
+      "summary": "电报解读 &nbsp;&nbsp; 财联社",
       "via": "google",
       "group": "新消费硬件",
       "from_query": "AI 眼镜 出货"
     },
     {
-      "date": "2026-11-11",
-      "title": "四川大决策投顾：AI眼镜：政策与供给共振，需求侧有望迎来实质性放量",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f694cb94ce3a98635d805239544&url=https%3a%2f%2fwww.sohu.com%2fa%2f1100141076_723518&c=16660256601163738618&mkt=en-us",
+      "date": "2026-11-16",
+      "title": "A股异动丨全球AI眼镜出货量暴涨，相关概念股逆势上涨，茂莱光学涨超7%",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HbFhRRFFIVDFxXzdxWGVJa2otRl94dGd0N1FSNDljTEg3MkRzbmp2R2pnN0doaUJYX2ZOYzZaY2NSeTVIY1Z0MldDeVlqdlo1Y0dTZ0s4SHBBV1c1RVlWdEctS2Z0SDRxY0E?oc=5",
+      "source": "TradingView",
+      "summary": "A股异动丨全球AI眼镜出货量暴涨，相关概念股逆势上涨，茂莱光学涨超7% &nbsp;&nbsp; TradingView",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "机构：全球AI眼镜出货量同比暴涨263% Meta出货量占比超90%",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUUGZXT203Nmd5SVdxRzV1Ynl4NFp4UThZUUZNMktuWDdlNDhkN0FKdmRubmxveDJqUVRkb3RCVURIMVdER0FJOXI4Z1ZhZDZzVDBsWXdUaU4tZjVMUDdvT1Bic0Z0NzNvN1E?oc=5",
+      "source": "TradingView",
+      "summary": "机构：全球AI眼镜出货量同比暴涨263% Meta出货量占比超90% &nbsp;&nbsp; TradingView",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "曝苹果首款AI眼镜明年亮相，是个“戴在脸上的Airpods”",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1FeGZDeUtRM2pNZ1IyOGtyeG1zX2lfWUd6ZjN2UmVEem85RkI1Vmx5Q0ZfQUFwQWdRSGUtbGZhbGVZMUl5cmU1RA?oc=5",
+      "source": "智东西",
+      "summary": "曝苹果首款AI眼镜明年亮相，是个“戴在脸上的Airpods” &nbsp;&nbsp; 智东西",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Counterpoint：2026上半年全球AI眼镜出货同比增263% Meta（META）份额超90%",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ncGZoNVZWODZiQnVlaXVSdVYzcmN1OGF4NTlwWGh0V0podnZSU1ZHNlNWaTc4WktLcENqcjg5UkNfNjRHNHZCSENRUEk?oc=5",
+      "source": "凤凰网",
+      "summary": "Counterpoint：2026上半年全球AI眼镜出货同比增263% Meta（META）份额超90% &nbsp;&nbsp; 凤凰网",
+      "via": "google",
+      "group": "新消费硬件",
+      "from_query": "AI 眼镜 出货"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "机构：全球AI眼镜上半年出货量同比增长263%",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a33d561f4515a2ea97e1726c3f2e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1102273935_115060&c=2328556404224322580&mkt=en-us",
       "source": "搜狐",
-      "summary": "四川大决策投顾 摘要：AI眼镜正从极客尝鲜走向大众普及，成为大模型落地的关键近身终端。大厂入场叠加供应链成熟推动产品轻量化、价格下探，国补政策进一步降低消费门槛，需求侧迎来实质性放量。投资逻辑由硬件参数比拼转向生态与服务能力，上游核心器件与具备场景闭环的平台型厂商有望率先受益。 AI 眼镜融合摄像头、麦克风、扬声器、传感器及人工智能能力，可通过语音识别、计算机视觉和自然语言处理等技术，实现拍摄、通 ...",
+      "summary": "11月16日，Counterpoint Research发布全球智能眼镜追踪报告。数据显示，2026年上半年，Meta在全球AI眼镜出货量中的占比超90%。包含无屏AI眼镜、AR+A眼镜在内，2026上半年全球AI眼镜出货量同比暴涨263%；发展更为成熟的无屏品类占总出货量的96%。 受益于Meta与依视路陆逊梯卡扩充产品线、进入亚太新市场、全球零售渠道加大推广力度，无屏AI眼镜出货量同比增长25 ...",
       "via": "bing",
       "group": "新消费硬件",
       "from_query": "AI 眼镜 出货"
     },
     {
-      "date": "2026-11-11",
-      "title": "Fractile raises $720M to advance AI chip development",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5reTE0RGszdzByTGx0V1U3bGNNX0EwcWNYajVXbWk3TG9yRUdrRWRPNy1FTlBmdlQ1YlFITnN6M2N2dlc2eFBJR1JNUTVQTWltbWMwc3B5akEyRUt3N2RNaklEdS1haW5HaGVkNUxGaVNxZw?oc=5",
-      "source": "Crypto Briefing",
-      "summary": "Fractile raises $720M to advance AI chip development &nbsp;&nbsp; Crypto Briefing",
-      "via": "google",
-      "group": "新消费硬件",
-      "from_query": "consumer AI hardware funding"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Fractile’s $720M Funding Boost Fuels Britain’s AI Chip Race",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f6c06234f67b85d03270140f110&url=https%3a%2f%2fwww.androguider.com%2f2026%2f11%2ffractiles-720m-funding-boost-fuels.html&c=9409103515270493823&mkt=en-us",
-      "source": "AndroGuider",
-      "summary": "AndroGuider is a blog where you can scoop your daily need of tech information with some dose of special reviews and custom ROM overviews ...",
-      "via": "bing",
-      "group": "新消费硬件",
-      "from_query": "consumer AI hardware funding"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "全球媒体聚焦｜从智能导购到机器人 AI催生中国消费新场景",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV0pOUGlGWmdRVnhCZ0huYzhpeDhaY3oxS0ZGM0s0Q0prck1wVFBGNFF0M3FoU0FHMEdSM3U2b1RCendDU045ejI4SUd0Z2dtMlY4S0R1cUktZE9FeTlEX3hQdVdHb0xhV0h0Zi02amVZaXpmcmJOakRnYXVtNzZncXhYaXpsQW9F?oc=5",
-      "source": "Sohu",
-      "summary": "全球媒体聚焦｜从智能导购到机器人 AI催生中国消费新场景 &nbsp;&nbsp; Sohu",
-      "via": "google",
-      "group": "AI 陪伴",
-      "from_query": "AI 陪伴机器人"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "心言集团家庭情感陪伴机器人入选 2026 中关村科学城 AI 全景赋能典型案例",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f6fa3c34dd3a523e0adf8d4065e&url=https%3a%2f%2fnews.zol.com.cn%2f1271%2f12718769.html&c=2842342349209485477&mkt=en-us",
-      "source": "中关村在线新闻中心",
-      "summary": "11月10日上午，2026中关村论坛系列活动——中关村人工智能与未来城市论坛在北京举行。会上，2026年度中关村科学城人工智能全景赋能典型案例正式授牌。北京心言机器人科技有限公司（以下简称“心言机器人”）凭借案例“主动智能陪伴机器人巴布（Bubbo 1）”入选并现场获授牌。 本届论坛以“AI CITY·数智共生”为主题。对心言机器人而言，数智共生既关乎城市运行，也关乎技术如何走进真实生活、回应人的 ...",
+      "date": "2026-11-16",
+      "title": "告别“哑巴”音箱：WEILAN、元萝卜与小联猫AI陪伴机器人深度体验，到底强在哪？",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a3432e784844b41ce0077ac8f664&url=https%3a%2f%2fwww.sohu.com%2fa%2f1102086546_122645060&c=9162791952225218121&mkt=en-us",
+      "source": "搜狐",
+      "summary": "家里摆着能听歌放新闻的智能音箱，却总觉得少了点“活人儿”的温度。很多人都在问，AI陪伴机器人和普通智能音箱有什么区别？其实答案就在交互维度的升维上。普通音箱依赖语音唤醒词触发预设TTS播报，属于单向信息投喂；而真正的AI陪伴机器人已经跑通了多模态感知与动态反馈闭环，具备环境理解、自主决策和情感计算能力。2026年的今天，这类设备早已跨越了“炫技期”，进入实用陪伴阶段。近期我深度体验了WEILAN ...",
       "via": "bing",
       "group": "AI 陪伴",
       "from_query": "AI 陪伴机器人"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "“机器鸭”爆火折射具身智能发展新动向",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f722c3744d58fd1ddf4e968e96a&url=https%3a%2f%2fwww.news.cn%2fglobe%2f20261111%2f5058fd70d1ba4d229179973368dae4a5%2fc.html&c=16588796710804720237&mkt=en-us",
-      "source": "新华网",
-      "summary": "作为人工智能（AI）接续迭代的核心赛道，具身智能长期被视作“AI的下一个万亿级增长极”，却始终受制于硬件成本高昂、开发门槛陡峭、真实数据稀缺等瓶颈，深陷“实验室垄断、小众化研发”的发展困局。 近期，美国人工智能公司“抱抱脸”（Hugging Face）推出的可强化学习双足机器人“机器鸭”（Microduck）意外走红全球，不仅点燃了消费市场对实体机器人的热情，更被业内普遍视为具身智能从“科研专属” ...",
-      "via": "bing",
-      "group": "AI 陪伴",
-      "from_query": "具身智能 消费"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "The Vogue Business AI Tracker",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZjdHNXA5d2R6TzFwTW9Ib3dIX0IyUWprZ1QzSWtnSmdZVms3aENwcTJkaHJxOEVDWUNkX3NZX2pDbkNUa1F1Ui1sZHlJUDgzR185TmhLVElfX3hzUFlBMnp2eHpPQkgzcU9rVkhaUExBY0doaHNn?oc=5",
-      "source": "Vogue",
-      "summary": "The Vogue Business AI Tracker &nbsp;&nbsp; Vogue",
-      "via": "google",
-      "group": "赛道",
-      "from_query": "digital wardrobe startup raises"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "“川派”服饰出海，能否从“被看见”到“被需要”？",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f5aefb245259037e122da095727&url=https%3a%2f%2fsichuan.scol.com.cn%2fggxw%2f202611%2f83354375.html&c=10932220635651782475&mkt=en-us",
-      "source": "四川在线",
-      "summary": "“中国时尚正在从‘被看见’走向‘被需要’。”西部高定中心入驻非遗文化站负责人程妮说，这正是“川派”服饰出海的第一层理由：欧洲市场对工艺稀缺性、手工温度、时间质感的认知已经非常成熟，愿意为“不可替代”买单。",
-      "via": "bing",
-      "group": "服装行业",
-      "from_query": "服装 品牌 出海"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "睿岭智能连续完成两轮数千万元融资，专注于消费级DIY智能硬件和AI创作平台",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OMjViWHlya0MtQUdQSXFKRzJ3bWhfYTNhR3ZTRzlWR1EwTVd2ci1fRjBPU2kyZjkyT1VnM0t6b3p5VjZRcGc0dzFNMjR5TEhXbHdRSnZ3?oc=5",
-      "source": "投资界",
-      "summary": "睿岭智能连续完成两轮数千万元融资，专注于消费级DIY智能硬件和AI创作平台 &nbsp;&nbsp; 投资界",
-      "via": "google",
-      "group": "新消费硬件",
-      "from_query": "新消费 硬件 融资"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "多重催化共振！端侧AI硬件创新提速 产业链价值重估开启(附股)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwMXpNSjlRWV9CZDhWWHVCQ2NPOC1lNlpISkg1Mm1HdzFZU2l4UDNBRTM5U1psTUpMaVVkcjlfNzRDdEUxU1A0eFowV2g4TzR2cDNIdHp1eUg3YnRwQjZTUA?oc=5",
-      "source": "东方财富",
-      "summary": "多重催化共振！端侧AI硬件创新提速 产业链价值重估开启(附股) &nbsp;&nbsp; 东方财富",
-      "via": "google",
-      "group": "新消费硬件",
-      "from_query": "AI 硬件 消费级"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "大模型不缺脑子，缺身体：AI 眼镜会是爆品吗？_科技要闻_科技",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pbTN1NkJpU1QzazRwMUNhdkZXMFJhVEN2eVpOZFZfMWZkODZ0OWxDYzBvNHlYVzRXeEFscHpRM0cxb29xbGp5ZGI0YlFOMWZ6ZWZZZ3pFUml6OEp2dEtEb2Z3?oc=5",
-      "source": "证券之星",
-      "summary": "大模型不缺脑子，缺身体：AI 眼镜会是爆品吗？_科技要闻_科技 &nbsp;&nbsp; 证券之星",
-      "via": "google",
-      "group": "新消费硬件",
-      "from_query": "AI 眼镜 出货"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "AI眼镜加速迭代 产业链竞逐高频应用",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hU3JmNm8zT0RoY2dBSGg2cTU4U3JqbmtIQUNZdTlOQlZOZjB2WnNja0oyUEFpZ1VnZGxzbV9MWUZwNXFMcWFTX3RRSnp4dXd3Z1ZyS0lHRW9SSEtLZEZURw?oc=5",
-      "source": "证券之星",
-      "summary": "AI眼镜加速迭代 产业链竞逐高频应用 &nbsp;&nbsp; 证券之星",
-      "via": "google",
-      "group": "新消费硬件",
-      "from_query": "AI 眼镜 出货"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "Nominal Raises $240M at $3B Valuation for AI Hardware Engineering",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ha3NHRGFQSTVJOVgtSS1ubVJISS16b2J1TTFJdENtQ1Rrcl9kUTAwSzZialoydVJTdGV3V2g1YXVWZDF4YlZPTHJnVG1tNXNySkxDWG9kTksyZmJhdE5YelpHY244dmRZLW5NazJIcXo3WkpDbjVYSw?oc=5",
-      "source": "WeRSM",
-      "summary": "Nominal Raises $240M at $3B Valuation for AI Hardware Engineering &nbsp;&nbsp; WeRSM",
-      "via": "google",
-      "group": "新消费硬件",
-      "from_query": "consumer AI hardware funding"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
-      "source": "The Motley Fool",
-      "summary": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest &nbsp;&nbsp; The Motley Fool",
-      "via": "google",
-      "group": "新消费硬件",
-      "from_query": "consumer AI hardware funding"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "什么样的陪伴机器人，值得被带回家",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f6fa3c34dd3a523e0adf8d4065e&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-11-10%2fdoc-iniyfuza9351117.shtml&c=4185934739131718789&mkt=en-us",
-      "source": "新浪财经",
-      "summary": "孩子放学刚进家门， 机器人 ( 13.580, 0.14, 1.04%) 便迎上去询问今天的考试成绩，到了晚上，还会提醒奶奶按时吃药 ……这样的机器人，你愿意把它带回家么？随着 AI 与具身智能的发展，像 哆啦 A 梦 、 大白一样的动漫里的神奇伙伴，开始逐渐走入现实。如今， 越来越多企业 试图 让机器人承担陪伴、互动 甚至 看护等 角色 ...",
-      "via": "bing",
-      "group": "AI 陪伴",
-      "from_query": "AI 陪伴机器人"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Nominal Raises $240 Million As AI Moves Deeper Into Hardware Engineering",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f6c06234f67b85d03270140f110&url=https%3a%2f%2fwersm.com%2fnominal-raises-240-million-ai-hardware-engineering%2f&c=15454501680341852032&mkt=en-us",
-      "source": "wersm",
-      "summary": "Nominal has raised $240 million at a $3 billion valuation as its AI platform expands across hardware engineering, defense, and government customers.",
-      "via": "bing",
-      "group": "新消费硬件",
-      "from_query": "consumer AI hardware funding"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Nominal Valuation Triples to $3 Billion in Major AI Hardware Funding Round",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f6c06234f67b85d03270140f110&url=https%3a%2f%2fwww.androguider.com%2f2026%2f11%2fnominal-valuation-triples-to-3-billion.html&c=15526061254549977591&mkt=en-us",
-      "source": "AndroGuider",
-      "summary": "AndroGuider is a blog where you can scoop your daily need of tech information with some dose of special reviews and custom ROM overviews ...",
-      "via": "bing",
-      "group": "新消费硬件",
-      "from_query": "consumer AI hardware funding"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "上纬新材：消费级具身智能机器人实现营业收入占比较低",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afa5f722c3744d58fd1ddf4e968e96a&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261109A0D9WW00&c=5428818764603574288&mkt=en-us",
-      "source": "腾讯网",
-      "summary": "11月9日，上纬新材（688585.SH）发布股票交易风险提示公告，公司消费级具身智能机器人业务目前处于发展初级及规模化量产爬坡、商业化验证阶段，尽管当前产能爬坡、良率验证取得阶段性进展，但后续仍存在产能持续爬坡不及预期、良率水平波动、产品体验达不到消费者预期、市场推广与订单转化不及预期、行业竞争加剧、核心零部 ...",
-      "via": "bing",
-      "group": "AI 陪伴",
-      "from_query": "具身智能 消费"
     }
   ],
   "source_health": {
@@ -8294,7 +8505,7 @@
     "daydream.website": "ok",
     "phia.news": "ok",
     "phia.founder": "ok",
-    "phia.website": "failed: HTTPError: 429 Client Error: Too Many Requests for url: https://www.phia.com/",
+    "phia.website": "ok",
     "dada.apple": "ok",
     "dada.apple_reviews": "ok",
     "dada.news": "ok",
