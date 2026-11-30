@@ -1,82 +1,49 @@
 {
-  "week": "2026-W48",
+  "week": "2026-W49",
   "first_run": false,
-  "compared_with": "2026-W47",
+  "compared_with": "2026-W48",
   "changes": [
     {
-      "competitor": "Stitch Fix",
+      "competitor": "Alta",
       "type": "new_version",
       "store": "apple",
-      "detail": "11.30.0 → 11.31.1",
-      "released_at": "2026-11-17",
-      "release_notes": "Recent updates in the Stitch Fix app:\n\n• Bug fixes & improvements. Updates make your experience even more seamless.\n\nWhat do you think of the Stitch Fix app? If you like us, please write a review in the App Store! Problems or suggestions? Please email hello@stitchfix.com."
+      "detail": "2.2.11 → 2.2.13",
+      "released_at": "2026-11-23",
+      "release_notes": "New features every week! Discover the explore page, Home Screen widget, event and trip planning, and so much more. Improved styling algorithm and more realistic avatars."
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "46 Public Companies Founded by Women",
-      "date": "2026-11-20",
-      "source": "The Story Exchange",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wckJJNGZkSmNuTTJ5b2VMbkdYVjE1VlN5aC1QTmZLQXdOVkFra3pGVEhESzZJUXVTZGRwMnAxY1V2ZFl4NjN4aWNReUFJQUNPRkFKVmg0LVdfMUUzS1hjWk9sTzBGT0otQ1B2S2FERVQ?oc=5",
-      "summary": "46 Public Companies Founded by Women &nbsp;&nbsp; The Story Exchange"
+      "detail": "UBS Remains a Hold on Stitch Fix (SFIX)",
+      "date": "2026-11-28",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWjducnF1TzlQbHljdU56TkRJWktZZjRHUnEwNWVqZkVoN0JRWm9vTGJBbnd0M254WEh2ZXczMmJkRlhKMndQanMzM3Q5ZTBRLUk0a3IxTDJJaGVmeW9oMTE5bTRRZjNBeUVKcUlMcFZOaHFSbmQwQ1lwWldqSHBaaHVubkFIbzZodzZmLTZHbTc0ajlBejFOSEZyUlA5VzVxc203T2djN0J6c2RVaWZ4UXJtS2dGNEt3Qm9GVC0wSQ?oc=5",
+      "summary": "UBS Remains a Hold on Stitch Fix (SFIX) &nbsp;&nbsp; The Globe and Mail"
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "Stitch Fix Announces Date for First Quarter 2027 Financial Results and Conference Call",
-      "date": "2026-11-19",
-      "source": "FT Markets",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a1a325634d00abd816d8c029501c&url=https%3a%2f%2fmarkets.ft.com%2fdata%2fannounce%2fdetail%3fdockey%3d600-202611191605BIZWIRE_USPRX____20261119_BW287103-1&c=733019407015742231&mkt=en-us",
-      "summary": "A live webcast of the call will be accessible on the investor relations section of the Stitch Fix website at To access the call by phone, please register at this registration link. Upon registration, ..."
+      "detail": "Stitch Fix Q1 2027 Earnings Date and Estimates",
+      "date": "2026-11-27",
+      "source": "MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSjNTUURfeDI1LUY0a3dqaHdJYXpXWHNmQWNxR1JIWE5sc25EZmVCZFNzUy1odVRZc0NEQUY1cWdXRmlzN2lNN3lmaWhWdDY3cmduY3RfVGlPNTdZTkg1S2NybEk3cnljakdvN2JYSXQwYTBHSkRYVUNuOEZQbjhEQUln?oc=5",
+      "summary": "Stitch Fix Q1 2027 Earnings Date and Estimates &nbsp;&nbsp; MarketBeat"
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "What Does Stitch Fix (NASDAQ:SFIX) Latest Performance Reveal?",
-      "date": "2026-11-17",
-      "source": "Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWFGN0YzTlNhMTNNNUxJYjM5amp1VjlHU1ZUY3Nta0t2TkxxNnd3Ym90c1VQVUJydWdHZHdycUNwM2NpVmphWEFxSi1IcnN6VUZ2dGxhV0YwNllWODRIY3o3YmZwaEMzMjZVRmJmdTZvbzREdXpJQUJwbFI3NVdSMFdJeEdCYTMxcU1xMGNQeWtORldOQVl1N1NrZVZWVDBnZ2Nn?oc=5",
-      "summary": "What Does Stitch Fix (NASDAQ:SFIX) Latest Performance Reveal? &nbsp;&nbsp; Kalkine Media"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Stitch Fix and Flag & Anthem Take the Guesswork Out of Holiday Gifting for Men with Picks from Eli Manning",
-      "date": "2026-11-18",
-      "source": "官方发布",
-      "url": "https://newsroom.stitchfix.com/blog/stitch-fix-and-flag-anthem-take-the-guesswork-out-of-holiday-gifting-for-men-with-picks-from-eli-manning/",
-      "summary": "When asked what they want for the holidays, men’s top responses are notoriously vague: “I don’t need anything” (40%), “I don’t know” (36%) and “Don’t buy me anything at all” (33%).&#160; That can leave shoppers feeling stuck. Nearly half of consumers (49%) say adult men are the hardest people to sho"
-    },
-    {
-      "competitor": "Essembl",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "1.0.2 → 1.0.3",
-      "released_at": "2026-11-18",
-      "release_notes": "See your outfits on you, and a faster, smoother Essembl.\n\n• See it on you: add one photo and every outfit shows on you. Your daily outfits on Today, any board in the Studio with Try it on, and each try-on as a photo or cut out.\n• Faster: your wardrobe, outfits and Today show straight away, even right after you open the app.\n• Smoother sheets: every pop-up looks and moves the same, and scrolling inside one no longer drags it around.\n• Clearer when offline: if Essembl can't be reached you'll see it, and everything reloads by itself once it's back.\n• Ready for iOS 27 and iPhone Duo: the app fills the bigger screen when unfolded.\n• More accurate city names for your weather.\n\nPlus lots of fixes and polish."
-    },
-    {
-      "competitor": "Whering",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "3.4.294 → 3.4.295",
-      "released_at": "2026-11-17",
-      "release_notes": "What to wear? Already sorted.\nPlanner now suggests outfits based on your wardrobe and the weather, so getting dressed feels easier. You can also plan ahead for trips, weekends and events by changing your location."
-    },
-    {
-      "competitor": "Whering",
-      "type": "new_version",
-      "store": "google_play",
-      "detail": "3.4.294 → 3.4.295",
-      "released_at": "Nov 16, 2026",
-      "release_notes": ""
+      "detail": "Stitch Fix Broadens AI's Role in Its Personalized Shopping Strategy",
+      "date": "2026-11-24",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHd0cENBSm8ySmlObFp5YnoxekN2OTRUTENBenVqQUd4bjF4VnNGcmdSS2xMSGlDVDQ1OHNpTFVjMkRpMDBYS0tVd2pXRWhadm9pMkRZczVfLURIY2w3V3VUSVVuR016OWg0R2pnWlo5cUhPNmEyTVNMTTR6OGp6UHpBR3AtY0JZYlhHbXZwc0Z3c3MtZThz?oc=5",
+      "summary": "Stitch Fix Broadens AI's Role in Its Personalized Shopping Strategy &nbsp;&nbsp; Yahoo Finance"
     },
     {
       "competitor": "Acloset",
       "type": "new_version",
       "store": "apple",
-      "detail": "6.44.2 → 6.46.0",
-      "released_at": "2026-11-20",
+      "detail": "6.46.0 → 6.46.1",
+      "released_at": "2026-11-24",
       "release_notes": "- New Purchase Decision Report: upload a photo of an item you're considering and see if it's worth buying based on your closet\n- Check similar items you already own, pieces that pair well, what to consider before buying, and outfits for any weather in one report\n- Jump to your purchase history faster when importing from stores, with a sign-in prompt first when one is needed\n- Bug fixes and improvements"
     },
     {
@@ -89,214 +56,67 @@
       "competitor": "Indyx",
       "type": "new_version",
       "store": "apple",
-      "detail": "9.8.7 → 9.8.8",
-      "released_at": "2026-11-22",
+      "detail": "9.8.8 → 9.8.9",
+      "released_at": "2026-11-24",
       "release_notes": "Your closet, built from your receipts\n\nThe email scanner is now available to everyone. Connect your email and Indyx digs through your receipts, finds your clothes, shoes, and accessories, and builds your closet for you.\n\nEvery item arrives with a clean product photo and the details already filled in. Want an even more polished look? Use Enhance to turn any item into a picture-perfect flat-lay.\n\nNo more snapping photos of every piece or typing in what you bought. Securely scan your inbox, then head to the Review tab to approve your items and they’re in your wardrobe!"
     },
     {
-      "competitor": "Indyx",
-      "type": "news",
-      "detail": "COLUMN: Fashion at your fingertips: closet styling apps ranked",
-      "date": "2026-11-18",
-      "source": "Daily Nebraskan",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a22295a94971a2e0a5dd2d349776&url=https%3a%2f%2fwww.dailynebraskan.com%2fculture%2fcolumn-fashion-at-your-fingertips-closet-styling-apps-ranked%2farticle_672a73af-d630-47c4-a2e3-48547f594df3.html&c=15010693346113890000&mkt=en-us",
-      "summary": "If you’re wondering what to wear, look no further than fashion apps INDYX, Whering and Combyne, ranked and reviewed by columnist ."
-    },
-    {
       "competitor": "Save Your Wardrobe",
       "type": "new_version",
       "store": "apple",
-      "detail": "3.1.0 → 3.1.2",
-      "released_at": "2026-11-20",
+      "detail": "3.1.2 → 3.1.3",
+      "released_at": "2026-11-23",
       "release_notes": "A fresh new look with an updated Liquid Glass design, improved navigation and performance enhancements for a smoother, more seamless experience."
     },
     {
-      "competitor": "Save Your Wardrobe",
-      "type": "website_change",
-      "detail": "页面内容有变动，关键字段未变（可能是文案微调或新增区块）",
-      "url": "https://saveyourwardrobe.com/"
-    },
-    {
-      "competitor": "Style DNA",
+      "competitor": "Smart Closet",
       "type": "new_version",
       "store": "apple",
-      "detail": "1.10.228 → 1.10.230",
-      "released_at": "2026-11-19",
-      "release_notes": "We’re constantly improving Style DNA to make your experience even better.\n\n• Performance improvements and bug fixes\n• Enhanced app stability and reliability\n• Small UI and usability refinements\n\nUpdate now to enjoy the latest improvements."
-    },
-    {
-      "competitor": "Style DNA",
-      "type": "news",
-      "detail": "Style DNA – AI Personal Stylist, Color Analysis & Wardrobe Outfit Planning",
-      "date": "2026-11-17",
-      "source": "Quasa.io",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd2tIeXVQSzVqZXZWbjh5dl81a3J2QTFoQ1BmVm0wWEptaUhZTmVKbksxTGhUS1lVbHBzQjlUcjh0M1ZQZjZIclZtREtIRlBRbUVIUDlLejlVUWhQMC0yVkhJbkdManJzbElaa1g2R3FCbHo1bDZ0LVBPTG9taXFHUUgwUlQydGt4LS1UOTU0MFBqcEhLZFRF?oc=5",
-      "summary": "Style DNA – AI Personal Stylist, Color Analysis & Wardrobe Outfit Planning &nbsp;&nbsp; Quasa.io"
-    },
-    {
-      "competitor": "Doji",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "1.1.7 → 1.1.8",
-      "released_at": "2026-11-19",
-      "release_notes": "Bug fixes and performance improvements."
+      "detail": "3.8.3 → 4.0.1",
+      "released_at": "2026-11-26",
+      "release_notes": "Smart Closet 4.0 is a complete rebuild: faster, smoother and designed for the latest iOS.\n* A fresh new design across the whole app.\n* Your closet, looks, calendar and packing lists move over automatically when you update.\n* New filters when picking clothes: category, color, brand and season.\n* Faster backup: only new and changed photos are uploaded.\n* Many bug fixes and performance improvements.\n* Fixed display issues when the phone is in Dark Mode."
     },
     {
       "competitor": "Daydream",
       "type": "news",
-      "detail": "Daydream – AI Fashion Shopping Agent, Personalized Search & Virtual Try-On",
-      "date": "2026-11-21",
-      "source": "Quasa.io",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckM3SGR6NWs1UEpwdmtSYTlxYWJZLVJscURxeGdkMy01OVRabGJLQVp1YWQ0VEdMVDkwSERlakNidFBoTVVVRWdEQVpmVE9mYVFNbVVkUVVoT2VwWFI1MWhXYzNnb0Y5aUl5TlUtSG9sNlBuYnJEUjlWZDhpSjNKRHZRajMxQ3MtVHR3dC1GUVEyRWh1c1Rj?oc=5",
-      "summary": "Daydream – AI Fashion Shopping Agent, Personalized Search & Virtual Try-On &nbsp;&nbsp; Quasa.io"
+      "detail": "Daydream Launches AI Shopping Agent on iOS",
+      "date": "2026-11-25",
+      "source": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1REFjQ0I1Z2hpNEw0MzFhT0QwR1BLbl9tbXJhNGpJeVgzZFlEQnVFYzNFVHN3bXNTN1NNeWoxTGJCcWI0TkY4UTNjR3Zsb0hMLXFfamVsY0VwVmp2bUdSTjBDSjhRNHNGMVVSa0pGUkQxdGVIREFUaXk4aUxFRW8?oc=5",
+      "summary": "Daydream Launches AI Shopping Agent on iOS &nbsp;&nbsp; Wisevoter"
     },
     {
       "competitor": "Daydream",
       "type": "news",
-      "detail": "Daydream launches AI personal shopping agent",
-      "date": "2026-11-18",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTWJpRjRKVVVyb1Y3ZlBNanM3VVdydXhfQ2FnU1Y1TDgzb2YyQWNoMy03ZFpiMHNrRVJsYzloVEY5OFRTTTJqbkM1bVdVSk95WUs1a2YyLVhYMkwwbGRQYV9FTzBPdFlGanRCUzJhdjJ3T2RQclZfRkxZbmRnaFI1ZGFoT1k?oc=5",
-      "summary": "Daydream launches AI personal shopping agent &nbsp;&nbsp; Axios"
+      "detail": "Daydream’s AI Stylist Knows Your Closet and Your Calendar",
+      "date": "2026-11-24",
+      "source": "PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0hQYzZoV3pKYl9LTGt1c2Q1SFdBOFhmUlNaYmFfUlFodlk1NGwyZ3lwcG10LWJ3WWxhYU55S0x0cEZnSVM4bVZXRFBwVWk3YXkwWnhaYzF6RHZvUk4zWFlVNVFIWUU5TkJ6SUdJdlBqMnhHeExvRmVhN21wRDZPWDhyOUhkb1FPUjdhSlp2N24tbGxOcnk3LW5aaEZlQQ?oc=5",
+      "summary": "Daydream’s AI Stylist Knows Your Closet and Your Calendar &nbsp;&nbsp; PYMNTS.com"
     },
     {
       "competitor": "Daydream",
       "type": "news",
-      "detail": "Daydream Debuts AI Shopping Agent That Picks, Tries On and Buys Clothes for Users",
-      "date": "2026-11-18",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80NTlxeXQ3aUpFVTM3MU92XzNaWGxSbmdzb0ZTS29uMDB2V1E1OXotYklMNGtLR01ZSTZYelNNQmo2a2tQUTFqTEFka2xYUG1BbXNUbjNMTnZpcnhHWENkOHRyRi1sM2JEdkFwelNNZ094eHA4NkE?oc=5",
-      "summary": "Daydream Debuts AI Shopping Agent That Picks, Tries On and Buys Clothes for Users &nbsp;&nbsp; BigGo Finance"
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Daydream's New AI Stylist Can Shop, Build Outfits and Track Deals While You Sleep",
-      "date": "2026-11-18",
-      "source": "Fashion Times UK",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQlV3dWNkRjVCejBRRWcxRmxlbU9pbldrak9xRXdnTENiemhjRzlFYVlwSnZCYU1UQmFDa1J1NWgyYjdlamxVOUdBcW9uRWJxeEF5cHB2YkdJMzBVeTF5QThHOHBjTWRCVTc2Q3YtNHpTbnJqelRxMnlHaHM0RFRMSTBSSzJXNWRqcVE?oc=5",
-      "summary": "Daydream's New AI Stylist Can Shop, Build Outfits and Track Deals While You Sleep &nbsp;&nbsp; Fashion Times UK"
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Daydream launches an AI stylist agent that plans outfits and shops for you",
-      "date": "2026-11-18",
-      "source": "Next Unicorn Ventures",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lcXVVcXVrMWwxSXB6Rk16b2llUFl4RTl6SjJZR0F6ZGRHNHBpWmZ1YTlaQjZ2ZjhIdWxSNFYxV2ZidGNRdUhDQnlPWjFmTl9YQzBBWk80TDJ6ZWw3MWtZemRqVHpOVDVjNktnUldsRXVmd3V1aXIzaXJ5VEpIdw?oc=5",
-      "summary": "Daydream launches an AI stylist agent that plans outfits and shops for you &nbsp;&nbsp; Next Unicorn Ventures"
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Daydream’s New AI Agent Can Shop for You While You Sleep",
-      "date": "2026-11-17",
+      "detail": "The Vogue Business AI Tracker",
+      "date": "2026-11-24",
       "source": "Vogue",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNckdGVnpkNDg3SXlWR0s1c3hldUwyeEstaWdjbEtEcUwtanRwc09RLVpybGU2TmxBdmJrYlJETWxUOWRMQWxaX0VGRGhGNTRpM3ZYbEtmd29hSGFyN2Nuckp2TW5FV2Y3ZFZ0bTNhTlJHRmF4aDlzX0NuLUxvUlIyOEUwRFlVZTZ2TUI0bVpB?oc=5",
-      "summary": "Daydream’s New AI Agent Can Shop for You While You Sleep &nbsp;&nbsp; Vogue"
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Daydream’s new AI agent acts as your personal stylist — and can shop for you, too",
-      "date": "2026-11-17",
-      "source": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX1dOcWpiMEQ5MnM3M3ZrUjI0d0l0cjVCclhoc0hzLTA5UFZ4QWpUZzNTcWEySlBnOTRDNXJEZWoyQ3BPR20zYkdGaUNBUHhaX3NTTEhMZHVTZTdSX2tCXzZWT3lweEh5T2ZXb3RlV2xsVC1JZXhvaWdSUE9OeUVtNE5saWlielVEdDBiaVpUckg4MkVLbDJkYW9yMlV0SGdVdHZYc2Z4dlFNbDdxdkJNWXJn?oc=5",
-      "summary": "Daydream’s new AI agent acts as your personal stylist — and can shop for you, too &nbsp;&nbsp; TechCrunch"
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Daydream launches AI stylist that can shop for users",
-      "date": "2026-11-17",
-      "source": "Mezha.net",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUVSRXZmODRndTRaUXZrc3lnRjFTeHVaeWZRTXFZa0dXblNqSnpGaFV4YU1ZUXB6eTVzT2x0NHNKT1Q1MkhpMDJrUGNZVWM1VWR1alk2Zy1XTGx3V2pWckF6T1NWd2wxejBlb2VsRmY2MFN5M2R6eEYwb19WRVlobC1YUDZnZw?oc=5",
-      "summary": "Daydream launches AI stylist that can shop for users &nbsp;&nbsp; Mezha.net"
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Daydream Launches First-Ever Autonomous Agent for Fashion Shopping, Styling and Checkout",
-      "date": "2026-11-17",
-      "source": "PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORVNOaTN6b0VHWEp3cERPYjhrS1gtbG5JNlJTSmFtZHlCUnprQVJZOFNRT19FYVhYVWM4MkNqdXJYZnVyZXVCUFZQUXBOWDRKNG9tMzBCRlFzbWQ3WnlicXd2ck5EMDU1anVNOUhqSmxTbDBNaExTS1lWSFI2RldHNG1vb3RnRlVtQlRMWlV6M2d1QTBhclpYWlZ1QUNGTlRlVzFWNUVUay1zN3dnMXVyWURMeVA2al81eHVMeDVrb0dGczdWWTZHb1RReVM1T3oyREtTTmMtODR1dlk?oc=5",
-      "summary": "Daydream Launches First-Ever Autonomous Agent for Fashion Shopping, Styling and Checkout &nbsp;&nbsp; PR Newswire"
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Julie Bornstein Makes the Shopping Agent Ask Before It Buys",
-      "date": "2026-11-20",
-      "source": "GitHub",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVItU056RmZOcmZTVjRwU2J2dW1hUThUeVl4WlBmOUJBTEprVldDWXVybGdobFZ6NV9odzN0NHNFQ0NFNG9ZaXRhUTJnbjF0bGhfZWpjaE9lRVlxOGU4RHo4MFRFMmlTc0M0V1hsNlRCQkR5Uzh2LVo2OUZpU1lQNDk5N1dOR1NlVXBOR1VIYm9tTXpBTFRr?oc=5",
-      "summary": "Julie Bornstein Makes the Shopping Agent Ask Before It Buys &nbsp;&nbsp; GitHub"
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Daydream Debuts AI Shopping Agent That Picks, Tries On and Buys Clothes for Users",
-      "date": "2026-11-18",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80NTlxeXQ3aUpFVTM3MU92XzNaWGxSbmdzb0ZTS29uMDB2V1E1OXotYklMNGtLR01ZSTZYelNNQmo2a2tQUTFqTEFka2xYUG1BbXNUbjNMTnZpcnhHWENkOHRyRi1sM2JEdkFwelNNZ094eHA4NkE?oc=5",
-      "summary": "Daydream Debuts AI Shopping Agent That Picks, Tries On and Buys Clothes for Users &nbsp;&nbsp; BigGo Finance"
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Daydream’s New AI Agent Can Shop for You While You Sleep",
-      "date": "2026-11-17",
-      "source": "Vogue",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNckdGVnpkNDg3SXlWR0s1c3hldUwyeEstaWdjbEtEcUwtanRwc09RLVpybGU2TmxBdmJrYlJETWxUOWRMQWxaX0VGRGhGNTRpM3ZYbEtmd29hSGFyN2Nuckp2TW5FV2Y3ZFZ0bTNhTlJHRmF4aDlzX0NuLUxvUlIyOEUwRFlVZTZ2TUI0bVpB?oc=5",
-      "summary": "Daydream’s New AI Agent Can Shop for You While You Sleep &nbsp;&nbsp; Vogue"
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Daydream's new AI agent acts as your personal stylist — and can shop for you, too",
-      "date": "2026-11-17",
-      "source": "TechCrunch on MSN",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a2a8d36f46369c870b731385bf00&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2fartificial-intelligence%2fdaydream-s-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too%2far-AA2hDd1w&c=13020484022245973429&mkt=en-us",
-      "summary": "Daydream's new AI shopping agent can remember your style, virtually try on clothes, plan outfits around your wardrobe, track sales, and complete purchases."
-    },
-    {
-      "competitor": "Daydream",
-      "type": "website_change",
-      "detail": "页面内容有变动，关键字段未变（可能是文案微调或新增区块）",
-      "url": "https://www.daydream.ing/"
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZjdHNXA5d2R6TzFwTW9Ib3dIX0IyUWprZ1QzSWtnSmdZVms3aENwcTJkaHJxOEVDWUNkX3NZX2pDbkNUa1F1Ui1sZHlJUDgzR185TmhLVElfX3hzUFlBMnp2eHpPQkgzcU9rVkhaUExBY0doaHNn?oc=5",
+      "summary": "The Vogue Business AI Tracker &nbsp;&nbsp; Vogue"
     },
     {
       "competitor": "Phia",
-      "type": "news",
-      "detail": "Bill Gates' daughter faces fraud allegations then her startup's daily revenue plunged from $80,000 to $10,000",
-      "date": "2026-11-16",
-      "source": "Cold Fusion on MSN",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03a2b1bb3e42b89d57856286e0fdc0&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftechnology%2fbill-gates-daughter-faces-fraud-allegations-then-her-startup-s-daily-revenue-plunged-from-80-000-to-10-000%2fvi-AA2eo3Ah&c=10318718023722085467&mkt=en-us",
-      "summary": "Bill Gates' daughter Phoebe Gates co-founded an AI shopping startup that reportedly raised $43.5 million and reached a $185 million valuation. But a Bloomberg investigation alleged questionable ..."
+      "type": "website_change",
+      "detail": "主标题: 「Never Overpay Again」→「The intelligent way to shop fashion.」 | 定价信号: ['$ 82', '$25', '$495', '$1', '$595', '$650', '$750', '$895', '$550', '$995', '$850', '$950', '$695', '$795', 'Free'] → ['$129', '$368', '$388', '$518', '$125', '$358', '$148', '$328', '$366', '$1', '$36.40', '$52', '$89', '$175', '$205']",
+      "url": "https://www.phia.com/"
     },
     {
       "competitor": "无忧衣橱",
       "type": "new_version",
       "store": "apple",
-      "detail": "4.4.2 → 4.5.0",
-      "released_at": "2026-11-20",
-      "release_notes": "- 新增共享衣橱，可邀请家人和朋友一起管理衣物与搭配。\n- 支持自定义单品状态，例如送洗、维修或借出。\n- 支持将单件或多件单品复制到当前衣橱。\n- 轻点单品的穿着日期，即可查看当天的穿着记录并补录天气。\n- 单品总览现在可以显示尺码标签。"
-    },
-    {
-      "competitor": "柚子衣橱",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "7.0 → 7.2",
-      "released_at": "2026-11-19",
-      "release_notes": "1. 修复了中国大陆部分用户下无法加载可购买项目的问题。\n购买项目由 RevenueCat 提供，在中国大陆有时会获取失败。\n若加载失败，请点「重新加载」。若多次仍然失败，请彻底退出 App，切换到手机流量后重新进入购买页面。\n\n2. 新增 年度统计"
-    },
-    {
-      "competitor": "AI试穿",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "2.1 → 2.2",
-      "released_at": "2026-11-16",
-      "release_notes": "-适配了Iphone Duo, 并修复了已知的一些问题"
+      "detail": "4.5.0 → 4.5.1",
+      "released_at": "2026-11-23",
+      "release_notes": "适配 iPhone Duo，改善开合和分屏时的页面布局与操作。\n修复预览时可能保存错图的问题，并优化单品抠图。\n修复搭配场合归属错误，提升备份还原的稳定性。\n修复时间线日期筛选，改善小窗口下智能输入结果的查看和选择。"
     }
   ],
-  "change_count": 35
+  "change_count": 14
 }
