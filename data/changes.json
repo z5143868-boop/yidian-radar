@@ -1,50 +1,101 @@
 {
-  "week": "2026-W49",
+  "week": "2026-W50",
   "first_run": false,
-  "compared_with": "2026-W48",
+  "compared_with": "2026-W49",
   "changes": [
     {
       "competitor": "Alta",
       "type": "new_version",
       "store": "apple",
-      "detail": "2.2.11 → 2.2.13",
-      "released_at": "2026-11-23",
+      "detail": "2.2.13 → 2.2.14",
+      "released_at": "2026-12-02",
       "release_notes": "New features every week! Discover the explore page, Home Screen widget, event and trip planning, and so much more. Improved styling algorithm and more realistic avatars."
     },
     {
       "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "UBS Remains a Hold on Stitch Fix (SFIX)",
-      "date": "2026-11-28",
-      "source": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWjducnF1TzlQbHljdU56TkRJWktZZjRHUnEwNWVqZkVoN0JRWm9vTGJBbnd0M254WEh2ZXczMmJkRlhKMndQanMzM3Q5ZTBRLUk0a3IxTDJJaGVmeW9oMTE5bTRRZjNBeUVKcUlMcFZOaHFSbmQwQ1lwWldqSHBaaHVubkFIbzZodzZmLTZHbTc0ajlBejFOSEZyUlA5VzVxc203T2djN0J6c2RVaWZ4UXJtS2dGNEt3Qm9GVC0wSQ?oc=5",
-      "summary": "UBS Remains a Hold on Stitch Fix (SFIX) &nbsp;&nbsp; The Globe and Mail"
+      "type": "new_version",
+      "store": "apple",
+      "detail": "11.31.1 → 11.32.0",
+      "released_at": "2026-12-02",
+      "release_notes": "Recent updates in the Stitch Fix app:\n\n• Bug fixes & improvements. Updates make your experience even more seamless.\n\nWhat do you think of the Stitch Fix app? If you like us, please write a review in the App Store! Problems or suggestions? Please email hello@stitchfix.com."
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "Stitch Fix Q1 2027 Earnings Date and Estimates",
-      "date": "2026-11-27",
+      "detail": "Stitch Fix Is Down 56% Even Though Sales Rose",
+      "date": "2026-12-06",
+      "source": "Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hVnF3cDhjM1BYT0lOYnNGMGZYb1pVQWEtTXZvd2VCTlllbnlFUEpWMFo3Y1RTZTgzOTNKUmFuem81Wm5oR19WZGItai05eFBXbUdpTkFtVFl2NkxlYWVMTnVFUzB5YTFHSDF5R0xfc2NqUUJ6d2dBR3FnSVI?oc=5",
+      "summary": "Stitch Fix Is Down 56% Even Though Sales Rose &nbsp;&nbsp; Yahoo Finance Singapore"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "ThredUp, 1-800-FLOWERS, and Stitch Fix stocks trade down, what you need to know",
+      "date": "2026-12-03",
+      "source": "StockStory",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU1VfMEpRbUR0bXpLMUdSc1ZJcG9OdWZXRHp6NGN3czFaZ3Nzd3VQODUtVmJqa1dvcGc0dFg0VThPbGtCM2JVdWRTMjU1MGtRQnNoRGJNaVVZZXJyeVFUMkxVMlNmQVZCQ3pBclcxNGFScm1SUXlZU0FEUEhYa1Jwa0ZndEYzVjlBWk5POWJxYVc1S01sUHA1V0U3cUFEZ1R3am5mQU1IbTZ5Q29YMG5QSVNaUnpvZWRvMjdZTjBENFBXcy1mVk5pVXpMazlYeDFjYVhRbA?oc=5",
+      "summary": "ThredUp, 1-800-FLOWERS, and Stitch Fix stocks trade down, what you need to know &nbsp;&nbsp; StockStory"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix (SFIX) Projected to Announce Quarterly Earnings on Thursday",
+      "date": "2026-12-03",
       "source": "MarketBeat",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSjNTUURfeDI1LUY0a3dqaHdJYXpXWHNmQWNxR1JIWE5sc25EZmVCZFNzUy1odVRZc0NEQUY1cWdXRmlzN2lNN3lmaWhWdDY3cmduY3RfVGlPNTdZTkg1S2NybEk3cnljakdvN2JYSXQwYTBHSkRYVUNuOEZQbjhEQUln?oc=5",
-      "summary": "Stitch Fix Q1 2027 Earnings Date and Estimates &nbsp;&nbsp; MarketBeat"
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdmduRWJ5RE5hcnhZaTU5WkRXQUpZUFNmLWtpZXA2OUdRUVM5dGk1YTBzeW82Vi1WU3kxdElPbGpDNExSM1oxNVR4VGE4ODBHZGJlQ2h0eFFhektRWXZXVFFIR1ViY0VGYTJBXzVtaXBmSy1qUzJaWXVRVlJxYUs3ck5UNkx3SGFwQXZfdDJ6dHJuMml6bUlubjludVRtNDgtVXBLdWhhT1M2MXc5aEMwTXRKT0FKRzl1ci1zQ0hCUXdyaVRSSE9say0xVQ?oc=5",
+      "summary": "Stitch Fix (SFIX) Projected to Announce Quarterly Earnings on Thursday &nbsp;&nbsp; MarketBeat"
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "Stitch Fix Broadens AI's Role in Its Personalized Shopping Strategy",
-      "date": "2026-11-24",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHd0cENBSm8ySmlObFp5YnoxekN2OTRUTENBenVqQUd4bjF4VnNGcmdSS2xMSGlDVDQ1OHNpTFVjMkRpMDBYS0tVd2pXRWhadm9pMkRZczVfLURIY2w3V3VUSVVuR016OWg0R2pnWlo5cUhPNmEyTVNMTTR6OGp6UHpBR3AtY0JZYlhHbXZwc0Z3c3MtZThz?oc=5",
-      "summary": "Stitch Fix Broadens AI's Role in Its Personalized Shopping Strategy &nbsp;&nbsp; Yahoo Finance"
+      "detail": "Stitch Fix Q4FY26 Results: Revenue misses, FY27 guidance disappoints",
+      "date": "2026-12-02",
+      "source": "scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1VFVXgxZ1d4T05sdGx2MGJDX0I5ZWR1cFlFdFRPc2pfSHdqRnNRTG02enV5ZTJjR1ltdlRNTFVQSV96TkNtc1BhN1M3X2tXWVFlN2xtYlJ2TXJNcURuUlI1WjFpd2VkRUJSNFJyLURHa1J6czNoQnNmYnhaN0VIbEFyb3VzRVVETUlSZmtQZjZFZ2dtdGw1c1pXTFIwQnZxWnFlWUQtWTEtRllNRDd3UVJmWldCSzhhemFDSmFseks?oc=5",
+      "summary": "Stitch Fix Q4FY26 Results: Revenue misses, FY27 guidance disappoints &nbsp;&nbsp; scanx.trade"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix, Inc. (0L9X.L) Seasonal returns chart",
+      "date": "2026-12-02",
+      "source": "Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Tc1JSN3o0Nkd0NUVzTkNaMXBLWWl4eW5XRjdES3JNYjd2OTJuY3pzMWdGQVdjZzFmMW1CNHdEWUd4ZHVRM3BQZUltdk5NcUNQVkNLMjlNMVlKeEdtdy00Zk9hSFU?oc=5",
+      "summary": "Stitch Fix, Inc. (0L9X.L) Seasonal returns chart &nbsp;&nbsp; Yahoo Finance UK"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix promo codes, coupons, and deals for December 2026",
+      "date": "2026-12-01",
+      "source": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iUnhGSUJnbjF5N0gwV2hUbFhjc2NHc0RSb2FZN3k2V1k3a0pxbW5YbGFOaFM2bnpHOGg2eDNNZGdlOXdKenR5Um45Zk01a0pHcTRv?oc=5",
+      "summary": "Stitch Fix promo codes, coupons, and deals for December 2026 &nbsp;&nbsp; USA Today"
+    },
+    {
+      "competitor": "Essembl",
+      "type": "new_version",
+      "store": "apple",
+      "detail": "1.0.3 → 1.0.5",
+      "released_at": "2026-12-02",
+      "release_notes": "See your outfits on you, and a faster, smoother Essembl.\n\n• See it on you: add one photo and every outfit shows on you. Your daily outfits on Today, any board in the Studio with Try it on, and each try-on as a photo or cut out.\n• Faster: your wardrobe, outfits and Today show straight away, even right after you open the app.\n• Smoother sheets: every pop-up looks and moves the same, and scrolling inside one no longer drags it around.\n• Clearer when offline: if Essembl can't be reached you'll see it, and everything reloads by itself once it's back.\n• Ready for iOS 27 and iPhone Duo: the app fills the bigger screen when unfolded.\n• More accurate city names for your weather.\n\nPlus lots of fixes and polish."
+    },
+    {
+      "competitor": "Whering",
+      "type": "new_version",
+      "store": "apple",
+      "detail": "3.4.295 → 3.4.435",
+      "released_at": "2026-12-01",
+      "release_notes": "What to wear? Already sorted.\nPlanner now suggests outfits based on your wardrobe and the weather, so getting dressed feels easier. You can also plan ahead for trips, weekends and events by changing your location."
     },
     {
       "competitor": "Acloset",
       "type": "new_version",
       "store": "apple",
-      "detail": "6.46.0 → 6.46.1",
-      "released_at": "2026-11-24",
-      "release_notes": "- New Purchase Decision Report: upload a photo of an item you're considering and see if it's worth buying based on your closet\n- Check similar items you already own, pieces that pair well, what to consider before buying, and outfits for any weather in one report\n- Jump to your purchase history faster when importing from stores, with a sign-in prompt first when one is needed\n- Bug fixes and improvements"
+      "detail": "6.46.1 → 6.48.0",
+      "released_at": "2026-12-04",
+      "release_notes": "- Connect your Gmail account to automatically find purchases from up to 5 years of emails, then choose what to add to your closet. The import processes only purchase emails, without human review\n- Gmail imports are now faster and more accurate\n- Find a new tip in the store import guide on how to import directly from a product page"
     },
     {
       "competitor": "Acloset",
@@ -56,67 +107,74 @@
       "competitor": "Indyx",
       "type": "new_version",
       "store": "apple",
-      "detail": "9.8.8 → 9.8.9",
-      "released_at": "2026-11-24",
+      "detail": "9.8.9 → 10.0.0",
+      "released_at": "2026-12-01",
       "release_notes": "Your closet, built from your receipts\n\nThe email scanner is now available to everyone. Connect your email and Indyx digs through your receipts, finds your clothes, shoes, and accessories, and builds your closet for you.\n\nEvery item arrives with a clean product photo and the details already filled in. Want an even more polished look? Use Enhance to turn any item into a picture-perfect flat-lay.\n\nNo more snapping photos of every piece or typing in what you bought. Securely scan your inbox, then head to the Review tab to approve your items and they’re in your wardrobe!"
     },
     {
-      "competitor": "Save Your Wardrobe",
+      "competitor": "Stylebook",
+      "type": "website_change",
+      "detail": "页面内容有变动，关键字段未变（可能是文案微调或新增区块）",
+      "url": "https://www.stylebookapp.com/"
+    },
+    {
+      "competitor": "Doji",
       "type": "new_version",
       "store": "apple",
-      "detail": "3.1.2 → 3.1.3",
-      "released_at": "2026-11-23",
-      "release_notes": "A fresh new look with an updated Liquid Glass design, improved navigation and performance enhancements for a smoother, more seamless experience."
+      "detail": "1.1.8 → 1.1.9",
+      "released_at": "2026-12-03",
+      "release_notes": "Bug fixes and performance improvements."
     },
     {
       "competitor": "Smart Closet",
       "type": "new_version",
       "store": "apple",
-      "detail": "3.8.3 → 4.0.1",
-      "released_at": "2026-11-26",
+      "detail": "4.0.1 → 4.0.3",
+      "released_at": "2026-12-02",
       "release_notes": "Smart Closet 4.0 is a complete rebuild: faster, smoother and designed for the latest iOS.\n* A fresh new design across the whole app.\n* Your closet, looks, calendar and packing lists move over automatically when you update.\n* New filters when picking clothes: category, color, brand and season.\n* Faster backup: only new and changed photos are uploaded.\n* Many bug fixes and performance improvements.\n* Fixed display issues when the phone is in Dark Mode."
     },
     {
       "competitor": "Daydream",
       "type": "news",
-      "detail": "Daydream Launches AI Shopping Agent on iOS",
-      "date": "2026-11-25",
-      "source": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1REFjQ0I1Z2hpNEw0MzFhT0QwR1BLbl9tbXJhNGpJeVgzZFlEQnVFYzNFVHN3bXNTN1NNeWoxTGJCcWI0TkY4UTNjR3Zsb0hMLXFfamVsY0VwVmp2bUdSTjBDSjhRNHNGMVVSa0pGUkQxdGVIREFUaXk4aUxFRW8?oc=5",
-      "summary": "Daydream Launches AI Shopping Agent on iOS &nbsp;&nbsp; Wisevoter"
+      "detail": "Sweetgreen director Julie Bornstein sells $460,000 in stock",
+      "date": "2026-12-02",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHd3ckpZdnlCajlKYXRZVVZzd3YwUHhkODhWMzhsUXBYcUg4VVRCY09DQ29aX3dLYVRRWWVKaFBqSzhjVjZTc1o1NHhzN2ZaNXBNOFlkOXBCSWphX2VjRHM5RFhJWWxKNktQNTRDeWhsTEViazFWbExleU44Sm15ckxrZm1wcmVneVFqd1FnanJHZlJZckkxM2YxMzQ5akFrRDZuUlFSS1ZIVjJUXzJpblZ5bnZpeFBnc0dsRHFTMA?oc=5",
+      "summary": "Sweetgreen director Julie Bornstein sells $460,000 in stock &nbsp;&nbsp; Investing.com"
     },
     {
       "competitor": "Daydream",
       "type": "news",
-      "detail": "Daydream’s AI Stylist Knows Your Closet and Your Calendar",
-      "date": "2026-11-24",
-      "source": "PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0hQYzZoV3pKYl9LTGt1c2Q1SFdBOFhmUlNaYmFfUlFodlk1NGwyZ3lwcG10LWJ3WWxhYU55S0x0cEZnSVM4bVZXRFBwVWk3YXkwWnhaYzF6RHZvUk4zWFlVNVFIWUU5TkJ6SUdJdlBqMnhHeExvRmVhN21wRDZPWDhyOUhkb1FPUjdhSlp2N24tbGxOcnk3LW5aaEZlQQ?oc=5",
-      "summary": "Daydream’s AI Stylist Knows Your Closet and Your Calendar &nbsp;&nbsp; PYMNTS.com"
+      "detail": "Form 4 Sweetgreen Inc: Julie Bornstein (Director) For: 1 December By Investing.com",
+      "date": "2026-12-02",
+      "source": "Investing.com UK",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOck9mQktTMnJ1RUxodmxBNmlFOTNDQ2hFVHBlMV9RZ3BsWlA2M2VpMVFUdWtUS3hRTDB3QkE1bEw2cUhvYkFpVnM1NEI5TnBNcFdZLTBjQmx5ei1RdXdJcGtCaUs0eUdmZGtVUDdwOEpLVDRNQlhlXzFVWEswcTdQSXA5OHZwTmdublV0WWJ2YlROdE9rTFpyZ0hld1BxU3E2Tkpnako3enhDSHJKN2tKMnBXQkE1UmRYRkF5ZmI3SQ?oc=5",
+      "summary": "Form 4 Sweetgreen Inc: Julie Bornstein (Director) For: 1 December By Investing.com &nbsp;&nbsp; Investing.com UK"
     },
     {
       "competitor": "Daydream",
       "type": "news",
-      "detail": "The Vogue Business AI Tracker",
-      "date": "2026-11-24",
-      "source": "Vogue",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZjdHNXA5d2R6TzFwTW9Ib3dIX0IyUWprZ1QzSWtnSmdZVms3aENwcTJkaHJxOEVDWUNkX3NZX2pDbkNUa1F1Ui1sZHlJUDgzR185TmhLVElfX3hzUFlBMnp2eHpPQkgzcU9rVkhaUExBY0doaHNn?oc=5",
-      "summary": "The Vogue Business AI Tracker &nbsp;&nbsp; Vogue"
+      "detail": "Sweetgreen Inc (SG) Director Julie Bornstein Sells 35,250 Shares",
+      "date": "2026-12-02",
+      "source": "GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHpFRkRjZmhhZ1Y1YjBPel9oUzFaM25ocEt1VVVpelAtZld6Ny1NbjFJaU1GR3dJR20wVE5aQWlEMmFrX0NvQWhfQUdCQ2dFVWlUX3dqMC1EWUlKcFRHVFpISzhYNHVWdUJCell4SjFVWF92dWppMWlJcU02cjdERGhpdnFOYlBodFhCR0RBZFZTcUJDVFpVaG1rajNfR1J4V2c?oc=5",
+      "summary": "Sweetgreen Inc (SG) Director Julie Bornstein Sells 35,250 Shares &nbsp;&nbsp; GuruFocus"
+    },
+    {
+      "competitor": "Daydream",
+      "type": "news",
+      "detail": "Sweetgreen Director Julie Bornstein Announces Intent to Sell 35,250 Shares Valued at $459,896.18",
+      "date": "2026-12-01",
+      "source": "Kalkine Media",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16224ac8194181ad45755de5088033&url=https%3a%2f%2fkalkinemedia.com%2fus%2fnews%2fannouncements%2fsweetgreen-director-julie-bornstein-announces-intent-to-sell-35250-shares-valued-at-45989618&c=14230426392266675253&mkt=en-us",
+      "summary": "On December 1, 2026, Sweetgreen director Julie Bornstein filed a Form 144 disclosing her intent to sell 35,250 shares of common stock valued at $459,896.18. These shares were acquired as restricted ..."
     },
     {
       "competitor": "Phia",
       "type": "website_change",
-      "detail": "主标题: 「Never Overpay Again」→「The intelligent way to shop fashion.」 | 定价信号: ['$ 82', '$25', '$495', '$1', '$595', '$650', '$750', '$895', '$550', '$995', '$850', '$950', '$695', '$795', 'Free'] → ['$129', '$368', '$388', '$518', '$125', '$358', '$148', '$328', '$366', '$1', '$36.40', '$52', '$89', '$175', '$205']",
+      "detail": "定价信号: ['$129', '$368', '$388', '$518', '$125', '$358', '$148', '$328', '$366', '$1', '$36.40', '$52', '$89', '$175', '$205'] → ['$8', '$2', '$4', '$9', '$3', '$6', '$1', '$850', '$995', '$14', '$500', 'Free']",
       "url": "https://www.phia.com/"
-    },
-    {
-      "competitor": "无忧衣橱",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "4.5.0 → 4.5.1",
-      "released_at": "2026-11-23",
-      "release_notes": "适配 iPhone Duo，改善开合和分屏时的页面布局与操作。\n修复预览时可能保存错图的问题，并优化单品抠图。\n修复搭配场合归属错误，提升备份还原的稳定性。\n修复时间线日期筛选，改善小窗口下智能输入结果的查看和选择。"
     }
   ],
-  "change_count": 14
+  "change_count": 21
 }
