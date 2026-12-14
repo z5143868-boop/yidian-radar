@@ -1,100 +1,550 @@
 {
-  "week": "2026-W50",
+  "week": "2026-W51",
   "first_run": false,
-  "compared_with": "2026-W49",
+  "compared_with": "2026-W50",
   "changes": [
     {
       "competitor": "Alta",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "2.2.13 → 2.2.14",
-      "released_at": "2026-12-02",
-      "release_notes": "New features every week! Discover the explore page, Home Screen widget, event and trip planning, and so much more. Improved styling algorithm and more realistic avatars."
+      "type": "news",
+      "detail": "AI Can Now Pick Your Manicure: Olive & June Brings More Than 100 Nail Designs to Virtual Wardrobes",
+      "date": "2026-12-11",
+      "source": "Fashion Times UK",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPendnaml5RmhUdE1tVUlFdnB2Z0VYdkxWZzBnUFV6c0wzenFIUTV1R3ZZcmJtUXJ1RHFweS1wZnUwRXFVMm9FSnJLaWJGR0VrTmN4S2NDU2VrXy1XZHJOc1p4UG9iZ201VnQ4V0xCbk1ET3VtbHZoMXh6a3pPcFVqWQ?oc=5",
+      "summary": "AI Can Now Pick Your Manicure: Olive & June Brings More Than 100 Nail Designs to Virtual Wardrobes &nbsp;&nbsp; Fashion Times UK"
+    },
+    {
+      "competitor": "Alta",
+      "type": "news",
+      "detail": "CFDA and OpenAI Debut Innovation Hub, Showcasing AI’s Creative Potential in Fashion",
+      "date": "2026-12-10",
+      "source": "WWD",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOHhSQ2UybUFMUVNjVXFNRG9JOTdSamlJM3pnT3NMTjMzUGZrZnMwYk9CR0JXc3FKM1dCNnVBeTAzbl9MTmJiVXA5R1VkX2FWRlVRVmtzMm9nM1VMa01qeHp6N0hZZElBdkw0QVZVNk1GTV90QkRnUC1MbkxpNGZDNmhQOXY2S3BYeE4ydkdkYlpiMWlROXNpRWxuNXVDUUkxRGJrdXlwclJ4eWtSa0tISzRtTFFYbjVlbDhHMTRmTHFaT194QkVqWUgwWQ?oc=5",
+      "summary": "CFDA and OpenAI Debut Innovation Hub, Showcasing AI’s Creative Potential in Fashion &nbsp;&nbsp; WWD"
     },
     {
       "competitor": "Stitch Fix",
       "type": "new_version",
       "store": "apple",
-      "detail": "11.31.1 → 11.32.0",
-      "released_at": "2026-12-02",
+      "detail": "11.32.0 → 11.33.0",
+      "released_at": "2026-12-07",
       "release_notes": "Recent updates in the Stitch Fix app:\n\n• Bug fixes & improvements. Updates make your experience even more seamless.\n\nWhat do you think of the Stitch Fix app? If you like us, please write a review in the App Store! Problems or suggestions? Please email hello@stitchfix.com."
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "Stitch Fix Is Down 56% Even Though Sales Rose",
-      "date": "2026-12-06",
-      "source": "Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hVnF3cDhjM1BYT0lOYnNGMGZYb1pVQWEtTXZvd2VCTlllbnlFUEpWMFo3Y1RTZTgzOTNKUmFuem81Wm5oR19WZGItai05eFBXbUdpTkFtVFl2NkxlYWVMTnVFUzB5YTFHSDF5R0xfc2NqUUJ6d2dBR3FnSVI?oc=5",
-      "summary": "Stitch Fix Is Down 56% Even Though Sales Rose &nbsp;&nbsp; Yahoo Finance Singapore"
+      "detail": "Stitch Fix (NASDAQ: SFIX) Posts Revenue Above Management Expectations as Each Client Spends More and Second-Quarter Outlook Steps Up",
+      "date": "2026-12-14",
+      "source": "Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbWFHRGdsMllqUGNsY01IR3N1ekI2NHVtVXhvc1pYWGNuN2toc0hkeGtkWXprMnVSZTl1c0VUeWxwRnhDU05HMEZsWTZsY3BYOTktX3ZVV3llUklrVThJVGlld05aNm9VUzgxSF9jM084Z0hFeGdCU3VTdURtX0Nlam1oMTBDV002ZVFhRTg4NEFKMW1rTFhzeXJSWDNVdGJrOTZld1E0SzNVZlRJb1NUWEZ1NUQyU1lOWkRLUXQxTkxwQjQ4VW1NbVpyNVNsbXdRVnk1S2lKaVd6bHNEV09TQl9Na0ZGM1dSUmVYQk95R25nUkltZDlv?oc=5",
+      "summary": "Stitch Fix (NASDAQ: SFIX) Posts Revenue Above Management Expectations as Each Client Spends More and Second-Quarter Outlook Steps Up &nbsp;&nbsp; Kalkine"
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "ThredUp, 1-800-FLOWERS, and Stitch Fix stocks trade down, what you need to know",
-      "date": "2026-12-03",
+      "detail": "Nasdaq Composite Stock in Focus: Stitch Fix (NASDAQ:SFIX) Rallies on Spending Per Client",
+      "date": "2026-12-13",
+      "source": "Kalkine Media",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fbc12fa154b7e875cbc45cc0e71fa&url=https%3a%2f%2fkalkinemedia.com%2fus%2fstocks%2fsmallcap%2fnasdaq-composite-stock-in-focus-stitch-fix-nasdaqsfix-rallies-on-spending-per-client&c=435392833843882511&mkt=en-us",
+      "summary": "Net revenue per active client rose from the prior year, and the active client count was nearly flat from the previous quarter."
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Narrows Loss in Q1 as Revenue Per Client Grows 5.2 Percent",
+      "date": "2026-12-12",
+      "source": "SGB Media",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdHY0YVFJNE9CNUc3X1Y2dklUSEEyMU9FSzd4VWpLNG10SU9ua0tZdXQ3RTBFcFd0TFpMNVh1MFAyVS1OaE0ySG1zb2VQLWVVakJBc3ZZdVZsVUlaQm9nSi1oY3NIYy1UQ1JkVWxVZy1QanJjM3REZTBMY2lxeVhoZU90M0J0dHAxNDBpRmk3Y0phWURKTDVF?oc=5",
+      "summary": "Stitch Fix Narrows Loss in Q1 as Revenue Per Client Grows 5.2 Percent &nbsp;&nbsp; SGB Media"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Analysts Offer Insights on Consumer Cyclical Companies: RH (RH), Stitch Fix (SFIX) and Ralph Lauren (RL)",
+      "date": "2026-12-12",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVmgzLUtqbUVQVlBGN2o3cmg0WEE1VVVBaDJWNWE3Tkw5VEU4OG1YX0xqRHNlWkx5TkxUZEE2RDFuQzhMQXVpLWtaVTNWU2RCNnczQVUzX0pWWHhXa3RlSkhfS0NFVE5Gd0tMSGRkaHZxOE1JbHhvdjBTTlhXRjJIdkRNNVVPUktJYXZSNEZiZ2d1UlBPUHFJSlN3MHdmclc2TU13V3M5WEpjVzM2Q0paY0wtN09XcktoVEhxTE1KbTlCa2pFY25nQnhzT2RkUGltM1c2Zm5tU2NvZ1AyRDdPN1laSFBmS2FxUkN6b0ZhZFNHcXI4UkpiVi12LVNaSEk1bnF6VU82WjhBNjQ?oc=5",
+      "summary": "Analysts Offer Insights on Consumer Cyclical Companies: RH (RH), Stitch Fix (SFIX) and Ralph Lauren (RL) &nbsp;&nbsp; The Globe and Mail"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Why Stitch Fix Stock Popped Today",
+      "date": "2026-12-11",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbjMtQl9BZ05FRUgzbU9IVjU0SzRYLWpVWmV3bmNQY2FrOV9IZzNBWTF4UkJaUUMzcHY1TUpLQlBkQXpRUk1wRVMwcUJmbEw0ZUJKMWVwaVVRZ3hlcVlfS05HMDRnWUg5QlNkWEM2M2hQM1dOVXdBY2Exd2NEcXZVSHdn?oc=5",
+      "summary": "Why Stitch Fix Stock Popped Today &nbsp;&nbsp; The Motley Fool"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix revenue falls 3.7% in Q1",
+      "date": "2026-12-11",
+      "source": "FashionNetwork France",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMWU4c1NDUl9PSkNJOHdoQzZnNU5tc1JWVGhBM3JRR2dycHpuVnF3LXdHazdBa3VqOTcxYXo3VTRVbnpMQU1kNnh6eWpzMDNrNUY2N1JuLXM2N2xuSG5VQ0NNTG1qVjVobV9IS2dMVUFhanZNUG9FNFBhSFh0MDIxaXNEb0NlazRyd2c?oc=5",
+      "summary": "Stitch Fix revenue falls 3.7% in Q1 &nbsp;&nbsp; FashionNetwork France"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Woos Holiday Shoppers With Shoppable Gift Guides",
+      "date": "2026-12-11",
+      "source": "PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWUxsTFZCQWJyWVJwblJqNFBPRFJvWk1SSWlBUU9fV3VQTGdwNGQ1Vk53b2VSZGppZnVHbEt2eE13aUFQek1JbDRMTm1Qa1lLeHZicFNiLVE3cENBYkJtNGtlYnhIZzU1WUpLUEZfaDBucmxOTUFvQXJuYUxudnZmcjByVXBSZjZiN1hMM1RaeVdLMDl3TV8ycThrYU4tUQ?oc=5",
+      "summary": "Stitch Fix Woos Holiday Shoppers With Shoppable Gift Guides &nbsp;&nbsp; PYMNTS.com"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Stock Jumps as It Promises Positive Free Cash Flow",
+      "date": "2026-12-11",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVVFjVnFoeURYeGVWUzA1U0VtZHZvYXdyN2RuYU55X0Q4RHg2bWVYR2tsVkxsb0F0TDA1S1RZb3JsM1ZqbmFrU0hCVi1CaHQwLUdWSWxSOTVQYlYtVUo1Z0NyR21tdzM0U3BKZ2xCbXhLMnBIN1YyUjJpNVdLZjR2TXU5WEhscWgzMVlRNjJWT0xMUEtiRXZVOHh1WERnVXNBUTRybmNmN2I?oc=5",
+      "summary": "Stitch Fix Stock Jumps as It Promises Positive Free Cash Flow &nbsp;&nbsp; 24/7 Wall St."
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Releases Q1 2027 Financial Results",
+      "date": "2026-12-11",
+      "source": "AlphaStreet",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUTlXcS1QR09fUS1zYk1UU0lxM1ZyY2dNUEpYV2FPaVVzbUZaTFA1N1NjX2M3RnFmbkU3cWtQaENyRlRLQzF4WjBabEdyX0xHbENoeU1mVGd2TC01eVp0NW9lSkVnaGs2QUtYSnVZbU5VWTBuQmNudzBjT051OFg5QdIBgAFBVV95cUxQUTlXcS1QR09fUS1zYk1UU0lxM1ZyY2dNUEpYV2FPaVVzbUZaTFA1N1NjX2M3RnFmbkU3cWtQaENyRlRLQzF4WjBabEdyX0xHbENoeU1mVGd2TC01eVp0NW9lSkVnaGs2QUtYSnVZbU5VWTBuQmNudzBjT051OFg5QQ?oc=5",
+      "summary": "Stitch Fix Releases Q1 2027 Financial Results &nbsp;&nbsp; AlphaStreet"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix: No Reason For Post-Earnings Surge (Rating Downgrade) (NASDAQ:SFIX)",
+      "date": "2026-12-11",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFFNa1BkNzFjTi14WUVZQzB1ZTN3VTdXbGEzVWhfSDI5U2Y0Mk5oaUl6OFR1aXJ6VkwyV0VSMlZBeGx6WVVNcHl1VmtVMW9CVm94RHdYd3NsbnJ4cG02QUNvRHhMMDJVLW50UjdqX1k5MThEb1ZnZFp5WUdOOGlYVV9iZXJLajJhSFNaY2xtQ0p6SmNUeU4tTm9iY1E0X0hrNzZsZA?oc=5",
+      "summary": "Stitch Fix: No Reason For Post-Earnings Surge (Rating Downgrade) (NASDAQ:SFIX) &nbsp;&nbsp; Seeking Alpha"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Beats A Lowered Bar As Client Metrics Firm, But Revenue Turns Negative And The Full-Year Outlook Stays Put",
+      "date": "2026-12-11",
+      "source": "Finviz",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRnVOTWpxTENfVmZ3eTB2N1BQamRMM1NONW92eVp5TVJCWlY5a0VhRnZ2TTNkT1lIZ3NSbUo5YWxmeFVnR0tPTGFXQWk3amxjd001MlRXZEo0Mkw0bUgxUU4zbm5KYTh0c25Bc3NnRVBnVE0yTi0tWlUxUVFMUEw1YkVnbU1KZEVJMk5paGc5R3ZTdWRRNzdTN1l4R2FvQXJzQVh1ZkhQbTM2S3AwUTJjV2pfMkdsRjA5dTNZODdtVEdvNWt3MWdMQnlGdmZrNkpLQkxPd2hsZmNaM0NUM3cxZQ?oc=5",
+      "summary": "Stitch Fix Beats A Lowered Bar As Client Metrics Firm, But Revenue Turns Negative And The Full-Year Outlook Stays Put &nbsp;&nbsp; Finviz"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix (SFIX) Q1 2027 Earnings Call Transcript",
+      "date": "2026-12-11",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdzY1QWRZOXhhR3Y2Y2JuQndHdk91NWtTbW9DcjY3bUljR1VqRlBKTkFOY3JRZURKT00wTWJESE5HajNJcU1RRThpMDU3WDhoSDlCcEtRN194VW1TOENFd19IcHJnOVg2dU5NMzVjNjRycDBGdWk1SmRfUWt0RkxzSVFzazNUaUFZMmlOa2xUMXprWjdGaFY2aFNYMnJVMUNSaHZ1SkRmU0F0dmM?oc=5",
+      "summary": "Stitch Fix (SFIX) Q1 2027 Earnings Call Transcript &nbsp;&nbsp; The Motley Fool"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Why Stitch Fix Shares Are Trading Higher By Around 12%; Here Are 20 Stocks Moving Premarket",
+      "date": "2026-12-11",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZVN4eUtDb1NYdUFINmNNemJYTUdxYUFZRWlqYzFMT3NwNWRoejZDWXZyMHN2dTRPd3dETkRCWS1BRXFBWmNEb2Q5dkU0Z3RLSWc2OHpIUktSTGY3anl6RUlWWm8zOUdVdWFzLUJ3WXlvZ0Fna29YT3c2ZzFUS3VVLVQ4OExBejlzdWMzaUVpdXpKMm16RXlNTWRBUnF1bTY2UTFsMnVOYjRMY3NaR2E5bDg2TnhSQlJOdmFRSFFqSHFXM3BmMkVWNlhZR0lLcWZfSEhXOXRjNm0xTF94UkFHaFFWRWk?oc=5",
+      "summary": "Why Stitch Fix Shares Are Trading Higher By Around 12%; Here Are 20 Stocks Moving Premarket &nbsp;&nbsp; Benzinga"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix: 3 Key Takeaways for Long-Term Investors",
+      "date": "2026-12-11",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2IwOXk2ZUZ6TE03OUxkLXo4a1JzRmRBaEJLa0lmY3FmZmlQaHM1S3doSzlqVkxXYVJ2MXJnNWFzQXk3VnJGcHFjVzFjeDUxZ3gzbEVTdXlGWi0tci1tMFQ3S0VtdEY2RG00VkJrdXJmYUpSU0lMMG85WmV0ME9TeGJoYUxwSjBRdHhnS2Q3WDBNSkFESWc?oc=5",
+      "summary": "Stitch Fix: 3 Key Takeaways for Long-Term Investors &nbsp;&nbsp; Yahoo Finance"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix shares surge after first-quarter earnings beat and upbeat revenue outlook",
+      "date": "2026-12-11",
+      "source": "Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVXBZMVNVamlPTU1SY1Nfb05YekpLeUt1VlZ0UzYtVmNBR2xWS1FBNkNEVEdyZXd3ejVaaUYyeU9kSnNzOFVkcVZnRG4tdkNNWG9DRE9UZGZDUFVQb2hZdU1CU2hJXzNlQmVvbjExa3hkdk9LYnozdUZhM2g3cUpzbEZLdnY?oc=5",
+      "summary": "Stitch Fix shares surge after first-quarter earnings beat and upbeat revenue outlook &nbsp;&nbsp; Yahoo! Finance Canada"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix, Inc. 2027 Q1 - Results - Earnings Call Presentation (NASDAQ:SFIX) 2026-12-10",
+      "date": "2026-12-11",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb1h3YUZNajVRODhyZlZ0QW9WR2VYOVQwZl93clU1VEpCZFZVdWNvSlgxaTBTRkZYaUlBaWRQeWFfYnY3cGdJWkJTdUxkNDlnc1ZwZTdfdzFYcnRoN0VnUFNCeHpaSDV0Ml9pZldtVzhmVkk3eDNBUWJodVVmVUFGZ3pRQjdTM0g4cl9sVi1uUkcxTzRKZEJzeEhYTDVKeDA?oc=5",
+      "summary": "Stitch Fix, Inc. 2027 Q1 - Results - Earnings Call Presentation (NASDAQ:SFIX) 2026-12-10 &nbsp;&nbsp; Seeking Alpha"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix, Inc. Class A Common Stock (SFIX) Stock Price and Data",
+      "date": "2026-12-11",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoMzhyTDhzLUlkY3RsRkVMbkQzdndERUliendfVHpFeVJwNTNkVDBlMldMWTVfdEtRNUxTLVZzRW1lRmR3SG1oX19WOFZzNEJGWmY3UFZVcnBkU3dRRHRfYm1heC1RaEl2?oc=5",
+      "summary": "Stitch Fix, Inc. Class A Common Stock (SFIX) Stock Price and Data &nbsp;&nbsp; Business Insider"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix CEO Says Clients Want Human Stylists, Not a \"Pure AI Solution\"",
+      "date": "2026-12-11",
+      "source": "AIM Media House",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFdlMzN4TnlybWhlZGdoODhnMVo3cWlXcGJ4VkNsTmJsSDFMNGpSUjREdXZ4aU9wOHdCR21HR2lwOU9fbEJRLXVUU00tM3hmUmxjUlVXTjJ2VnIyTlF1VWZDaHRQZ192aXJULTFfdGtSemQ1WGRZQnBzQWVOT05URUExT3RDUGxNTTA3VkgwS3JTemZxaG56UHVFYWtrZEFfNGxGbXJ3?oc=5",
+      "summary": "Stitch Fix CEO Says Clients Want Human Stylists, Not a \"Pure AI Solution\" &nbsp;&nbsp; AIM Media House"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Why is Stitch Fix stock surging today?",
+      "date": "2026-12-11",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHhSckhxZDREb2VtWDV0a3IzaDBfWWlHenREMGQwU2Jvd3E1TjVLYU9yUEszWHJGV3RrYno1UkxleDJfUTdjbmJjNjhiZHFCb3Z6VVJHemJoeFM4bkpsZWl3cDVJcUd3eVBodTV2cTZRVmg3V0hFZUhXNXQ1THdSUWJzVUVMLXRVeTJQODhOTFFfQ0pNenpKU3hMaFhJQ2F3?oc=5",
+      "summary": "Why is Stitch Fix stock surging today? &nbsp;&nbsp; Investing.com"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Q1 Earnings Call Highlights",
+      "date": "2026-12-11",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ05nUE01d3JpTkxMeFBrV3N5RXJzNW9BVXlMWGNiWm9MVXpKNmtaeTBUX3JnWFZQUm1weHc4cFVXMFNUQmxGeXluVU1iRVkydkZBdm9sMGJEY2ZVSkt0QllMOVhHbHlNaHVidkxUUl9pay1QQTVxYzNNbU5oVUhxZUlLMGJvUnF0V3JxUDB0ZVNYVEF5U3RIbTFDTF9feVk?oc=5",
+      "summary": "Stitch Fix Q1 Earnings Call Highlights &nbsp;&nbsp; TradingView"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix's Gross Margin Expands on Transformation Execution -- Company Talk",
+      "date": "2026-12-11",
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmVwQW1aRm1JZm1BV3JCWXpkczVXLWs2b290ZEpBdFppc2ZNY09JanJveHkwWFpHUlU1YjEzMlN5NzVFbzJqaU1TZktYN3BRZ2tjck9OZWNZQUNWNlJvUnc1ZVBNQXBOZXlUbFA1VE1xYWNWNjFSQlhzU1dCMEN6V3JpX2VmdndabXV5MzRZX1JMX3ExX1hWR3NidlhHdERSUXVsdnFlU1psaXliQkVYQ2hfaw?oc=5",
+      "summary": "Stitch Fix's Gross Margin Expands on Transformation Execution -- Company Talk &nbsp;&nbsp; Moomoo"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix stock surges after a quarter that beat low expectations",
+      "date": "2026-12-11",
+      "source": "Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUXUxSWxHcURaOFlkQjAtZGRwVUt4cFIxSDkzd1VJYmptVHItbk5IUXo2Y3I5ZmlVcTFSNmhIOEpfdUNhLWM2OVdOOS0zczV4SkwtalkzRmRnMmo1eWhpZzlIUVVfTFV2bnJfLURsYUNZSlFlMDB6QURzanl6b09hQXJ4MWdCS01BbE9jTXgxLUctSkl1THhMNW5n?oc=5",
+      "summary": "Stitch Fix stock surges after a quarter that beat low expectations &nbsp;&nbsp; Startup Fortune"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Q1 revenue falls 3.7 percent as active client base shrinks",
+      "date": "2026-12-11",
+      "source": "Fashion United",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcDhHWkNrTTNGSVJlMVVaYzUxTFU1M3AxMlAxVTFyd2NRTF9ucktSNHNnT3djelRQUElrUThtM2JjUllyZC05YlI5ZjVBT1JBV1ZiV0FLcXFDYjh0VmlybXNJb2psbG1lMUxjOVd5Q1Q3OGN6b1RSRWNWOXdDd01aX2xoM1JOYmZxejA4WmNDVjVCRHpmSjdUN24yZVJWVV9pTmFsdm9yT2NRcjNwaFBwdHhBMmxrY2hpVHVCQmRWeEs?oc=5",
+      "summary": "Stitch Fix Q1 revenue falls 3.7 percent as active client base shrinks &nbsp;&nbsp; Fashion United"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Shares Jump 43% as Beat-and-Raise Quarter Signals Turnaround",
+      "date": "2026-12-11",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pX3J2UUZmeDdZV09jQTIxaUVZbVpieHZjdG12TzBQeXlKMlBBV3hzcUdyc1FzcHNmcFJMR3E2dEhPZzZGZ19UTlRqRlM2WGhxR0VsTWd3YVdlMW1sZVdWR2dNTFlOTndtREFWT2hUbnAtWGVoQXc?oc=5",
+      "summary": "Stitch Fix Shares Jump 43% as Beat-and-Raise Quarter Signals Turnaround &nbsp;&nbsp; BigGo Finance"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Why Is Stitch Fix (NASDAQ:SFIX) Up 15% After Hours as Its Quarterly Revenue Beat and Guidance Clear the Bar?",
+      "date": "2026-12-11",
+      "source": "kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdGV1bUxTSFlCWUNfU1JlR3Nmb1lDa0FwaFVkSndIYUloSlYtZ2U1SkNBOWs0cldJeVI3NWJ4aGRZdU45MEVrSk9qeWFMSTB0ZmM4X0kyUm5HNXcxaU50bnZadXRJMTJSVGVDdURYNVFNQUwxd2RUaHRtNTVTUy0zUHhSNkpPUndhUXctVHdpTzdBQkplMlM0X21DNjBoYktoazk1clVkVndtZWEyMGg4N3huY0ljUmlCYmZWa0c5Slkzcy1oNUxPaGZNZEJ2UlE?oc=5",
+      "summary": "Why Is Stitch Fix (NASDAQ:SFIX) Up 15% After Hours as Its Quarterly Revenue Beat and Guidance Clear the Bar? &nbsp;&nbsp; kalkine.ca"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Mizuho reiterates Neutral on Stitch Fix stock after Q1 beat",
+      "date": "2026-12-11",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS3pMckplWnR3SVFrTUk4cHFyVFhvV3prLXdLY1ZRNXB4R1h3TFFlc1JJOUhPczE4WklISzIydTFTZ2d5b1g0ZUVkX1h1ODh2R2Jtcko2cFh0TDJfM3RPb1o4aldzQnh1T3FmV0VMQ19qWW5CLWpXMHZjXzEtVmladElsbWZseUFqOVlYSUR2MkJuNmgycERGNmpvdnZLZUtCaUxyRTNxeDBiM1pabW8xc1IzWGhPUUtQUjZR?oc=5",
+      "summary": "Mizuho reiterates Neutral on Stitch Fix stock after Q1 beat &nbsp;&nbsp; Investing.com"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Q1 2027 slides: revenue beats estimates, shares surge 13%",
+      "date": "2026-12-11",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRmpZZG9XVHAyUDd0RmRxMGJ3VnUxSmlyc3Yya1l0eU1ERmhZeWZ5cWpBNktfQ2piU3ZfQmJzRWVKWVBCLVJTRDRHbnhRWWx3cFNFTHo3WXQyNDlOYktwbFBkSFg3cUxndkw3NURXZjhEZ0kxZW1KRXVxUC1SdGFhWkRzTzF0Z2swLUJRSmNmekVBZGZUNGNqeG53MEF3dVI1TV9oM1kwRDhaZkN5bGVMMmwzb0ltS2lTb0FkeVExUQ?oc=5",
+      "summary": "Stitch Fix Q1 2027 slides: revenue beats estimates, shares surge 13% &nbsp;&nbsp; Investing.com"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Why is Stitch Fix stock surging today? By Investing.com",
+      "date": "2026-12-11",
+      "source": "Investing.com Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnVZdEFOeFctdjJEc3lMSkpkSmxZX0d2eENqSnktdDQ5akNYYTlVb1hodDZPMXpRSzV2YnNMdzFHY0VnM0ZqWXZBYUZORDN0enBRZGV4YldMTmg5X0NtMWtaRWV1RWVRZ0NxaGRkOW1KYTAzRU9QMVNJOFdxdlpVTkl1clBSUW9xYk43dF9WNG5PNmpFZ3dVUXdUSkNEUDQ?oc=5",
+      "summary": "Why is Stitch Fix stock surging today? By Investing.com &nbsp;&nbsp; Investing.com Nigeria"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Why Are Stitch Fix (NASDAQ:SFIX) Shares Rising 15% After Hours on Quarterly Revenue and a Brighter Second Quarter Guide?",
+      "date": "2026-12-11",
+      "source": "Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcldLeHB0UDZkME1yVnNEenFPeldhYVg5c21NSnZBOWUxY3dHQlg1eXpVcjY0WUJfMm1ydC0yajB0d3FXdmhub09Ua3dVN29mR3N0SGVNVzloRnVhNkdvbW9oT1RjZC01TTJVWHdUaVFRTDQ5NUtKS2tWUk53c19mNVpjV1NpTm8zSWRuNW45ZW81ZXlLa3A5M3dPMzIwaHBIVUwxVXdOa0FUQmxSaFNXQTBSWGJuQWZJLThncWllY1k4SndXOHBES1NzOWdRRk5jeGgtRWR6dlRabGNVYUVXb3A2eHA?oc=5",
+      "summary": "Why Are Stitch Fix (NASDAQ:SFIX) Shares Rising 15% After Hours on Quarterly Revenue and a Brighter Second Quarter Guide? &nbsp;&nbsp; Kalkine"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Q3 CY2026 deep dive: Client engagement and assortment expansion drive positive momentum",
+      "date": "2026-12-11",
       "source": "StockStory",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU1VfMEpRbUR0bXpLMUdSc1ZJcG9OdWZXRHp6NGN3czFaZ3Nzd3VQODUtVmJqa1dvcGc0dFg0VThPbGtCM2JVdWRTMjU1MGtRQnNoRGJNaVVZZXJyeVFUMkxVMlNmQVZCQ3pBclcxNGFScm1SUXlZU0FEUEhYa1Jwa0ZndEYzVjlBWk5POWJxYVc1S01sUHA1V0U3cUFEZ1R3am5mQU1IbTZ5Q29YMG5QSVNaUnpvZWRvMjdZTjBENFBXcy1mVk5pVXpMazlYeDFjYVhRbA?oc=5",
-      "summary": "ThredUp, 1-800-FLOWERS, and Stitch Fix stocks trade down, what you need to know &nbsp;&nbsp; StockStory"
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTzJ6ZGRYeDBhS2xVWHNWOHBzOWVzUXJ3Y2xSbUpnVVcyTGowa2toWFJIOGRWZEdoUy1QNk9jU2k0TmdfLXZwR1hqeHhqaUVwMk1kWnh1VndPaHhLUmtQSXdCa2o3ZG05bzVxRlY2WmFhRFdtTDA0dU9wcmtuTTN1OUJQS2JJbFFLR3p4S2JpR2taRVl5azB6MDZnQ3VIZmlLeEtkRlBJQ3dwMFZqdUtkQUJuX1V4elljTURWMTd2R1ZRWVJ3dmJ4Q1VwRXJ3Tzg4bldmOXpIT0xFQ0JIb2sxVG02VGw2MGxYLW5fYjExTDQ4S28?oc=5",
+      "summary": "Stitch Fix Q3 CY2026 deep dive: Client engagement and assortment expansion drive positive momentum &nbsp;&nbsp; StockStory"
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "Stitch Fix (SFIX) Projected to Announce Quarterly Earnings on Thursday",
-      "date": "2026-12-03",
-      "source": "MarketBeat",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdmduRWJ5RE5hcnhZaTU5WkRXQUpZUFNmLWtpZXA2OUdRUVM5dGk1YTBzeW82Vi1WU3kxdElPbGpDNExSM1oxNVR4VGE4ODBHZGJlQ2h0eFFhektRWXZXVFFIR1ViY0VGYTJBXzVtaXBmSy1qUzJaWXVRVlJxYUs3ck5UNkx3SGFwQXZfdDJ6dHJuMml6bUlubjludVRtNDgtVXBLdWhhT1M2MXc5aEMwTXRKT0FKRzl1ci1zQ0hCUXdyaVRSSE9say0xVQ?oc=5",
-      "summary": "Stitch Fix (SFIX) Projected to Announce Quarterly Earnings on Thursday &nbsp;&nbsp; MarketBeat"
+      "detail": "Stitch Fix jumps 47% as revenue per client rises 5% and results top its plan",
+      "date": "2026-12-11",
+      "source": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQXZtRGxnenJDS3ZydXl6aTRrbFV6c1luallUczhRSng4UFpJbTJhWnplZ1RCWDFPTWxab25mUS14VjdXdGEwTWtXekdsVXItS1Zuc1d4WU5MaTdWcGxKZ1h4WENUVGlUWTA5b2JiQ1RRSGNHVFkwTXM4dGdyMnAtbzhDcFU2eTRuSk1IZTlNTUhxUkJOMDZsQVk1VQ?oc=5",
+      "summary": "Stitch Fix jumps 47% as revenue per client rises 5% and results top its plan &nbsp;&nbsp; MLQ.ai"
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "Stitch Fix Q4FY26 Results: Revenue misses, FY27 guidance disappoints",
-      "date": "2026-12-02",
+      "detail": "should you buy Stitch Fix stock after earnings",
+      "date": "2026-12-11",
+      "source": "Startup Fortune",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN3Fxd3R2cWF5TDI2VVJOdGVaM1lZeW9MYktYWm52RUMyQnhfenZ2YkVtNlU5U3BJZ3NhN0E0eHl3d0tSblhKMnhaYVNmUnJGRHYxVE40U19seUl6Y2h0U0ZGWmQ1TlVyXzRfc1NxazdRQkladmFzMEEzSGFvd1lMSERmYUY?oc=5",
+      "summary": "should you buy Stitch Fix stock after earnings &nbsp;&nbsp; Startup Fortune"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Shares Soar After 1Q Beats, Outlook Signals Possible Return to Growth",
+      "date": "2026-12-11",
+      "source": "MarketWatch",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fbc12fa154b7e875cbc45cc0e71fa&url=https%3a%2f%2fwww.marketwatch.com%2fstory%2fstitch-fix-shares-soar-after-1q-beats-outlook-signals-possible-return-to-growth-266e1f2a&c=12552952013335874935&mkt=en-us",
+      "summary": "Shares of Stitch Fix climbed after the company reported better-than-expected results for its latest quarter, and forecast a potential return to sales growth. The stock rose 42% to $3.15, hitting three ..."
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix, Inc. Announces First Quarter of Fiscal Year 2027 Financial Results",
+      "date": "2026-12-10",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONzZ1eFFvOWotd296LW9HazR1YlJMZmY4WVdGeExkYWZ0V3E3dUZqVWZnLTZSUFRQZmVwc0ZqempOUzlwZm9SNk5kLWwtNGlWZ1JwQnNrZ0twb29ndmw4LTdLd0YwZWJYY0g0V19HdDE1Vk1WWWVIREtKRS1qTmxmTjg2Q3paYXhWcVZEUE5NT2RfQ1dnMDNkUHNRTnhITzhxN3Z2WlNna18?oc=5",
+      "summary": "Stitch Fix, Inc. Announces First Quarter of Fiscal Year 2027 Financial Results &nbsp;&nbsp; Nasdaq"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Sales Per Client Rise 5.2% Off Smaller Base",
+      "date": "2026-12-10",
+      "source": "WWD",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaGFudER6eHJLVHdzRjBiTTloVUw0NzdCVmt1MnBZakVycklaY0l0TWZiY21RRno3MG10aUpMdVMwUzNVbDlPTXhOQUlqY21BcVQ1emRFd3Q1VU03M1AzVkkyZEplemlsdnlzZVpIVFQ4M2luMzd0QjFzR0dpX2tzcGhfUXJWVm5Galk3WHFEUFdZa3JmMHNzWG1na2Q?oc=5",
+      "summary": "Stitch Fix Sales Per Client Rise 5.2% Off Smaller Base &nbsp;&nbsp; WWD"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Stock Rallies After Q1 Earnings — Here's Why",
+      "date": "2026-12-10",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWhydWhHQndEeXdXVGVWY3V2TEJmcWx2Szg1LXQ0eUVKQ3pDZFBNUm5EZTUycGd0RmkxVlpNRGRnbncydE4wUFlTMFJaUmpnVnBPNjdhYXZPYjdlRDhYMmIyYmpYN2lGel9oSnM1SlAydU5mSDZCRFpxcGxUWnc2R19CNXQ?oc=5",
+      "summary": "Stitch Fix Stock Rallies After Q1 Earnings — Here's Why &nbsp;&nbsp; Benzinga"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix: Fiscal Q1 Earnings Snapshot",
+      "date": "2026-12-10",
+      "source": "KVUE",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRldzOERtUDN5NHp5TEJRbjRERG9fYS1SZXRyQWFNb2hWa0lzalZEQlhjQzdTeGN4cU45OGRwZFdQR3REeXFhamF6aXhOeFhKNlJIdW1UcUVLRGhvRzFPZDJJcWZBT1U2cE5wdFBUQVlRYWk3Um9MREhfWlpYN1lFUmFXRTZTS2E2c2pEalpSOWVYUklpSE9JdGJyYmFBeDdSbUs5Yld1UWlIUS1xOFpwT2Y1b3VqM0U3VENZbnRvZXdrZ1NlN21YdU53ejNOY1lVUnc?oc=5",
+      "summary": "Stitch Fix: Fiscal Q1 Earnings Snapshot &nbsp;&nbsp; KVUE"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Q1 2027 Earnings Call Is Live",
+      "date": "2026-12-10",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDJVdVhGTkVKZjNSWmY3eFByY3RWUVFrTC1VdU5QM3pFMjRtNU5Mc0pfamUtM2JXamhQS3lOLWVENE14bV9lT3I4SF9hZ2VvNnJkb3lqTmZmdURFcHp4UVFqZkRWczNMdnRPOWVxejN1NTBzQ0liQk44WjlyaEdqQXJSVnl3Z3FyMWJHbXNZdlptLVA5U3dwQzRLUWN2YjByOFBKUVl6UjlmMENHNkE?oc=5",
+      "summary": "Stitch Fix Q1 2027 Earnings Call Is Live &nbsp;&nbsp; TradingView"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix 4Q 2026: Revenue $329.41M, EPS ($0.03) — 10-Q Summary",
+      "date": "2026-12-10",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUDc3V3kxVi1yWEItcEtWUHZ2TnZZMko4aW5RSGh1NzQzdFVqYmFZLXlRTGZvbEJ6TlN0STNpSEtXeG4wZkJURTU2Y3ZMT2otRVZtVFYyRlEtQVo3WjFqb3RsTTdQY3dwc3RvS0x6a3lKOWZ1M2lyTFVxOGhJUjR6SVhLZ2QxUXlPdXQ3T3ppRDMtV3JKY3doblJKdVlKbkU1b090N3l4T3loRHBod1B3ZHhnWFZMWHNCdEE?oc=5",
+      "summary": "Stitch Fix 4Q 2026: Revenue $329.41M, EPS ($0.03) — 10-Q Summary &nbsp;&nbsp; TradingView"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix climbs 15% after hours amid Q1 earnings beat and Q2 guidance (SFIX:NASDAQ)",
+      "date": "2026-12-10",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORUFFd2RabXFQTkdLUHBEaGtPUEtob3ExUmxYX05BSkxWZW1CRkM4T2VTVlEwTUhPdU50cE9sV2JEUWtBa1RWYU1jX3JaSUV6Vlk3UU42TVAwZWJsU3E2WktwLVEwQmtWMGNfZ0FwVTB0RkxKczRoLU5rS1Vndk5oWG5LNThVTWVpYkRPemYwcDIwLWFIMm5wNXJySzVMdFd2SzBpeFdnelBzQXJCbVIyZDNSYkVEWFk?oc=5",
+      "summary": "Stitch Fix climbs 15% after hours amid Q1 earnings beat and Q2 guidance (SFIX:NASDAQ) &nbsp;&nbsp; Seeking Alpha"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Reports $329.4 Million Q1 Revenue and $6.1 Million Adjusted EBITDA",
+      "date": "2026-12-10",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPclpjc0k1SEJNeGdMVzVuZ2luUHhCY2w0SGRORy01azFNcGpvYkZLbnAzVXZRaDJ5aTA5bGwxZXRySld2bnI5UWxKWXVJOWZxWnY3NjNuY3hqa2N0TElJdHBhZmpHWHlrRGdMVzdKMHZXdXAtUWpCR2QwV3hDVnF0cEhNOWV1RTVvWGh4OFN4bDduMHRmUEs4NERlUVpRMGpod192OV9GWXhwdEdhdHJubDlwVU9wcFF4WmpTUndNMUlSZnY4bGJtZmtvTFpXVnFpS3VF?oc=5",
+      "summary": "Stitch Fix Reports $329.4 Million Q1 Revenue and $6.1 Million Adjusted EBITDA &nbsp;&nbsp; TradingView"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix, Inc. reports results for the quarter ended October 31 - Earnings Summary",
+      "date": "2026-12-10",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRGM5MkdPUzItSlpiZnJNWHNwU3ZneWlkdE9fWC1uWlpNQjVlV1JBV21Pd3F1Tm9lbU5PMEllMDF2MFIxQXlINTltQVBqOV81aFB6RTB5UzgyTE1PSWp6d19SRVRxd0R3eU9kM2QwTFE0MEl2QWxLa1VCSERWTDlsTzV0SXVGSTZOUU5Rb0RSREd0VGRhVG1LclljcmoyYlA3RG11MERaQjRZR2NISDFadlh5dXluTUpmNVZnYjh2RGk0d3RkT3lISGkwZUtMdGtMYkZ5R1hlNUxORGxteUNiSlYxZS0?oc=5",
+      "summary": "Stitch Fix, Inc. reports results for the quarter ended October 31 - Earnings Summary &nbsp;&nbsp; TradingView"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix, Inc. (SFIX) Reports Q1 Revenue of $329.4M, Down 3.7% YoY",
+      "date": "2026-12-10",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc0F2Q1FzMy1VZWhKbWtpS0pMdGlDcVRUcF9ua3hELWhxbDFEMDF1NzAycFluUVJqSmN3TWxQYVA1el9HVGVPbUxhTFJnQUhaR3I1T2V1aFloVmZ6WEozWXNONU5nOW5MRFlQRVhiSzJNRlkxcmlPejJfUFZoUDlIMUJVUWx1VE52UFB1RTNqZFNrSGZMM0cxd2pkRG5JTjgxN2tHeUlfVnV3WmRiWk5Wd0h4MktVejNTWVhpTnB1LUg?oc=5",
+      "summary": "Stitch Fix, Inc. (SFIX) Reports Q1 Revenue of $329.4M, Down 3.7% YoY &nbsp;&nbsp; TradingView"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Likely To Report Wider Q1 Loss; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call",
+      "date": "2026-12-10",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxORU5ENnNFQ2dOVTVrLXZLOXdEMGtMWHMzcktpQWtVcndOZ1ZBUWdrbHdRVXJzMlg1cEI4ZmVsY21FNkpGZ2dOY2RkZWpOR19qMUduWEh4VTJVQzJ4STlJQ0JhbmtlVDdQNnBXTlJFeUhlVWljN0RIVkVEMkZieVVvdjRLZDBCbDFJTUNPQ3MzNmhqMXdyUllTQ2thUjdLdlpvWTN6SDVKc0dqb3FDOXlhcFlVMFNMejdhQ203NFNMTnFmTEpWUXZBbEo5UGs2Yi1yMmpWb0RVZFMxalNybVVhd0NrWHk3ME9PQkZERTAxVHJ5SjNYMlFhZ0xkTnhmSE5RSkJiQjBGVE5rRk9nMi1NMkxxdw?oc=5",
+      "summary": "Stitch Fix Likely To Report Wider Q1 Loss; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call &nbsp;&nbsp; Benzinga"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix earnings beat by $0.05, revenue topped estimates",
+      "date": "2026-12-10",
+      "source": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN0J1eV95SFh6X21GeEV4VHVwakE2WlhMQlpQMmt0NjlRdlU3RlBPSk1sWmlMOEFmdFhjSTZjdzdmdWxjLVVCNjJhRUNIb1JWRGZJaU4yQ3FjWG5SR1NhZ2VpNkIwVE9pWWtwZU95TzY4WWhlVWtpZ3BZYXF3eEZUU3BLS0xrNFRpeVZ3ZDZXQUd5NmU5RmdIUUg2Y3RuU0IwcV9hZmxjVQ?oc=5",
+      "summary": "Stitch Fix earnings beat by $0.05, revenue topped estimates &nbsp;&nbsp; Investing.com"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Announces First Quarter of Fiscal Year 2027 Financial Results",
+      "date": "2026-12-10",
+      "source": "Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcU5meDM1VGFYaVI2eldmQklMQXNCVWVybzBaNVlIUk1wNk84ZmJHc0pjUHZfZUo5LTF5QUJtVGZ5a3ZfRUZNQTdDTUZ4RGwwZl9QRnZzdkdGS3RPZHUxNVhLNU16djlmQnVLcmR1enpZTG9iN1RlQVhHdTlMQVhhU0tPekFFeVk2NVVaOTNPTnFVQmZnS192RmZ3enBaWjZOck5xWEdSVFlyY1M4Q3dObk56RFNhU1FCNU1aRXYwMWZmMjdnZkJzbw?oc=5",
+      "summary": "Stitch Fix Announces First Quarter of Fiscal Year 2027 Financial Results &nbsp;&nbsp; Business Wire"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix (SFIX) Tops Q1 EPS by 5c; offers guidance",
+      "date": "2026-12-10",
+      "source": "StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN203UEVuX1JmVFBYMEdJSXJjdFoxbXJtdm1CVjhYUk1CQWxYaVlXTHNJZ09Kd21GR2RObm1wTm9saENtR0c2NTZlX2xsMjRQV0ZHSDZ0YjhBZnpsX3RrbS12bWx2WVgxMUNPT1NpaWtKWTlpb1JlTzdYb1RkQ21OemJmZkpsQS1jYzVFazY3MWtYdmhlT1JmQ1BLeGRWT211QThxbzM2WG9Ga01nZGVzag?oc=5",
+      "summary": "Stitch Fix (SFIX) Tops Q1 EPS by 5c; offers guidance &nbsp;&nbsp; StreetInsider"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Q1FY27 Results: Analysts cut targets ahead of wider loss forecast",
+      "date": "2026-12-10",
       "source": "scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1VFVXgxZ1d4T05sdGx2MGJDX0I5ZWR1cFlFdFRPc2pfSHdqRnNRTG02enV5ZTJjR1ltdlRNTFVQSV96TkNtc1BhN1M3X2tXWVFlN2xtYlJ2TXJNcURuUlI1WjFpd2VkRUJSNFJyLURHa1J6czNoQnNmYnhaN0VIbEFyb3VzRVVETUlSZmtQZjZFZ2dtdGw1c1pXTFIwQnZxWnFlWUQtWTEtRllNRDd3UVJmWldCSzhhemFDSmFseks?oc=5",
-      "summary": "Stitch Fix Q4FY26 Results: Revenue misses, FY27 guidance disappoints &nbsp;&nbsp; scanx.trade"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUN0UVhvY1RieDh2UlpESTBEZE9FTWpnTGNZaEdTMy1XODg2Z2h1LTdVTWdSSTV1dC1hVlRkajVaM3NqQy1iNkVpbzlOaFNRaV85bWJqdWFLMkcyUFJSM2hZOVhKSE1LdVVrUnVOZkVsNFAyRUlXTVVieEc5ZnVKSm9FeGh1SUcwc1UxUzdSR3N2TWV4aEVsRVZudTg1S1d1NTd6UDJnYUlOQ0VVVm4tUTRjN2lsQ1pFbmc5Wg?oc=5",
+      "summary": "Stitch Fix Q1FY27 Results: Analysts cut targets ahead of wider loss forecast &nbsp;&nbsp; scanx.trade"
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "Stitch Fix, Inc. (0L9X.L) Seasonal returns chart",
-      "date": "2026-12-02",
-      "source": "Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Tc1JSN3o0Nkd0NUVzTkNaMXBLWWl4eW5XRjdES3JNYjd2OTJuY3pzMWdGQVdjZzFmMW1CNHdEWUd4ZHVRM3BQZUltdk5NcUNQVkNLMjlNMVlKeEdtdy00Zk9hSFU?oc=5",
-      "summary": "Stitch Fix, Inc. (0L9X.L) Seasonal returns chart &nbsp;&nbsp; Yahoo Finance UK"
+      "detail": "Will Stitch Fix's Active Client Trend Set the Tone for Three Small-Cap Results?",
+      "date": "2026-12-10",
+      "source": "Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFlLY3kwOVBPVEF3VTJYUkpQaHliYVNINFNlenNnb0V5VURyVXhvTHhNUmdoZ2Y3TDlIM2ppZTJNSFdMclk2aldDR1RBYktNMzFvRThnQ0MyWC1SMVVVWFJOUV9OTzA5bF9NdEFhTUFDZ09MQTdhem5nejNMeHRjZXVaTXVyekZVWjJvc3RMZVhPTk9zUUd3SXJZaWpWU2xFU0tjay1rTW9Cai1sUnhPNWxn?oc=5",
+      "summary": "Will Stitch Fix's Active Client Trend Set the Tone for Three Small-Cap Results? &nbsp;&nbsp; Kalkine"
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "Stitch Fix promo codes, coupons, and deals for December 2026",
-      "date": "2026-12-01",
-      "source": "USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iUnhGSUJnbjF5N0gwV2hUbFhjc2NHc0RSb2FZN3k2V1k3a0pxbW5YbGFOaFM2bnpHOGg2eDNNZGdlOXdKenR5Um45Zk01a0pHcTRv?oc=5",
-      "summary": "Stitch Fix promo codes, coupons, and deals for December 2026 &nbsp;&nbsp; USA Today"
+      "detail": "Stitch Fix Reports $329.4 Million First-Quarter Revenue and $4.2 Million Net Loss",
+      "date": "2026-12-10",
+      "source": "Quiver Quantitative",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVElxM1VuQjh1LXozRThDbDdsRWVoUk52cHFZZlJIY1Z6M1ptRld1eTkxbldYS2pfU1FYT2N0bW5JaEVrOEtWWllfSWZnclhYM05sc3NBZV9adWdjSVBFUG1YdHVKQ2ZVZFVDRUROS1NWcmxhbTVTMHZ6UDZabjM4WFdkYW4wV3BkcVliQjV0UVdFSzdQTE5xeU00UVdjVENqaDhGSF84aHRTc1BFcEZuN1h0Z2hZMEo1TlE?oc=5",
+      "summary": "Stitch Fix Reports $329.4 Million First-Quarter Revenue and $4.2 Million Net Loss &nbsp;&nbsp; Quiver Quantitative"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "What Stitch Fix Has Learned About Serving Shoppers on GLP-1s",
+      "date": "2026-12-09",
+      "source": "The Business of Fashion",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdTRZXzdhckQ3QjEzRlN1OXp6SlpOeXR5d3dEdm55aEp2M3pWYlV3Vnl4ZXZnNE5GWFpuRjZDdHZRQ2FnS0x3VEVaVFpadnNtekZSYnBTX1JMMDJRMmJKYnZNdzBzUHJfYjc5OFFIcGN5eUdEU2NpX3Nmay02cFByb21FZHRYTzBaVW4wRlVEdXZGTGhaT3c5NU5rWFJiVlBQQzBOZHpUQk94NVdJRjBtajJYMmU?oc=5",
+      "summary": "What Stitch Fix Has Learned About Serving Shoppers on GLP-1s &nbsp;&nbsp; The Business of Fashion"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "STITCH FIX Q1 2027 Earnings Preview: Recent $SFIX Insider Trading, Hedge Fund Activity, and More",
+      "date": "2026-12-08",
+      "source": "Quiver Quantitative",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYS13RVF3V3RYXzFhRTgxcHZSbHZ6TWF2cHd1NUdua3B4bzU1LUM2R3p6WEpxYkhzamRaVElpclFqcU9zeHFYN2tDU1ZHMVJwU0U3Q2tGOXhLT3lyY2hMSUtRUmdEa2tIY2Q5VXZ5WU16dm9INTNvLTgwdjFpWnRxdkVLa0NRWmtjTDdTMDJ3NTZJUEFoMXNuNlhPZm5yMjlzUlZtdHlYNmE4ZXQ5M1JvaU94VHQ4eXZLZjg4SEN6blhMUno4cXN1Nnk0YURSRUV4OXVj?oc=5",
+      "summary": "STITCH FIX Q1 2027 Earnings Preview: Recent $SFIX Insider Trading, Hedge Fund Activity, and More &nbsp;&nbsp; Quiver Quantitative"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Q1 Earnings Call Highlights",
+      "date": "2026-12-11",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMW5jZTNkN096Z3FqYVJnWXNCYzVyTGJuTXR5MVI3akxUenA4TlN4OHJxdVdSb0pKajJPNkxMVmNIeEQ0T1VrRU1rSkw2aURfVTVSLUZrQjgxdURlQ2xvZUxhU2MyY3g2S055S3dpZjlwWTdJNmw2ODhXOExnVnJzRDRGeDhMazdZekVCdXVMVmxEa3I4MldpcThPZmJveF9C?oc=5",
+      "summary": "Stitch Fix Q1 Earnings Call Highlights &nbsp;&nbsp; TradingView"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix CEO Says Clients Want Human Stylists, Not a \"Pure AI Solution\"",
+      "date": "2026-12-11",
+      "source": "AIM Media House",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFdlMzN4TnlybWhlZGdoODhnMVo3cWlXcGJ4VkNsTmJsSDFMNGpSUjREdXZ4aU9wOHdCR21HR2lwOU9fbEJRLXVUU00tM3hmUmxjUlVXTjJ2VnIyTlF1VWZDaHRQZ192aXJULTFfdGtSemQ1WGRZQnBzQWVOT05URUExT3RDUGxNTTA3VkgwS3JTemZxaG56UHVFYWtrZEFfNGxGbXJ3?oc=5",
+      "summary": "Stitch Fix CEO Says Clients Want Human Stylists, Not a \"Pure AI Solution\" &nbsp;&nbsp; AIM Media House"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix Sales Per Client Rise 5.2% Off Smaller Base",
+      "date": "2026-12-10",
+      "source": "WWD",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaGFudER6eHJLVHdzRjBiTTloVUw0NzdCVmt1MnBZakVycklaY0l0TWZiY21RRno3MG10aUpMdVMwUzNVbDlPTXhOQUlqY21BcVQ1emRFd3Q1VU03M1AzVkkyZEplemlsdnlzZVpIVFQ4M2luMzd0QjFzR0dpX2tzcGhfUXJWVm5Galk3WHFEUFdZa3JmMHNzWG1na2Q?oc=5",
+      "summary": "Stitch Fix Sales Per Client Rise 5.2% Off Smaller Base &nbsp;&nbsp; WWD"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "What Stitch Fix Has Learned About Serving Shoppers on GLP-1s",
+      "date": "2026-12-09",
+      "source": "The Business of Fashion",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdTRZXzdhckQ3QjEzRlN1OXp6SlpOeXR5d3dEdm55aEp2M3pWYlV3Vnl4ZXZnNE5GWFpuRjZDdHZRQ2FnS0x3VEVaVFpadnNtekZSYnBTX1JMMDJRMmJKYnZNdzBzUHJfYjc5OFFIcGN5eUdEU2NpX3Nmay02cFByb21FZHRYTzBaVW4wRlVEdXZGTGhaT3c5NU5rWFJiVlBQQzBOZHpUQk94NVdJRjBtajJYMmU?oc=5",
+      "summary": "What Stitch Fix Has Learned About Serving Shoppers on GLP-1s &nbsp;&nbsp; The Business of Fashion"
     },
     {
       "competitor": "Essembl",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "1.0.3 → 1.0.5",
-      "released_at": "2026-12-02",
-      "release_notes": "See your outfits on you, and a faster, smoother Essembl.\n\n• See it on you: add one photo and every outfit shows on you. Your daily outfits on Today, any board in the Studio with Try it on, and each try-on as a photo or cut out.\n• Faster: your wardrobe, outfits and Today show straight away, even right after you open the app.\n• Smoother sheets: every pop-up looks and moves the same, and scrolling inside one no longer drags it around.\n• Clearer when offline: if Essembl can't be reached you'll see it, and everything reloads by itself once it's back.\n• Ready for iOS 27 and iPhone Duo: the app fills the bigger screen when unfolded.\n• More accurate city names for your weather.\n\nPlus lots of fixes and polish."
-    },
-    {
-      "competitor": "Whering",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "3.4.295 → 3.4.435",
-      "released_at": "2026-12-01",
-      "release_notes": "What to wear? Already sorted.\nPlanner now suggests outfits based on your wardrobe and the weather, so getting dressed feels easier. You can also plan ahead for trips, weekends and events by changing your location."
+      "type": "website_change",
+      "detail": "定价信号: [] → ['free']",
+      "url": "https://www.essembl.com/"
     },
     {
       "competitor": "Acloset",
       "type": "new_version",
       "store": "apple",
-      "detail": "6.46.1 → 6.48.0",
-      "released_at": "2026-12-04",
+      "detail": "6.48.0 → 6.49.0",
+      "released_at": "2026-12-11",
       "release_notes": "- Connect your Gmail account to automatically find purchases from up to 5 years of emails, then choose what to add to your closet. The import processes only purchase emails, without human review\n- Gmail imports are now faster and more accurate\n- Find a new tip in the store import guide on how to import directly from a product page"
     },
     {
@@ -107,74 +557,71 @@
       "competitor": "Indyx",
       "type": "new_version",
       "store": "apple",
-      "detail": "9.8.9 → 10.0.0",
-      "released_at": "2026-12-01",
+      "detail": "10.0.0 → 10.1.0",
+      "released_at": "2026-12-12",
       "release_notes": "Your closet, built from your receipts\n\nThe email scanner is now available to everyone. Connect your email and Indyx digs through your receipts, finds your clothes, shoes, and accessories, and builds your closet for you.\n\nEvery item arrives with a clean product photo and the details already filled in. Want an even more polished look? Use Enhance to turn any item into a picture-perfect flat-lay.\n\nNo more snapping photos of every piece or typing in what you bought. Securely scan your inbox, then head to the Review tab to approve your items and they’re in your wardrobe!"
     },
     {
-      "competitor": "Stylebook",
-      "type": "website_change",
-      "detail": "页面内容有变动，关键字段未变（可能是文案微调或新增区块）",
-      "url": "https://www.stylebookapp.com/"
+      "competitor": "Save Your Wardrobe",
+      "type": "new_version",
+      "store": "apple",
+      "detail": "3.1.3 → 3.3.0",
+      "released_at": "2026-12-08",
+      "release_notes": "A fresh new look with an updated Liquid Glass design, improved navigation and performance enhancements for a smoother, more seamless experience."
     },
     {
       "competitor": "Doji",
       "type": "new_version",
       "store": "apple",
-      "detail": "1.1.8 → 1.1.9",
-      "released_at": "2026-12-03",
+      "detail": "1.1.9 → 1.1.10",
+      "released_at": "2026-12-11",
       "release_notes": "Bug fixes and performance improvements."
     },
     {
       "competitor": "Smart Closet",
       "type": "new_version",
       "store": "apple",
-      "detail": "4.0.1 → 4.0.3",
-      "released_at": "2026-12-02",
-      "release_notes": "Smart Closet 4.0 is a complete rebuild: faster, smoother and designed for the latest iOS.\n* A fresh new design across the whole app.\n* Your closet, looks, calendar and packing lists move over automatically when you update.\n* New filters when picking clothes: category, color, brand and season.\n* Faster backup: only new and changed photos are uploaded.\n* Many bug fixes and performance improvements.\n* Fixed display issues when the phone is in Dark Mode."
+      "detail": "4.0.3 → 4.1.1",
+      "released_at": "2026-12-08",
+      "release_notes": "* Update for iPhone Duo and bigger screens"
     },
     {
       "competitor": "Daydream",
       "type": "news",
-      "detail": "Sweetgreen director Julie Bornstein sells $460,000 in stock",
-      "date": "2026-12-02",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHd3ckpZdnlCajlKYXRZVVZzd3YwUHhkODhWMzhsUXBYcUg4VVRCY09DQ29aX3dLYVRRWWVKaFBqSzhjVjZTc1o1NHhzN2ZaNXBNOFlkOXBCSWphX2VjRHM5RFhJWWxKNktQNTRDeWhsTEViazFWbExleU44Sm15ckxrZm1wcmVneVFqd1FnanJHZlJZckkxM2YxMzQ5akFrRDZuUlFSS1ZIVjJUXzJpblZ5bnZpeFBnc0dsRHFTMA?oc=5",
-      "summary": "Sweetgreen director Julie Bornstein sells $460,000 in stock &nbsp;&nbsp; Investing.com"
+      "detail": "AI Can Now Pick Your Manicure: Olive & June Brings More Than 100 Nail Designs to Virtual Wardrobes",
+      "date": "2026-12-11",
+      "source": "Fashion Times UK",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPendnaml5RmhUdE1tVUlFdnB2Z0VYdkxWZzBnUFV6c0wzenFIUTV1R3ZZcmJtUXJ1RHFweS1wZnUwRXFVMm9FSnJLaWJGR0VrTmN4S2NDU2VrXy1XZHJOc1p4UG9iZ201VnQ4V0xCbk1ET3VtbHZoMXh6a3pPcFVqWQ?oc=5",
+      "summary": "AI Can Now Pick Your Manicure: Olive & June Brings More Than 100 Nail Designs to Virtual Wardrobes &nbsp;&nbsp; Fashion Times UK"
     },
     {
       "competitor": "Daydream",
-      "type": "news",
-      "detail": "Form 4 Sweetgreen Inc: Julie Bornstein (Director) For: 1 December By Investing.com",
-      "date": "2026-12-02",
-      "source": "Investing.com UK",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOck9mQktTMnJ1RUxodmxBNmlFOTNDQ2hFVHBlMV9RZ3BsWlA2M2VpMVFUdWtUS3hRTDB3QkE1bEw2cUhvYkFpVnM1NEI5TnBNcFdZLTBjQmx5ei1RdXdJcGtCaUs0eUdmZGtVUDdwOEpLVDRNQlhlXzFVWEswcTdQSXA5OHZwTmdublV0WWJ2YlROdE9rTFpyZ0hld1BxU3E2Tkpnako3enhDSHJKN2tKMnBXQkE1UmRYRkF5ZmI3SQ?oc=5",
-      "summary": "Form 4 Sweetgreen Inc: Julie Bornstein (Director) For: 1 December By Investing.com &nbsp;&nbsp; Investing.com UK"
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Sweetgreen Inc (SG) Director Julie Bornstein Sells 35,250 Shares",
-      "date": "2026-12-02",
-      "source": "GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHpFRkRjZmhhZ1Y1YjBPel9oUzFaM25ocEt1VVVpelAtZld6Ny1NbjFJaU1GR3dJR20wVE5aQWlEMmFrX0NvQWhfQUdCQ2dFVWlUX3dqMC1EWUlKcFRHVFpISzhYNHVWdUJCell4SjFVWF92dWppMWlJcU02cjdERGhpdnFOYlBodFhCR0RBZFZTcUJDVFpVaG1rajNfR1J4V2c?oc=5",
-      "summary": "Sweetgreen Inc (SG) Director Julie Bornstein Sells 35,250 Shares &nbsp;&nbsp; GuruFocus"
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Sweetgreen Director Julie Bornstein Announces Intent to Sell 35,250 Shares Valued at $459,896.18",
-      "date": "2026-12-01",
-      "source": "Kalkine Media",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16224ac8194181ad45755de5088033&url=https%3a%2f%2fkalkinemedia.com%2fus%2fnews%2fannouncements%2fsweetgreen-director-julie-bornstein-announces-intent-to-sell-35250-shares-valued-at-45989618&c=14230426392266675253&mkt=en-us",
-      "summary": "On December 1, 2026, Sweetgreen director Julie Bornstein filed a Form 144 disclosing her intent to sell 35,250 shares of common stock valued at $459,896.18. These shares were acquired as restricted ..."
+      "type": "website_change",
+      "detail": "页面内容有变动，关键字段未变（可能是文案微调或新增区块）",
+      "url": "https://www.daydream.ing/"
     },
     {
       "competitor": "Phia",
       "type": "website_change",
-      "detail": "定价信号: ['$129', '$368', '$388', '$518', '$125', '$358', '$148', '$328', '$366', '$1', '$36.40', '$52', '$89', '$175', '$205'] → ['$8', '$2', '$4', '$9', '$3', '$6', '$1', '$850', '$995', '$14', '$500', 'Free']",
+      "detail": "定价信号: ['$8', '$2', '$4', '$9', '$3', '$6', '$1', '$850', '$995', '$14', '$500', 'Free'] → ['$38', '$180', '$175', '$34', '$50', '$65', '$75', '$78', '$138', '$200', '$188', '$90', '$105', '$220', '$240']",
       "url": "https://www.phia.com/"
+    },
+    {
+      "competitor": "搭搭",
+      "type": "new_version",
+      "store": "apple",
+      "detail": "5.2.2 → 5.2.4",
+      "released_at": "2026-12-10",
+      "release_notes": "①上传单品页面调整，新增修改季节和删除单件。\n②电商导入支持批量上传9件。\n③“穿着成本”新增初始次数和上次穿着时间。\n④搭配列表可以展示双排布局。\n⑤上衣增加「外套／内衬」标签。\n⑥「筛选」支持多选分类／颜色。"
+    },
+    {
+      "competitor": "无忧衣橱",
+      "type": "new_version",
+      "store": "apple",
+      "detail": "4.5.1 → 4.6.0",
+      "released_at": "2026-12-10",
+      "release_notes": "- 新增本机与 iCloud 自动备份，无忧云备份支持断点续传\n- 随机搭配支持标签与温度筛选，新增穿搭温度统计与列表排序\n- 新增分类数量、颜色名称与日历备注显示，适配大屏多列及分栏布局\n- 全面升级共享衣橱体验，改版备份与会员界面并修复已知问题"
     }
   ],
-  "change_count": 21
+  "change_count": 71
 }
