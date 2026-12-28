@@ -1,266 +1,66 @@
 {
-  "week": "2026-W52",
+  "week": "2026-W53",
   "first_run": false,
-  "compared_with": "2026-W51",
+  "compared_with": "2026-W52",
   "changes": [
     {
-      "competitor": "Alta",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "2.2.14 → 2026.50.0",
-      "released_at": "2026-12-16",
-      "release_notes": "New features every week! Discover the explore page, Home Screen widget, event and trip planning, and so much more. Improved styling algorithm and more realistic avatars."
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "11.33.0 → 11.34.0",
-      "released_at": "2026-12-14",
-      "release_notes": "Recent updates in the Stitch Fix app:\n\n• Bug fixes & improvements. Updates make your experience even more seamless.\n\nWhat do you think of the Stitch Fix app? If you like us, please write a review in the App Store! Problems or suggestions? Please email hello@stitchfix.com."
-    },
-    {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "Form 4 Stitch Fix: Matt Baer (Director, CEO) For: 17 September",
-      "date": "2026-12-19",
-      "source": "Investing.com Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWjJZc3MtZGZrcVNwYVFSNnBaVVR1T3JKVTZMVWRjNUw4OUVwWk1SaE5CV1EzYmM0MU44aS1JOGVvN2E0QTZEUGotUlVaampKeHNmOGk4SEJNZmtHZUNwNk91LUthZEwxdVliWjYyQkNyNWxxazFETlBOTl9RdDBFaEV1dkl1clVaanh4LVZaR2RrSHB0RVVRNjhYQU5UUWRocWpKc0MyeVY1czhnbldzSVRYYkdKRFh6enc?oc=5",
-      "summary": "Form 4 Stitch Fix: Matt Baer (Director, CEO) For: 17 September &nbsp;&nbsp; Investing.com Nigeria"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Form 4 Stitch Fix: Sreekanth Sreedhararaj (Chief Prod/Technology Officer) For: 16 December",
-      "date": "2026-12-19",
-      "source": "Investing.com Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSm9BTFRkRUIxZVBlZklkbUNJTmZkS0tXVHJXckVQOTlZaHMweU5CTnhPZjJjMmNCZU0tZUhMT3BZZW5IVkRBQmNrZUpPeFF1cWgyZFliN1ZSNExsbW9CWl82cGhmR2g2eDItQXQ5UTBFYWYzVFJBcUJ4Mkc5RVJZV0VQSUd3dUJfWDBJcEo0eE5qdk92NzZZVUVOYlBZTVVETU5xY3NiSDc0aXd0NEF4WTVBM1IwTzdHRFVvSk9IT0RHRG5reldLdUdKcGJoNmE1UkZRU1hWMTlkN3JpaVBv?oc=5",
-      "summary": "Form 4 Stitch Fix: Sreekanth Sreedhararaj (Chief Prod/Technology Officer) For: 16 December &nbsp;&nbsp; Investing.com Nigeria"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Form 4 Stitch Fix: David Aufderhaar (CFO) For: 17 September By Investing.com",
-      "date": "2026-12-19",
-      "source": "Investing.com Australia",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYmpWYkNHcGxqd0Jpc0pYbGVWMmQ2V28yUlFNU1drUzBVVG9TS0toWFFpVHVOWHhPQ0NySTBEdWlfOGxyS0FZWlBFeXRDaVYxRDZVSzg0VG5rVXhia0lvdktycmU4LVkxbmFEanhaWW1KM3JFZkR0dFRXbnRVb2c0ZS1WVlMwZXVXUjhiUUxBVmdmbndLVmVGZ0VueU5xTTBycWVqb2lfeHNaZmRhZy1MeWdkbXlfRnc?oc=5",
-      "summary": "Form 4 Stitch Fix: David Aufderhaar (CFO) For: 17 September By Investing.com &nbsp;&nbsp; Investing.com Australia"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Save Up To 50% With Verified Stitch Fix Promo Codes And Discounts",
-      "date": "2026-12-18",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc2Q1TFc5MTA3SjJBTEN6Z1VrR0VkNmxHZzVDM3VaQnpzS0pQclVsdWFEZVFOcVc1WHJoanh2TzNaVDZiUnE0Rk5pcDFfVkpSS2hoNVV5OGRKaEJaY0xnZFVSMnA0YXVvbVBXaTlFMVQwNHZYN01zLVZiaG9TT0VuN1hiN1FOTG8tUGpsNA?oc=5",
-      "summary": "Save Up To 50% With Verified Stitch Fix Promo Codes And Discounts &nbsp;&nbsp; Forbes"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Stitch Fix stock surges after earnings beat",
-      "date": "2026-12-18",
-      "source": "Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzRpd1hWaHJRMnc0TmFOM2hoeDRYVFFZaTVDcEZkWGVlZGYzUHd1M3JhVUhwTVdrZjRQYmdmVWVvbW8yTnlnZjhLdU1vb0dTaVZ5cmJmZkZ6ZDRnSUxoeUxVdEdHRHpRNUhJb292SWcyMGdZWUExbXJYaWVTYUtqZA?oc=5",
-      "summary": "Stitch Fix stock surges after earnings beat &nbsp;&nbsp; Startup Fortune"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Pomerantz probes Stitch Fix after Q4 loss drives 21% stock fall",
-      "date": "2026-12-17",
-      "source": "scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXE0WEFJRVRPeW9DZDRDblVXSkJtQlI4SmZySlc1WDMtY2RJWURYcXQ0ak9pSjVhMWFnb003WnRQSmFzdXRwZlNGTGZIUWxIS0NiRUdDRmg5RGxJNlMxMi1rSkhDT0JwaE5JZHdheU1OQmh2VFF4T1NIRVRKUWw1bk9naUNaUkRfSmx0cWlRRl9XUHEzVzZuN0FYQTY3eVJKcENhLU5ERGlDc0l2U2wwZXFnRQ?oc=5",
-      "summary": "Pomerantz probes Stitch Fix after Q4 loss drives 21% stock fall &nbsp;&nbsp; scanx.trade"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Popular styling service says GLP-1 users are boosting its business",
-      "date": "2026-12-17",
-      "source": "TheStreet",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUUdCTlFtQ3pZNXdzVms0aHhmcm9aeWhnRDd6TFdmMndlaWhFdEh0bEVmSVdQNHZLZTBLenVQTmttd1kwWktjdWhGSmFWM0thRzIwWGtsbnRjWS1nME9BNi1VY1hsWEJrajNVVWFiWTg2OTc1NXluRUNpeTRON09aUGpTY2J4Z3NfYTgzLVlxQjBUWGpITzFockxmS2ROX2JnTUZ5MmZpcnF1dFVXTkQw?oc=5",
-      "summary": "Popular styling service says GLP-1 users are boosting its business &nbsp;&nbsp; TheStreet"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Form 4 Stitch Fix: Elizabeth Goodman Williams (Director) For: 15 December",
-      "date": "2026-12-17",
-      "source": "Investing.com Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSFJpU2tDYVhsbEl0c0xZMF9KMGVkTERQRlVkQ3VlRnZiNmI3VFZscVZQbHNXSjRobm5zYVlWUFl6RUo3VXRZU29COEhWZ0JaUWVEeURldk1FWGhsTW13VVpyRDFURlFZTTlyNzRqMDItVWhUS1RCQXQwOXN2ZnM3YnBaZjZZNGY2M0RRUWhCOGV2NE8tWVlQc0NWUmlhUklRVGE4MjhodFh1bEhKcFptWGNXT09kUUdFNXl2cTZxc3NxSmVGS3dSQ0pR?oc=5",
-      "summary": "Form 4 Stitch Fix: Elizabeth Goodman Williams (Director) For: 15 December &nbsp;&nbsp; Investing.com Nigeria"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Form 4 Stitch Fix: Fiona Tan (Director) For: 15 December By Investing.com",
-      "date": "2026-12-17",
-      "source": "Investing.com Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHRvNDVsX2ZfMko0bFI1WlNwSTJZUXo5U0xNQ1dKRVpHcTlXTkNQRzNVMlZEUW9EQnRpUVhrSlBrTDNGbFFTRHJEZG0wU1VQa1JCZVk2bkZKWkV0eUdCU1JZcnhzM3FWQ1ZYVXFrOEpaREtqZ29jZTRRVzkxTEZtLUQwZ1lZRXFlXzNrZ2ZIbDJNQWoycThJcnNuWU5ZR3ZVODJVbkE2aGs3RzkzRGd6XzczVQ?oc=5",
-      "summary": "Form 4 Stitch Fix: Fiona Tan (Director) For: 15 December By Investing.com &nbsp;&nbsp; Investing.com Nigeria"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Form 4 Stitch Fix: Kofi Owusu Amoo-Gottfried (Director) For: 15 December",
-      "date": "2026-12-17",
-      "source": "Investing.com Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTF9Kb0E5T083RlA2bHlCVmlEMFlDWV9uS0F3a0ZNcl9JV25qUHhKOHdhZ0lOZVpGMENwdkxUSWhPMERPMktuYW5wejVqcTlodFBIMGY0N3JPUHMxbERTakZtbG92bExxZUJiSVZvRmh2RGMyX3BmUjBKLXQ1ZXhiRkJuby05d0pGSFQzMGdhekkxRnhXeFhWckNyOHMzcEdUajlIN0d0QVd3Q1lGelRmUVg0U1RNM0Z6bFZUV21fQW9uNU1wS2xV?oc=5",
-      "summary": "Form 4 Stitch Fix: Kofi Owusu Amoo-Gottfried (Director) For: 15 December &nbsp;&nbsp; Investing.com Nigeria"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Stitch Fix, Inc. Reports Voting Results from its 2026 Annual Meeting of Stockholders",
-      "date": "2026-12-16",
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM1JTVmJsZFc5aXNEVXhfY29ROVI1bGZ6c1FvNGVJekkyMGIyVndLRmRtMFNtdkZCTHl3SHVEZGRZbkpwMUhGQm5JRWxhOWxJaXVxUVR0a3ByM21JbWxhTWtSUlhYZ0QtYnNzbTloYmdsYnlZcWZqNmFydFp6SUhfN2NUaERvYzFrbU1sQktrTDczQlgybFNNcHZUWlc0RkpsT0xKcUFQWlVVUQ?oc=5",
-      "summary": "Stitch Fix, Inc. Reports Voting Results from its 2026 Annual Meeting of Stockholders &nbsp;&nbsp; Nasdaq"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Stitch Fix names Anna Stevens chief people officer",
-      "date": "2026-12-16",
-      "source": "FashionNetwork - The World's Fashion Business News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbzU5Y3dYMlZMM01XSy0tRFcwSHdpZmpiSFpoVndvVERWaHRmNnp5Ynd5MkprRFJPT1F2bTFJSXlabTdJekNwRlk4MEhaNF9XaUtIMXNtRXI5c29Za0lGVXFXejljbHJOTXR1cVkxcVhxVkJ2bFlodVVKcXBpUkhzZHhPeTlYSzAxVGpkbnRHd1NUVkpjaW1Wc1h4Tlhlams?oc=5",
-      "summary": "Stitch Fix names Anna Stevens chief people officer &nbsp;&nbsp; FashionNetwork - The World's Fashion Business News"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Stitch Fix’s Amy Kohler Sullivan talks brand collabs, private labels and AI",
-      "date": "2026-12-16",
-      "source": "Inside Retail Australia",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPekpkQS1nY05BeEwxdGQ0N3ByMVZIR1FubHpOcW1CeEtrS1NEQXVjalRyMVRXQk1MSC1oenhJbTNSN1lnQW9INWpWWTE3eC1RN2R2U1l4Zk5yeXVFdk1ra3E2M1ZYNDV5SlJKaTllNHdqRnFydkpRSUtvOEctSHAwa1Z3SzctMmhWWURKSzV2c1J5alRnVHN2SUEzOHRFbXN5VXladjRR?oc=5",
-      "summary": "Stitch Fix’s Amy Kohler Sullivan talks brand collabs, private labels and AI &nbsp;&nbsp; Inside Retail Australia"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Stitch Fix Shares Jump After Hours as First-Quarter Results Beat Expectations Despite a 3.7% Revenue Decline",
-      "date": "2026-12-16",
-      "source": "vcpost.com",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2878ebef55473c888fbe4e5c2b80b4&url=https%3a%2f%2fwww.vcpost.com%2farticles%2f131354%2f20261216%2fstitch-fix-shares-jump-after-hours-first-quarter-results-beat-expectations-despite-37-revenue.htm&c=16417007595969661494&mkt=en-us",
-      "summary": "Fix shares jumped about 15% after hours on Dec. 10 after Q1 revenue of $329.4 million and a smaller loss beat estimates, with upbeat guidance."
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Stitch Fix welcomes Anna Stevens as new chief people officer effective January 2027",
-      "date": "2026-12-15",
-      "source": "FashionUnited",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNTFXeVBOSUt2TXpiRF9jcVZ3XzRab2JQSjJ0enBXWlo0NlFRcXY0Y25tYzROaURHbjhHRVBVS2dRZHpNQV9xbl92VkZubVY4SkJRYW9fMDZ4LXp0RzY5V1NrZGhMSXUxNzYxdGNQV0hUWEdQWmxOMFpHZW1IV1o3TjE5ei1RU3dubXU3WXlBNWxXSnpwalA0YjFjcWtxLW1mY183bzRCMlVFUlNFSElGMGw0V3AzdHViVV9Vc0Y0ekxDd2VJRGNFRHNJSTBkNG1w?oc=5",
-      "summary": "Stitch Fix welcomes Anna Stevens as new chief people officer effective January 2027 &nbsp;&nbsp; FashionUnited"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Stitch Fix Q4FY26 Results: Revenue misses, FY27 guidance disappoints",
-      "date": "2026-12-15",
-      "source": "scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT1VFVXgxZ1d4T05sdGx2MGJDX0I5ZWR1cFlFdFRPc2pfSHdqRnNRTG02enV5ZTJjR1ltdlRNTFVQSV96TkNtc1BhN1M3X2tXWVFlN2xtYlJ2TXJNcURuUlI1WjFpd2VkRUJSNFJyLURHa1J6czNoQnNmYnhaN0VIbEFyb3VzRVVETUlSZmtQZjZFZ2dtdGw1c1pXTFIwQnZxWnFlWUQtWTEtRllNRDd3UVJmWldCSzhhemFDSmFseks?oc=5",
-      "summary": "Stitch Fix Q4FY26 Results: Revenue misses, FY27 guidance disappoints &nbsp;&nbsp; scanx.trade"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "What Drove the 42% Weekly Climb in Stitch Fix (NASDAQ:SFIX) After Its December 10 Quarterly Report?",
-      "date": "2026-12-15",
-      "source": "kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWo1UFlzankxcHVGcmlmRHdybFdlaDhMRUNZc1ZtZFRja2lNMzRfS2Fpd1dwLV90M2plUUxjUmdKcllsdmhQaGt4T0dCRUVjZHM5eWxaMUd5TG0xT1hrZVhhdWJ3SDFxVHh3d0drQWhJU0tDaTRhSDZYalNlZVlQSzJSOW5Ibmc5enBZcThPZHpLV0lwN1FKNGtaVjQ3Zk0xMEJUSXdERG1PV1FLRWtaYzF5NWJ0alVKRFFkTThlMVljN2s?oc=5",
-      "summary": "What Drove the 42% Weekly Climb in Stitch Fix (NASDAQ:SFIX) After Its December 10 Quarterly Report? &nbsp;&nbsp; kalkine.ca"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Stitch Fix gains from weight-loss boom, but is it enough?",
-      "date": "2026-12-14",
-      "source": "Retail Dive",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUE5hdkRRbGNpVkhOaEJuYWtMX1FtUnZkNmQ5NHcxZFN1akRxQmJBbWI2d2l6NXJNdWFkV3NVbmJqOVBoYjVOMFJUZ1g5MWFmV1ZScHRxSmZoLS1FcTlJNXU3bFV1SFNMME9mNlNFSlN1MGYwbkNZU284OFlUcTdBZVVOc25feklYWEgxWnZn?oc=5",
-      "summary": "Stitch Fix gains from weight-loss boom, but is it enough? &nbsp;&nbsp; Retail Dive"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Anna Stevens to Join Stitch Fix as Chief People Officer",
-      "date": "2026-12-14",
+      "detail": "What Stitch Fix (SFIX) Bears Saw Before The Fall",
+      "date": "2026-12-26",
       "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORFYybTVyaEw0X2V0cUxqLVI2ckpKUEdDelpCdXg0ZVd6SVlOWGI4RTF6S1hIYTg1SWdYd00xaEJQNG91ZFQtMkcta3VGOXBfWkFHRXNqV3EzdXFvbS1BUHZOYm1QY1dsSnBXdWtLaG52eWZZcTBZUUFuVkZmNEJ3b3VhVnZUTFhaeHdqcUNvMlF5RzM1RFhvTw?oc=5",
-      "summary": "Anna Stevens to Join Stitch Fix as Chief People Officer &nbsp;&nbsp; Yahoo Finance"
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1BSYVJfVklfS082SkRkbnkwamhqVDhua0Q0QUtaeThtYnAzcTBBaW41RUMzMHVOaS1qOUFlTnZDQV9fUVUwczdjQUdwbk9pS2I4OEE3OG15eFZGTTNpTG5XOEFUZktRU2R4aFNhdVVRZEpYWDZ0SW5rZEVibE1GU3Jfek5YTXkwZEFfcXFCb3NTOVJ3?oc=5",
+      "summary": "What Stitch Fix (SFIX) Bears Saw Before The Fall &nbsp;&nbsp; Yahoo Finance"
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "No Matter Your Style or Budget, These 11 Online Styling Services Will Change How You Get Dressed",
-      "date": "2026-12-14",
-      "source": "InStyle",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nYzlEWm1Sem1XWlRXN3lrMUdRYTJZc2ptRGo0dHJvcWJoWGM3b0hoM0hwLWFaU0k2emVEMWhqTG8xYkh1bzJrU1pGQmdHcC1FTFpJZENnYmZfUU94QWctMm5obHNBMWFwOXNnXw?oc=5",
-      "summary": "No Matter Your Style or Budget, These 11 Online Styling Services Will Change How You Get Dressed &nbsp;&nbsp; InStyle"
+      "detail": "Stitch Fix promo codes, coupons, and deals for December 2026",
+      "date": "2026-12-24",
+      "source": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iUnhGSUJnbjF5N0gwV2hUbFhjc2NHc0RSb2FZN3k2V1k3a0pxbW5YbGFOaFM2bnpHOGg2eDNNZGdlOXdKenR5Um45Zk01a0pHcTRv?oc=5",
+      "summary": "Stitch Fix promo codes, coupons, and deals for December 2026 &nbsp;&nbsp; USA Today"
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "Stitch Fix, Inc. (SFIX) Appoints Anna Stevens as Chief People Officer",
-      "date": "2026-12-14",
+      "detail": "Stitch Fix, OneTrust bring on new CPOs in December",
+      "date": "2026-12-23",
+      "source": "HR Dive",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUEc1a1hYZDJDNE9nMHJGTnVDRUVHd25PLXlxMElId3I2MDhRVEttc0RSV29ORDd1U0J6aWNaNjg0c2pZdUNuNmwtODRDc2RReXdVSjY1ZlZ4T2RBZEMzbVlyLXl4eHUwYjc1MElVb1k0eUlWb20tRWZQTmNrZGxBemZaRnRVMmMteG5RN0t3?oc=5",
+      "summary": "Stitch Fix, OneTrust bring on new CPOs in December &nbsp;&nbsp; HR Dive"
+    },
+    {
+      "competitor": "Stitch Fix",
+      "type": "news",
+      "detail": "Stitch Fix, Inc. Market Cap – NASDAQ:SFIX",
+      "date": "2026-12-22",
       "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbnloVmdKbjExcmZiRXc2WnFOU2plb2ptQVNZd2l2dGxMYng0dmlVME1wVFFkTHJONDhHRzkxMzZhTVBnLXV0cWdFUzNtSVZ6MG8zWlBkNmtTZDFWbGJLRWlLQk01aDY5Tkc4R2Z5VEJ0emF4UzF3cXZWWEN0NF9ZcVQzLVR1RzRRbGpRRGdCVHRZXzVWQ3JZcFNqYnFTbWNxem5yRVpsc0lUZWFEY2d3VUtUOFFRVFR3U242WXNodjBnRTVoU0E?oc=5",
-      "summary": "Stitch Fix, Inc. (SFIX) Appoints Anna Stevens as Chief People Officer &nbsp;&nbsp; TradingView"
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3U21DWGtiZzJ2dV9ydDVlekJtd2IwQkxLSS1HUFRpd0pwRi1LQXVXVGRBX3p3VUpEcW5zWUs3akNHZUFWdjFkMXZjaGF4cUlHaURJSTR4Y0Fhd01ncEtOVUdxSk5ZMXhSVUZTUm4zdTE2Q19VdzVycFVR?oc=5",
+      "summary": "Stitch Fix, Inc. Market Cap – NASDAQ:SFIX &nbsp;&nbsp; TradingView"
     },
     {
       "competitor": "Stitch Fix",
       "type": "news",
-      "detail": "Weekly Recap: Stitch Fix revenue falls but beats estimates and repurchases 7.1 million shares",
-      "date": "2026-12-14",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVERpRURKRjlLMU44SUVSZC0zb0xUck1PaU9DbE1vaWNPUU5mRWEzLXg0WmlWclRiMEdKUC15aTQySlVsSjV6VUpmQ1hLRV80ZHhrbGk0MGJZQUt2UVA3NGNoZ0R4TmRFVzRqTktRYk5Bc2hpbVdpTGZDOHFfeExyVkFCOUpFRHExZTl1aGhnMkJoT0R0TFhhZDlId3BIZzgtNEdQVk9ualpaMG1EUUw4Q1UyR2RjOEozd2lwY2VaOGxadVlHdW1NT2gyc25XeC1wZ3NvdWdPd3l2UW92dUlpNllQamNncmlUcEE?oc=5",
-      "summary": "Weekly Recap: Stitch Fix revenue falls but beats estimates and repurchases 7.1 million shares &nbsp;&nbsp; TradingView"
+      "detail": "Stitch Fix, Inc.(NasdaqGS: SFIX) dropped from S&P Retail Select Industry Index",
+      "date": "2026-12-21",
+      "source": "marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVjBNSGhOX1J2TDRGMTdSRWc5bUZWNTk0TzdEajFSYkhFYXNlSUhDZzJBSUU0M0xibWc3WUVmSVlwSWN3ejBqX3J1OE9raWRhb3hUQTF3WHlHUkpab0VOdWVwRVVkM1diSUlmMVhkdzJHcXFKckRlZ3B0RXdZcy1QM2IzcENmYVV4Qk43RzNTWXQ3VVozZEhkVldzbTl6SURWOFdRTWpiNU8zV25aWTRkSFM5ZklMU25XRDZrNW1fOUNvODRYNXc?oc=5",
+      "summary": "Stitch Fix, Inc.(NasdaqGS: SFIX) dropped from S&P Retail Select Industry Index &nbsp;&nbsp; marketscreener.com"
     },
     {
       "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Stitch Fix (SFIX) Stock Drops 10.1% Today After Earnings Surge",
-      "date": "2026-12-14",
-      "source": "GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVRlaVlLcG9hMVB2cDVSVVJPQnJkQXdzem1hQmlfdEtQZU9xNWJIRk5qaF9lRkE1WlMxbXlsdU5JRjVmZVVuM3B0T1p5b3VFdnBuR0w2UktaV21rUWlzY0s0M3BYR2F2NmZONUZPZThBWjNKTFNBVzNHMkFDaWh5d00zNUgtcXVibmhfdUdicDZYRjZtVGtya0FsYWRIdw?oc=5",
-      "summary": "Stitch Fix (SFIX) Stock Drops 10.1% Today After Earnings Surge &nbsp;&nbsp; GuruFocus"
+      "type": "website_change",
+      "detail": "主标题: 「」→「All Style, No Risk」 | 定价信号: [] → ['$20', '$50', '$120', '$150', '$200', '$10', '$40', '$28', '$500', '$12', '$30', '$1', 'Free']",
+      "url": "https://www.stitchfix.com/"
     },
     {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Stitch Fix (NASDAQ:SFIX) Slips 8.26% to 3.17 as Its Post-Earnings Surge Loses Steam: What Comes Next?",
-      "date": "2026-12-14",
-      "source": "kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdXJaVDB4WDhKVTA1VE5uUEZtdlZKYVNFNVhZbzFydTdPb2VPeXo3SkVYcUkyWGljLXZTU3VOcjNxTGFhN3RDcjIxdEQzSVZ0REJkVDdibGNxNE9nUGF1eHBIZkNWMXdmZlBvc1hlRWRlbWxXaGUzRk96cWRBSXJLT09MRkM0dnBIampNcXNJcnYtRmRZM3ZyaU02T1VTYzAtdUJGVk1UamtpbXh5cE04YzdOYnQ0QUYtNlJyM2FkREpMdw?oc=5",
-      "summary": "Stitch Fix (NASDAQ:SFIX) Slips 8.26% to 3.17 as Its Post-Earnings Surge Loses Steam: What Comes Next? &nbsp;&nbsp; kalkine.ca"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Top 3 Consumer Stocks That May Collapse In December",
-      "date": "2026-12-14",
-      "source": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVmtqcHdCTFFTNHVFM18zaUg0Rk9XYmVRaXZNUUdBeWFCZ2pNYmQwa1ZJNDU3NWFNbkU5QTVRM3JVWjNoRmkxOE1kTHNEYXhJNXJ1eTI4d1pIZzE0bmRLOVZvcTV0TUtMMUZ6WVBRRmRVVm9vYnZhNGFnZVVzV3E0OHpCMXcxR2VLZXVWZnZ1aG5OYzRFb0pKdDJ2LXhrRmJGbno0X2IzOWdyV1Jodmhvd1hjS3doSlRS?oc=5",
-      "summary": "Top 3 Consumer Stocks That May Collapse In December &nbsp;&nbsp; Benzinga"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Form 4 Stitch Fix: Matt Baer (Director, CEO) For: 17 September",
-      "date": "2026-12-19",
-      "source": "Investing.com UK",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOejB0d0NyWE1xbmE0WEQzdlBXSTVsa19ES1JjV0lVQzNGM3RHOVNneURMQUJodXI2ZUszaWJJaFlWVDc4Nm5McXpoQ1YzdVc5VXJCazZZQmNER2IxZHBBZUZHQVhoQm5VNVNoaTNld1gyTmVINkQ3RjZ6ZlFSZjlMa19ka0ZCb0NXQ09aVmhsNkxJbVZ6UHFQTnBVai1YOGJmMWR1Wmg4R1llejlLRGtoVlpYdVQzNmprN2c?oc=5",
-      "summary": "Form 4 Stitch Fix: Matt Baer (Director, CEO) For: 17 September &nbsp;&nbsp; Investing.com UK"
-    },
-    {
-      "competitor": "Stitch Fix",
-      "type": "news",
-      "detail": "Stitch Fix gains from weight-loss boom, but is it enough?",
-      "date": "2026-12-14",
-      "source": "Retail Dive",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUE5hdkRRbGNpVkhOaEJuYWtMX1FtUnZkNmQ5NHcxZFN1akRxQmJBbWI2d2l6NXJNdWFkV3NVbmJqOVBoYjVOMFJUZ1g5MWFmV1ZScHRxSmZoLS1FcTlJNXU3bFV1SFNMME9mNlNFSlN1MGYwbkNZU284OFlUcTdBZVVOc25feklYWEgxWnZn?oc=5",
-      "summary": "Stitch Fix gains from weight-loss boom, but is it enough? &nbsp;&nbsp; Retail Dive"
+      "competitor": "Essembl",
+      "type": "new_version",
+      "store": "apple",
+      "detail": "1.0.5 → 1.0.6",
+      "released_at": "2026-12-22",
+      "release_notes": "Style lessons are here: learn style and train your AI stylist at the same time.\n\n• Lessons: quick games on the new Train side of the Studio. Pick the shoes, send an outfit where it belongs, crown your favourite. Each one ends with a style tip you keep.\n• Your AI learns as you play: it guesses your picks and gets better at your taste with every answer. Your outfits follow what you told it.\n• Fresh outfits: say yes or no to new outfits from your own clothes, and save the ones you love.\n• Warmer outfits on cold days: a real coat when it's cold outside.\n• Smoother widget pictures, and tapping a notification takes you to the right place.\n\nPlus lots of fixes and polish."
     },
     {
       "competitor": "Essembl",
@@ -272,107 +72,94 @@
       "competitor": "Whering",
       "type": "new_version",
       "store": "apple",
-      "detail": "3.4.435 → 3.4.484",
-      "released_at": "2026-12-15",
+      "detail": "3.4.484 → 3.4.485",
+      "released_at": "2026-12-21",
       "release_notes": "What to wear? Already sorted.\nPlanner now suggests outfits based on your wardrobe and the weather, so getting dressed feels easier. You can also plan ahead for trips, weekends and events by changing your location."
     },
     {
       "competitor": "Whering",
       "type": "new_version",
       "store": "google_play",
-      "detail": "3.4.295 → 3.4.484",
-      "released_at": "Dec 10, 2026",
+      "detail": "3.4.484 → 3.4.485",
+      "released_at": "Dec 17, 2026",
       "release_notes": ""
     },
     {
       "competitor": "Acloset",
       "type": "new_version",
       "store": "apple",
-      "detail": "6.49.0 → 6.49.1",
-      "released_at": "2026-12-20",
-      "release_notes": "- Connect your Gmail account to automatically find purchases from up to 5 years of emails, then choose what to add to your closet. The import processes only purchase emails, without human review\n- Gmail imports are now faster and more accurate\n- Find a new tip in the store import guide on how to import directly from a product page"
+      "detail": "6.49.1 → 7.0.0",
+      "released_at": "2026-12-24",
+      "release_notes": "- Pick a date in Weekly outfits at the top of Home to get looks that fit your schedule, the weather, and your dress code, and log what you wore\n- Enter your work or school days and dress code once, and work-day picks will only include clothes that fit\n- Connect your phone calendar to see plans and outfits together in the Outfit calendar\n- Set a laundry finish time to have items marked clean automatically, save outfits from just a photo, and share selected items with a link"
+    },
+    {
+      "competitor": "Acloset",
+      "type": "website_change",
+      "detail": "页面内容有变动，关键字段未变（可能是文案微调或新增区块）",
+      "url": "https://acloset.app/"
+    },
+    {
+      "competitor": "Indyx",
+      "type": "new_version",
+      "store": "apple",
+      "detail": "10.1.0 → 10.2.0",
+      "released_at": "2026-12-22",
+      "release_notes": "Your closet, built from your receipts\n\nThe email scanner is now available to everyone. Connect your email and Indyx digs through your receipts, finds your clothes, shoes, and accessories, and builds your closet for you.\n\nEvery item arrives with a clean product photo and the details already filled in. Want an even more polished look? Use Enhance to turn any item into a picture-perfect flat-lay.\n\nNo more snapping photos of every piece or typing in what you bought. Securely scan your inbox, then head to the Review tab to approve your items and they’re in your wardrobe!"
     },
     {
       "competitor": "Save Your Wardrobe",
       "type": "new_version",
       "store": "apple",
-      "detail": "3.3.0 → 3.4.0",
-      "released_at": "2026-12-17",
+      "detail": "3.4.0 → 3.4.1",
+      "released_at": "2026-12-23",
       "release_notes": "A fresh new look with an updated Liquid Glass design, improved navigation and performance enhancements for a smoother, more seamless experience."
-    },
-    {
-      "competitor": "Save Your Wardrobe",
-      "type": "news",
-      "detail": "Your Closet is a Greenhouse: Why Your Freshly Ironed Clothes Are Betraying You",
-      "date": "2026-12-15",
-      "source": "PravdaReport",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28798707ae4d7bafa771a5d490a04c&url=https%3a%2f%2fpravdareport.com%2fnews%2fhome%2f177115-ironing-mistakes-closet%2f&c=3274363266902406376&mkt=en-us",
-      "summary": "Learn why folding clothes while they are still warm can cause permanent creases and musty smells, and how a 'buffer zone' can save your wardrobe."
-    },
-    {
-      "competitor": "Style DNA",
-      "type": "new_version",
-      "store": "apple",
-      "detail": "1.10.230 → 1.10.231",
-      "released_at": "2026-12-14",
-      "release_notes": "We’re constantly improving Style DNA to make your experience even better.\n\n• Performance improvements and bug fixes\n• Enhanced app stability and reliability\n• Small UI and usability refinements\n\nUpdate now to enjoy the latest improvements."
     },
     {
       "competitor": "Doji",
       "type": "new_version",
       "store": "apple",
-      "detail": "1.1.10 → 1.1.11",
-      "released_at": "2026-12-17",
+      "detail": "1.1.11 → 1.1.13",
+      "released_at": "2026-12-23",
       "release_notes": "Bug fixes and performance improvements."
     },
     {
       "competitor": "Smart Closet",
       "type": "new_version",
       "store": "apple",
-      "detail": "4.1.1 → 4.2.1",
-      "released_at": "2026-12-17",
+      "detail": "4.2.1 → 4.2.2",
+      "released_at": "2026-12-20",
       "release_notes": "• Some people saw an empty closet after updating from an older version and signing in again. If this happened to you, update and open the app while signed in. If your closet is still empty, please don't delete the app. Contact us from the Help page and we'll help you.\n• Bring look rules back: keep several rules and create a new look from any of them in a tap.\n• Start a look from an item: open any item and create a collage or a look by rule around it.\n• Filter by subcategory: pick a category in your closet, then narrow it down."
-    },
-    {
-      "competitor": "Daydream",
-      "type": "news",
-      "detail": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
-      "date": "2026-12-18",
-      "source": "PYMNTS.com",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2879ee2abe44179c00340219ed8620&url=https%3a%2f%2fwww.pymnts.com%2fnews%2fartificial-intelligence%2f2026%2fstripe-lets-ai-shopping-agents-take-a-cut-of-sales%2f&c=8110022760490765907&mkt=en-us",
-      "summary": "One of the biggest challenges facing companies building artificial intelligence (AI) agents is how to generate enough revenue to justify the computing ..."
-    },
-    {
-      "competitor": "Phia",
-      "type": "news",
-      "detail": "Meet the Kids of Tech’s Biggest Billionaires",
-      "date": "2026-12-18",
-      "source": "People.com",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83V0Zmd3B4Z2p0enRSUHF6QVJVdG14UHpLMGxsNzJUYXhtWC1oTk9sTTF6NzlUaWMteHhFQmNTam8yMW1wRzJQSWV6LTdmSURGR05EM0UyVG5uc1c0a3RWQlFubmI?oc=5",
-      "summary": "Meet the Kids of Tech’s Biggest Billionaires &nbsp;&nbsp; People.com"
     },
     {
       "competitor": "Phia",
       "type": "website_change",
-      "detail": "定价信号: ['$38', '$180', '$175', '$34', '$50', '$65', '$75', '$78', '$138', '$200', '$188', '$90', '$105', '$220', '$240'] → ['$94.90', '$125', '$79.90', '$249.90', '$119.90', '$39.90', '$89.90', '$50', '$42', '$69.90', 'Free']",
+      "detail": "定价信号: ['$94.90', '$125', '$79.90', '$249.90', '$119.90', '$39.90', '$89.90', '$50', '$42', '$69.90', 'Free'] → ['$890', '$591', '$2', '$1', '$270', '$990', '$755', '$295', '$550', '$615', '$895', '$590', '$695', '$495', '$50']",
       "url": "https://www.phia.com/"
     },
     {
-      "competitor": "搭搭",
+      "competitor": "尽简衣橱",
       "type": "new_version",
       "store": "apple",
-      "detail": "5.2.4 → 5.2.5",
-      "released_at": "2026-12-14",
-      "release_notes": "①上传单品页面调整，新增修改季节和删除单件。\n②电商导入支持批量上传9件。\n③“穿着成本”新增初始次数和上次穿着时间。\n④搭配列表可以展示双排布局。\n⑤上衣增加「外套／内衬」标签。\n⑥「筛选」支持多选分类／颜色。"
+      "detail": "2.23.0 → 2.24.0",
+      "released_at": "2026-12-27",
+      "release_notes": "衣橱报告 2.0，重新认识你的衣橱。\n\n- 全新衣橱总览与年度报告，支持分享年度摘要、毛衣海报和完整长图，可隐藏金额与衣橱名称。\n- 年度毛衣，把这一年最常穿的颜色，织成一件属于你的毛衣。\n\n备份体验升级\n\n- 取消备份红点，改为更清晰的备份状态提示。\n- 尽简云端支持查看最近 3 份备份，可指定还原或删除。\n- 换机或重装后，可自动发现历史备份。\n\n增强备份与还原的可靠性，优化深色模式、大字体及英文界面显示，修复若干已知问题。\n\n温馨提示：如需跨设备还原备份，请先将所有设备上的尽简衣橱更新至最新版本。"
+    },
+    {
+      "competitor": "无忧衣橱",
+      "type": "new_version",
+      "store": "apple",
+      "detail": "4.6.0 → 5.0.0",
+      "released_at": "2026-12-24",
+      "release_notes": "5.0.0 重大更新\n\n• 全新界面升级\n衣橱、搭配、日历、灵感、穿搭统计、我的、搜索筛选及各详情页全面焕新，统一图标与深浅色体验，并适配液态玻璃导航与底部标签栏。\n\n• 云衣橱体验升级\n优化状态卡片、切换流畅度与成员管理，新增批量添加单品及自动/手动抠图。\n\n• 备份与恢复更可靠\n新增本机与 iCloud 自动备份及恢复预校验，无忧云备份支持大文件断点续传与容错重试。\n\n• 日常整理更高效\n新增单品与搭配二级排序、按标签与温度筛选随机搭配、照片标注搭配批量关联单品及灵感详情左右滑动切换。\n\n• 性能与修复\n优化大衣橱备份内存占用与页面加载速度，修复手动抠图、取色、多语言及多项细节问题。"
     },
     {
       "competitor": "蜜穿搭 MIMI",
       "type": "new_version",
       "store": "apple",
-      "detail": "1.2 → 2.4",
-      "released_at": "2026-12-19",
+      "detail": "2.4 → 2.5",
+      "released_at": "2026-12-22",
       "release_notes": "使用语音输入时，支持触感反馈的 iPhone 会轻振提示。我们还优化了操作指引和多语言界面，让你更容易找到需要的功能。"
     }
   ],
-  "change_count": 43
+  "change_count": 20
 }
